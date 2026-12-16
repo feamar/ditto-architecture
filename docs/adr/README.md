@@ -55,7 +55,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md) | Agents write tests in a DSL; a deterministic implementation runs them | Accepted |
 | [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
 | [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Superseded |
-| [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |
+| [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Accepted |
 | [ADR-0018](0018-size-of-domains-and-functions.md) | Size of domains and functions | Proposed |
 | [ADR-0019](0019-the-plan-enables-parallel-building.md) | The plan enables parallel building | Accepted |
 | [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md) | Parallel split: AI suggests, a person verifies | Accepted |

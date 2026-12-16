@@ -18,7 +18,7 @@ Turn every SSOT behaviour into tests that can be trusted.
 - Every behaviour has scenarios for its normal, failure and edge cases.
 - Scenarios are checked against the SSOT by a script or a fresh session.
 - The same scenarios always run as the same tests.
-- Tests are hardened automatically.
+- Every iteration runs light hardening; full fuzzing and mutation testing pass before the gate to production.
 
 ## Who
 
@@ -33,10 +33,6 @@ AI MAY write the scenarios in the DSL. The implementation that runs them is dete
 - Behaviour- and test-driven scenarios in a DSL, such as Gherkin, with a deterministic implementation.
 - Fuzzing and mutation testing for hardening.
 
-## Still open
-
-- How deep hardening goes versus iteration time ([ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md)).
-
 ## Decisions
 
-[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](../../adr/0037-ssot-health-is-checked-before-tests-are-generated.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md)
+[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](../../adr/0037-ssot-health-is-checked-before-tests-are-generated.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md), [ADR-0041](../../adr/0041-go-no-go-gates.md)
