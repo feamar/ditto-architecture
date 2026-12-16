@@ -28,7 +28,7 @@ ADR-0045 says the SSOT follows a documentation standard derived from RUP, but no
 
 ### Consequences
 
-* Open: to be confirmed by the architecture owner.
+* To be confirmed once Ditto runs inside UWV, against real project structure and the document structure UWV already has in place. Where they differ, UWV's existing structure is adapted to, as long as the four parts and the rules above hold.
 
 ### Confirmation
 

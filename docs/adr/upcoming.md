@@ -21,6 +21,7 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 | Which DSLs rules are written in, and what a DSL must offer to generate tests from it | session |
 | The language of the SSOT and the glossary (Dutch for domain experts, English, or both) | proposed |
 | Forbidden words for each glossary term | session |
+| How ADR-0046's document set maps onto UWV's existing document structure, checked inside UWV on a real project | session |
 
 ## Tests, design, plan and build
 
