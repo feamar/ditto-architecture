@@ -26,8 +26,8 @@ Every rule is expressed in a DSL; tests are generated from it deterministically,
 ## Human in the loop
 AI suggests; people verify designs and the parallel split. Their sign-off is recorded. [ADR-0020](../adr/0020-parallel-split-ai-suggests-a-person-verifies.md)
 
-## Contracts, not methods
-Each lifecycle step has a fixed contract; methods are pluggable. [ADR-0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md)
+## Contracts, not methods, and not AI
+Each lifecycle step has a fixed contract; methods are pluggable. Each step says what AI may and may not do in it, and within that UWV's AI department chooses the AI use per project, given its goal and timelines. [ADR-0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md), [ADR-0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)
 
 ## Transparency
 Everything measurable is published on the dashboard. [ADR-0034](../adr/0034-transparency-dashboard.md)
@@ -35,23 +35,5 @@ Everything measurable is published on the dashboard. [ADR-0034](../adr/0034-tran
 ## Dogfooding
 This repository follows the same rules as an SSOT. [ADR-0032](../adr/0032-github-is-the-communication-layer.md)
 
-## Fit with UWV's AI lifecycle
-
-UWV's AI division judges AI use against UWV's AI lifecycle. This is how Ditto's parts line up with it. The mapping is a first proposal, to be checked with the AI division.
-
-| AI lifecycle phase | What the phase asks | Where Ditto provides it | Gap |
-|---|---|---|---|
-| 0 Governance | AI policy, governance set up | ADRs, the open-source core, board sponsorship in the UWV layer | |
-| 1 Initiate and change | Business goal, AI compliance analysis (AI-Toets), requirements, procurement assessment | Intake; the SSOT as requirements | AI-Toets per project or once for Ditto; procurement of AI models |
-| *Go/no-go: start* | | | Which Ditto evidence the gate needs |
-| 2 Design and develop | Architecture, data and model training, prompt engineering, compliance | SSOT, HLD and LLD, agent instructions in the open-source core | Use of production data by agents |
-| 3 Verify and validate | Testing, compliance, human intervention | SSOT health checks, deterministic tests, Grounded, people verify designs and the parallel split | |
-| *Go/no-go: to implementation* | | All green on A | |
-| 4 Implement | Integration, compliance, user communication | I/O layer, connections one by one, power users told first | |
-| *Go/no-go: to production* | | Parallel run signed off by mandated experts; canary | |
-| 5 Monitor | Logging, reporting, misuse detection | Dashboard, production metrics, rollback to blue | Misuse detection |
-| 6 Evaluate | Business goal check, quality checks | "Good enough", the dashboard | Checking the business goal after release |
-| *Go/no-go: change or phase out* | | | |
-| 7 Phase out | Decommission, inform users, archive data and model | | Phasing out the legacy system after replacement |
-| Every phase: account for it | | The ledger | |
-
+## Gates, monitoring and phase-out
+People take four go/no-go decisions: start, to acceptance and implementation, to production, and change or phase out. Each is a ledger entry. In production, the system and the use of AI agents are monitored, and every release is evaluated against its business goal. A replaced legacy system is phased out only after a gate decision, with its users informed and its data, code and extracted behaviour archived. [ADR-0041](../adr/0041-go-no-go-gates.md), [ADR-0042](../adr/0042-phasing-out-the-legacy-system.md), [ADR-0043](../adr/0043-monitoring-and-evaluation.md)

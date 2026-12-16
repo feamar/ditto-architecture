@@ -22,6 +22,10 @@ Build the system from the design, in parallel where safe, until every test is gr
 
 Plan agent and build agents; a person verifies the plan.
 
+## AI use
+
+AI MAY plan and build. A person verifies the parallel split. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+
 ## Current methods (pluggable)
 
 - Several build agents working on independent parts at once, iterating until green.

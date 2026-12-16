@@ -22,6 +22,10 @@ Turn every SSOT rule into tests that can be trusted, without an AI writing them.
 
 A deterministic generator; no agent writes or edits tests.
 
+## AI use
+
+None. Tests are generated deterministically; no AI writes or edits them.
+
 ## Current methods (pluggable)
 
 - Behaviour- and test-driven tests generated from DSLs.

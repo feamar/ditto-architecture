@@ -21,6 +21,10 @@ Make everything that happens in a Ditto project visible.
 
 The project team; reviewers; the board.
 
+## AI use
+
+None required.
+
 ## Current methods (pluggable)
 
 - DORA and process metrics (lead time, MTTR, MTTD).

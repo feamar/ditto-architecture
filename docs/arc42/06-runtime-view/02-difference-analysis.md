@@ -22,6 +22,10 @@ Find where the legacy code behaves differently from what was intended.
 
 Technical experts who know the system in production; domain experts.
 
+## AI use
+
+AI MAY find and describe differences. People decide them. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+
 ## Current methods (pluggable)
 
 - Comparison of code against spec and law, whichever exist.

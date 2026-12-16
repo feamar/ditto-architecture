@@ -23,6 +23,10 @@ Hold the intended behaviour in a form domain experts can read and agents can bui
 
 Agents write and check; domain experts read and decide.
 
+## AI use
+
+AI MAY draft SSOT changes. Health checks run as a script or in a fresh session, never by the agent that made the change. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+
 ## Current methods (pluggable)
 
 - RULE files with a search layer (current UWV choice, see the wiki).

@@ -22,6 +22,10 @@ Get an all-green code base into production with as little risk as possible, and 
 
 CI/CD; mandated domain experts; informed power users.
 
+## AI use
+
+AI MUST NOT take a go/no-go decision. People do. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+
 ## Current methods (pluggable)
 
 - Snapshot, release tag, artifacts.
@@ -31,6 +35,7 @@ CI/CD; mandated domain experts; informed power users.
 
 ## Still open
 
+- The go/no-go gates are decided by people ([ADR-0041](../../adr/0041-go-no-go-gates.md)).
 - Demo versus production release gates ([ADR-0026](../../adr/0026-demo-releases-versus-production-releases.md)).
 - Rollback triggers and thresholds ([ADR-0027](../../adr/0027-canary-and-rollback-triggers.md)).
 - Data integrity after rollback ([ADR-0028](../../adr/0028-data-integrity-after-a-rollback.md)).

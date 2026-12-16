@@ -32,10 +32,11 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 
 ## Principles
 
-- **Accountability instead of proof** (ADR-0003).
+- **Descriptive, not prescriptive.** Ditto describes what each step must achieve, not which tools or AI to use. Best-of-breed methods plug in, and UWV's AI department chooses the AI use that fits the goal and timelines, within each step's contract (ADR-0030, ADR-0040).
+- **Accountability instead of proof** (ADR-0003). UWV cannot afford a public failure with AI, so accountability comes before speed.
 - **The SSOT is the hub**; nothing changes behaviour except through it (ADR-0001).
-- **Three checks on every SSOT change**: authority (ledger), validity (valid-spec check), traceability (Grounded).
-- **Descriptive, not prescriptive**: each step has a fixed contract; the methods are pluggable best-of-breed approaches (ADR-0030).
+- **Three checks on every SSOT change**: authority (ledger), validity (health checks), traceability (Grounded).
+- **People decide** at every go/no-go gate (ADR-0041).
 - **Transparency by default** (ADR-0034).
 - **Dogfooding**: this repository follows the same rules as an SSOT (ADR-0032).
 

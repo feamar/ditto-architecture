@@ -5,6 +5,9 @@ One meaning per term. Agents and people use these terms only in these meanings. 
 **ADR**  
 Architecture decision record. A numbered file in docs/adr that records one decision, its context and its consequences.
 
+**AI department**  
+UWV's department that decides which AI use is acceptable. Within Ditto's contracts it chooses the AI use per project, and it checks laws and norms. See ADR-0040.
+
 **AI-filled**  
 Ledger status for a greenfield gap filled by AI because no person decided. See ADR-0009 and ADR-0011.
 
@@ -50,6 +53,9 @@ UWV's repository of secure-coding rules and coding guidelines. Part of the UWV l
 **Escalation**  
 Sending a question an agent must not decide (unclear law, legal risk) to the committee or a board member.
 
+**Evaluation**  
+Judging a release against its business goal and quality goals. Feeds the change-or-phase-out gate. See ADR-0043.
+
 **External I/O layer**  
 The layer between the rebuilt system and the outside world: handles missing connections, offers a test API, and simulates external systems.
 
@@ -64,6 +70,9 @@ An agent session that did not make the change it checks. Checks run in a fresh s
 
 **Glossary**  
 This list. Every term has one meaning; where needed it also names the words not to use for it. Retired terms may not be used in new text.
+
+**Go/no-go gate**  
+One of four points where named, mandated people decide whether a project moves on: start, to acceptance and implementation, to production, and change or phase out. See ADR-0041.
 
 **Good enough**  
 Mandated domain experts can no longer tell the old and new system apart, and every deliberate difference is in the ledger. See ADR-0003.
@@ -116,6 +125,9 @@ Ontwikkeling, Test, Acceptatie, Productie: development, test, acceptance and pro
 **Parallel run**  
 Running legacy and rebuilt systems side by side on production data while mandated experts compare them.
 
+**Phase-out**  
+Switching off a replaced legacy system after a gate decision, with users informed and data, code and extracted behaviour archived. See ADR-0042.
+
 **Plan structure check**  
 The check that the plan has no dependency cycles, no dependency on a missing item, and a work item for every SSOT rule. See ADR-0039.
 
@@ -158,3 +170,6 @@ Replaced by the Grounded check and the SSOT health checks (ADR-0037).
 
 **Self-improving (of the SSOT)**  
 Replaced by SSOT health checks: the checks refuse bad changes; they do not improve the spec.
+
+**AI division**  
+Replaced by AI department.

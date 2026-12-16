@@ -11,6 +11,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0001](0001-ssot-is-the-hub.md) | SSOT is the hub | Accepted |
 | [ADR-0003](0003-accountability-instead-of-proof.md) | Accountability instead of proof | Accepted |
 | [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
+| [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md) | UWV's AI department chooses the AI use within Ditto's contracts | Accepted |
 | [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
 | [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
 
@@ -69,6 +70,14 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0026](0026-demo-releases-versus-production-releases.md) | Demo releases versus production releases | Proposed |
 | [ADR-0027](0027-canary-and-rollback-triggers.md) | Canary and rollback triggers | Proposed |
 | [ADR-0028](0028-data-integrity-after-a-rollback.md) | Data integrity after a rollback | Placeholder |
+
+## Gates, monitoring and phase-out
+
+| # | Decision | Status |
+|---|---|---|
+| [ADR-0041](0041-go-no-go-gates.md) | Go/no-go gates | Accepted |
+| [ADR-0043](0043-monitoring-and-evaluation.md) | Monitoring and evaluation | Accepted |
+| [ADR-0042](0042-phasing-out-the-legacy-system.md) | Phasing out the legacy system | Accepted |
 
 ## Organisation and scope
 

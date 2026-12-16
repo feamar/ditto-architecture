@@ -15,7 +15,7 @@ Reviewers need to know what Ditto does not cover.
 
 ## Decision Outcome
 
-* Out of scope: in-depth checking of laws and norms (UWV's AI division; possible extension).
+* Out of scope: in-depth checking of laws and norms (UWV's AI department; possible extension).
 * UWV layer, not per project: infrastructure, environments and hardware.
 * Deferred: data integrity after rollback (ADR-0028); how UWV communicates Ditto to the public.
 

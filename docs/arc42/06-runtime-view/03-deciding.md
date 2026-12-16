@@ -25,6 +25,10 @@ Settle anything that needs a decision quickly, on clear authority.
 
 Trained domain experts and policy people (the committee); mandated technical experts; a board member for legal risk; later, UWV impact assessors.
 
+## AI use
+
+AI MUST NOT decide. AI MAY prepare questions and summarise comments; people decide. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+
 ## Current methods (pluggable)
 
 - An open wiki where experts comment in spare minutes.

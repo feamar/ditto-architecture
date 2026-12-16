@@ -14,7 +14,7 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 | Legacy system (e.g. IMF) | Source of extracted behaviour; the default authority |
 | Rebuilt system | What Ditto produces and releases |
 | UWV layer | Provides Enterprise Repo, CI/CD, OTAP environments and hardware |
-| AI division | Checks laws and norms; outside Ditto's scope |
+| UWV's AI department | Chooses the AI use within Ditto's contracts; checks laws and norms |
 
 ## Three layers
 
@@ -26,7 +26,7 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 
 ## Out of scope
 
-- In-depth checking of laws and norms (UWV's AI division; possible extension).
+- In-depth checking of laws and norms (UWV's AI department; possible extension).
 - Infrastructure lead times per project (UWV layer).
 - Deferred: data integrity after a rollback; how UWV tells the public about Ditto.
 
