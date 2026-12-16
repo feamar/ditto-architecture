@@ -1,0 +1,30 @@
+---
+status: accepted
+date: 2026-12-16
+decision-makers: architecture owner
+---
+# ADR-0019: The plan enables parallel building
+
+## Context and Problem Statement
+
+Not every part of the system has to be built one after another.
+
+## Considered Options
+
+* Not recorded yet; only one option was discussed.
+
+## Decision Outcome
+
+* The implementation plan MUST mark which parts are independent, so different agents can build them in parallel.
+
+### Consequences
+
+* Build time drops; the safety of the split is covered by ADR-0020.
+
+### Confirmation
+
+The plan marks every part as independent or dependent.
+
+## More Information
+
+Related: [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md), [ADR-0021](0021-plan-agent-instructions-on-parallel-pitfalls.md)

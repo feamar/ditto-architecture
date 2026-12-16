@@ -1,0 +1,41 @@
+# Architecture decision records
+
+Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto addition: rules in the Decision Outcome use MUST, MUST NOT and MAY, so agents can follow them. Every decision has a stable number; agents cite decisions by number. Accepted decisions are binding; proposed ones are still open.
+
+| # | Decision | Status |
+|---|---|---|
+| [ADR-0001](0001-ssot-is-the-hub.md) | SSOT is the hub | Accepted |
+| [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
+| [ADR-0003](0003-accountability-instead-of-proof.md) | Accountability instead of proof | Accepted |
+| [ADR-0004](0004-authority-order.md) | Authority order | Accepted |
+| [ADR-0005](0005-technical-experts-act-only-on-a-committee-mandate.md) | Technical experts act only on a committee mandate | Accepted |
+| [ADR-0006](0006-the-system-implements-policy-not-law.md) | The system implements policy, not law | Accepted |
+| [ADR-0007](0007-ditto-never-decides-on-unclear-law.md) | Ditto never decides on unclear law | Accepted |
+| [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md) | Legal risk escalates to a board member | Accepted |
+| [ADR-0009](0009-decided-defaulted-and-ai-filled-are-recorded-apart.md) | Decided, defaulted and AI-filled are recorded apart | Accepted |
+| [ADR-0010](0010-ledger-entries-are-superseded-never-overwritten.md) | Ledger entries are superseded, never overwritten | Accepted |
+| [ADR-0011](0011-greenfield-ai-fills-gaps-iterate.md) | Greenfield: AI fills gaps, iterate | Accepted |
+| [ADR-0012](0012-decision-timebox-and-the-open-wiki.md) | Decision timebox and the open wiki | Accepted |
+| [ADR-0013](0013-experts-are-trained-before-deciding-alone.md) | Experts are trained before deciding alone | Accepted |
+| [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md) | Grounded: no rule without a traced test | Accepted |
+| [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
+| [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Proposed |
+| [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |
+| [ADR-0018](0018-size-of-domains-and-functions.md) | Size of domains and functions | Proposed |
+| [ADR-0019](0019-the-plan-enables-parallel-building.md) | The plan enables parallel building | Accepted |
+| [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md) | Parallel split: AI suggests, a person verifies | Accepted |
+| [ADR-0021](0021-plan-agent-instructions-on-parallel-pitfalls.md) | Plan-agent instructions on parallel pitfalls | Proposed |
+| [ADR-0022](0022-only-all-green-snapshots-reach-production.md) | Only all-green snapshots reach production | Accepted |
+| [ADR-0023](0023-release-flow.md) | Release flow | Accepted |
+| [ADR-0024](0024-external-i-o-layer.md) | External I/O layer | Accepted |
+| [ADR-0025](0025-parallel-run-gates-real-releases.md) | Parallel run gates real releases | Accepted |
+| [ADR-0026](0026-demo-releases-versus-production-releases.md) | Demo releases versus production releases | Proposed |
+| [ADR-0027](0027-canary-and-rollback-triggers.md) | Canary and rollback triggers | Proposed |
+| [ADR-0028](0028-data-integrity-after-a-rollback.md) | Data integrity after a rollback | Placeholder |
+| [ADR-0029](0029-three-layers.md) | Three layers | Accepted |
+| [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
+| [ADR-0031](0031-boundaries-of-ditto.md) | Boundaries of Ditto | Accepted |
+| [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
+| [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
+| [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
+| [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |

@@ -1,0 +1,13 @@
+# Lifecycle steps
+
+Ditto is descriptive, not prescriptive (ADR-0030). Each step is defined by a contract: what comes in, what goes out, and what must be true afterwards. The methods listed are current choices; any approach that meets the contract may replace them.
+
+- [Intake](01-intake.md): Turn a legacy system or a greenfield idea into a first draft of the SSOT.
+- [Difference analysis](02-difference-analysis.md): Find where the legacy code behaves differently from what was intended.
+- [Deciding](03-deciding.md): Settle anything that needs a decision quickly, on clear authority.
+- [Single source of truth](04-ssot.md): Hold the intended behaviour in a form domain experts can read and agents can build from.
+- [Tests](05-tests.md): Turn every SSOT rule into tests that can be trusted.
+- [Technical design](06-technical-design.md): Describe how the system will be built, in pieces an LLM can hold.
+- [Plan and build](07-plan-and-build.md): Build the system from the design, in parallel where safe, until every test is green.
+- [Release](08-release.md): Get an all-green code base into production with as little risk as possible, and an easy way back.
+- [Transparency dashboard](09-dashboard.md): Make everything that happens in a Ditto project visible.

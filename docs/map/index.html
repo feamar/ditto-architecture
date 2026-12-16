@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ditto architecture map</title>
+<meta name="claude:search" content="A clickable, zoomable architecture map of Ditto, an AI-driven development lifecycle framework for replacing legacy code. A compact overview diagram of blue and navy blocks with curved arrows links to detail views of intake, deciding, the single source of truth and its ledger, tests, design, the Grounded gate, release, the dashboard, the three layers and the boundaries. Under each diagram a short list explains the parts, rules and open questions. Works like a hyperlinked C4-style zoom map.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1320);--ink:light-dark(#0b2340,#e6eef8);--mute:light-dark(#5a6b80,#9db0c6);
+--panel:light-dark(#f3f7fc,#0f1d2f);--pline:light-dark(#d6e2ef,#22364f);
+--blue:light-dark(#0a6ed1,#2f86e0);--navy:light-dark(#0b2f5b,#1c4274);
+--pale:light-dark(#dcebfb,#14345c);--paleline:light-dark(#0a6ed1,#5aa2ec);
+--soft:light-dark(#ffffff,#132840);--line:light-dark(#8193aa,#7088a5);--red:light-dark(#c8102e,#ff7084)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+header.band{padding-bottom:12px}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:flex-start}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:15px;color:var(--mute);margin:0}
+.crumbs a{color:var(--blue);font-weight:700;text-decoration:none;padding:6px 0}
+.crumbs a:hover{text-decoration:underline}
+.draft{font-size:13px;color:var(--mute);border:1px solid var(--pline);border-radius:999px;padding:4px 12px;white-space:nowrap}
+h1{font-size:clamp(32px,4.2vw,44px);line-height:1.05;margin:6px 0 6px;font-weight:800;color:var(--ink)}
+.lead{font-size:17px;max-width:68ch;margin:0;color:var(--ink)}
+.dia{background:var(--panel);border:1px solid var(--pline);border-radius:12px;overflow-x:auto;padding:18px 12px}
+.dia svg{display:block;margin:0 auto;width:100%;height:auto}
+.dia.anim{overflow:hidden}
+.hint{font-size:14px;color:var(--mute);margin:8px 2px 0}
+.n rect{fill:var(--soft);stroke:var(--line);stroke-width:1.2}
+.n .t{font:700 14px "Source Sans 3",system-ui,sans-serif;fill:var(--ink)}
+.n .s{font:400 11.5px "Source Sans 3",system-ui,sans-serif;fill:var(--mute)}
+.k-hub rect{fill:var(--blue);stroke:none}.k-hub .t,.k-ext .t{fill:#fff}.k-hub .s,.k-ext .s{fill:#dceafa}
+.k-ext rect{fill:var(--navy);stroke:none}
+.k-src rect{fill:var(--pale);stroke:var(--paleline)}.k-src .t{fill:light-dark(#0b3a72,#e6eef8)}.k-src .s{fill:light-dark(#3d5f86,#b5c9e0)}
+.k-gate rect{fill:var(--soft);stroke:var(--red);stroke-width:2}.k-gate .t{fill:var(--red)}
+.k-out rect{fill:none;stroke:var(--line);stroke-dasharray:5 4}.k-out .t{fill:var(--mute)}
+.k-chip rect{fill:var(--soft);stroke:var(--pline)}.k-chip .t{font-size:13px;font-weight:600}
+.k-group rect{fill:none;stroke:var(--navy);stroke-width:1.4;stroke-dasharray:6 5}
+.gl{font:800 14px "Source Sans 3",system-ui,sans-serif;fill:var(--navy)}
+:root[data-theme=dark] .gl{fill:#9cc4f0}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .gl{fill:#9cc4f0}}
+.grp{fill:none;stroke:var(--blue);stroke-width:1.4;stroke-dasharray:7 6}
+.grl{font:800 14px "Source Sans 3",system-ui,sans-serif;fill:var(--blue)}
+.go{cursor:pointer;outline:none}
+.go:hover rect,.go:focus-visible rect{filter:drop-shadow(0 3px 6px rgba(11,35,64,.28))}
+.go:focus-visible rect{stroke:var(--red);stroke-width:2.5;stroke-dasharray:none}
+.badge circle{fill:var(--bg);stroke:var(--blue);stroke-width:1.5}.badge path{stroke:var(--blue);stroke-width:1.8}
+.e{fill:none;stroke:var(--line);stroke-width:1.6}
+.e.red{stroke:var(--red);stroke-dasharray:5 4}
+.el{font:600 12px "Source Sans 3",system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.el.red{fill:var(--red)}
+.below{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;margin-top:26px}
+.below h2{font-size:15px;font-weight:800;margin:0 0 8px;color:var(--mute)}
+.parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:0 24px}
+.parts li{border-top:1px solid var(--pline);padding:9px 0 10px;font-size:15px}
+.parts b{display:block;font-weight:700}
+.parts a{color:inherit;text-decoration:none;display:block}
+.parts a b{color:var(--blue)}.parts a b::after{content:" →"}
+.parts a:hover b{text-decoration:underline}
+.parts span{color:var(--mute)}
+.notes ul{margin:0 0 18px;padding-left:18px;font-size:15px}
+.notes li{margin:0 0 6px}
+.notes .op li::marker{color:var(--red)}
+.tbl{overflow-x:auto;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--pline);vertical-align:top}
+th{font-weight:800;color:var(--mute);font-size:14px}
+.st{font-size:13px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.st-agreed{background:var(--blue);color:#fff}.st-open{border:1.5px solid var(--red);color:var(--red)}.st-later{border:1.5px dashed var(--line);color:var(--mute)}
+footer.band{border-top:1px solid var(--pline);margin-top:24px}
+.all{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;align-items:center}
+.all span{color:var(--mute);font-weight:700;margin-right:4px}
+.all a{color:var(--blue);text-decoration:none;padding:6px 0}
+.all a.cur{color:var(--ink);font-weight:700}
+.all a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:760px){.below{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style>
+</head><body>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<header class="band"><div class="wrap">
+<div class="hd"><nav class="crumbs" id="crumbs" aria-label="Zoom path"></nav><span class="draft">Working draft · 16 Dec 2026</span></div>
+<h1 id="vt">Ditto at a glance</h1>
+<p class="lead" id="vl"></p>
+</div></header>
+
+<main class="band" style="padding-top:8px"><div class="wrap">
+<div class="dia" id="dia"></div>
+<p class="hint" id="hint">Click a block marked + to zoom in.</p>
+<div class="below">
+<section><h2>The parts</h2><ul class="parts" id="parts"></ul></section>
+<section class="notes" id="notes"></section>
+</div>
+<div id="extra"></div>
+</div></main>
+
+<footer class="band"><div class="wrap"><nav class="all" id="all" aria-label="Every view"></nav></div></footer>
+
+<script>
+{
+const V={
+overview:{t:'Ditto at a glance',l:'A hub, not a pipeline. Sources feed a single source of truth, everything built is generated from it, and anything that goes wrong flows back into it.',h:470,
+ g:[[205,20,765,330,'Ditto']],
+ n:[['intake',20,60,'src','Intake','harness or idea','intake','Legacy code is extracted by the harness; a greenfield project starts from an idea.'],
+ ['decide',20,200,'src','Deciding','open wiki','decide','Trained experts settle differences and defects in an open wiki, within hours.'],
+ ['ssot',230,120,'hub','SSOT','single source of truth','ssot','Flows, processes and rules domain experts can read. Every change is checked as valid spec.'],
+ ['ledger',230,250,'hub','Ledger','who decided what','ledger','Traces every rule to the authority that chose it: accountability instead of proof.'],
+ ['tests',420,60,'hub','Tests','DSL, hardened','tests','Generated from the SSOT, hardened by fuzzing and mutation testing.'],
+ ['design',420,200,'hub','HLD + LLD','technical design','design','Written by AI, verified by developers, within the Enterprise Repo rules.'],
+ ['plan',610,130,'hub','Plan','parallel, verified','build','Splits the work into parts agents can build in parallel; a person verifies.'],
+ ['build',790,130,'hub','Build agents','O · T · A','build','Iterate until every test is green, behind the Grounded gate.'],
+ ['release',790,270,'ext','Release','snapshot → canary','release','Snapshot, tag, artifacts, a parallel run with experts, canary with rollback.'],
+ ['dash',20,410,'soft','Dashboard','','dashboard','Everything measurable about a project, open for anyone to see.',200,44],
+ ['layers',240,410,'soft','Three layers','','layers','Open-source core, the UWV layer, and each project.',200,44],
+ ['bounds',460,410,'out','Boundaries and ADRs','','boundaries','What Ditto leaves to others, and the decisions on record.',200,44]],
+ e:[['intake','ssot'],['decide','ledger'],['ledger','ssot'],['ssot','tests'],['ssot','design'],['tests','plan'],['design','plan'],['plan','build'],['build','release'],
+ ['release','decide','defect → back to the wiki',{red:1,d:'M790 300C560 390 200 390 100 260',lx:440,ly:382}],
+ ['ssot','ssot','valid spec',{self:1}],['tests','tests','hardening',{self:1}],['build','build','until green',{self:1}]],
+ r:['Accountability instead of proof: every behaviour traces to someone with the authority to choose it.','Good enough means mandated experts can no longer tell old and new apart.','A defect in the product is a defect in the SSOT, fixed at the source.','With AI writing the code, decisions become the bottleneck. Ditto makes that visible.','Ditto is descriptive, not prescriptive: best-of-breed approaches plug into each step as technology and insight advance.']},
+
+intake:{p:'overview',t:'Intake',l:'Two ways in. A legacy system is reverse engineered; a greenfield idea is prototyped. Both end in a first draft of the SSOT.',h:250,
+ n:[['legacy',20,40,'src','Legacy system','COBOL, OpenVMS','','Old code plus whatever spec and documentation exist.'],
+ ['harness',210,40,'ext','McHarnas','extraction harness','','Reverse-engineering harness, built by McKinsey with engineers and business experts.'],
+ ['diff',400,40,'soft','Differences','code vs spec and law','diff','Compares extracted behaviour with the spec and the law, where they exist.'],
+ ['idea',20,170,'src','Greenfield idea','no legacy code','','A new system starts from an idea and its users.'],
+ ['proto',210,170,'hub','Idea framework','rapid prototypes','','Each round makes the idea more precise; AI fills the gaps.'],
+ ['draft',590,105,'hub','Draft SSOT','','ssot','The first version of the single source of truth.']],
+ e:[['legacy','harness'],['harness','diff'],['diff','draft'],['idea','proto'],['proto','draft'],['proto','proto','iterate',{self:1}]],
+ r:['Ditto must not fail on greenfield: it starts from the idea and grows more precise.','Greenfield gaps are AI-filled by default, and marked that way in the ledger.']},
+
+diff:{p:'intake',t:'Difference analysis',l:'Extracted behaviour is compared with whatever else is authoritative. Each difference is then settled with experts.',h:280,
+ n:[['code',20,30,'src','Extracted code','what it really does'],['spec',20,120,'src','Functional spec','if available'],['law',20,210,'src','Law','if available'],
+ ['cmp',210,120,'hub','Compare','whatever exists','','Code against the spec, the law, or both.'],
+ ['list',400,120,'soft','Difference list','IMF: about 503','','Each mismatch becomes an item in the wiki.'],
+ ['wiki',590,60,'src','Experts decide','technical + domain','wiki','Each difference is decided with experts, or defaults to the code.'],
+ ['ssot',590,180,'hub','SSOT','regenerated','ssot','Wiki and SSOT are regenerated after decisions.']],
+ e:[['code','cmp'],['spec','cmp'],['law','cmp'],['cmp','list'],['list','wiki'],['wiki','ssot']],
+ r:['A difference is never resolved silently: it is decided or defaulted, and the ledger says which.','In-depth checking of laws and norms is the AI division\'s job.']},
+
+decide:{p:'overview',t:'Deciding',l:'Anything that needs a decision goes into an open wiki. Trained experts settle it in spare minutes, and their mandate becomes a ledger entry.',h:250,
+ n:[['issue',20,40,'src','Open issue','difference, defect, gap','','A difference, a production defect, an AI-filled gap, or unclear law.'],
+ ['wiki',210,40,'hub','Open wiki','spare minutes','wiki','Trained experts comment when they have a few minutes.'],
+ ['mandate',400,40,'hub','Mandate','consensus of experts','','Experts agree and sign as a body.'],
+ ['ledger',590,40,'hub','Ledger','recorded','ledger','The decision is recorded with its authority.'],
+ ['backlog',780,40,'ext','Backlog','technical team','build','The change to the SSOT gets built.'],
+ ['auth',210,170,'soft','Who may decide','authority order','authority','Committee, then mandated technical experts, then the code as default.'],
+ ['silence',400,170,'soft','No answer','code stands','','Legacy: logged as defaulted. Greenfield: AI fills the gap.'],
+ ['esc',590,170,'gate','Escalation','legal risk, unclear law','escalation','Ditto never decides these itself.']],
+ e:[['issue','wiki'],['wiki','mandate'],['mandate','ledger'],['ledger','backlog'],['auth','wiki','who counts',{d:'M290 170V100',lx:250,ly:140}],
+ ['wiki','silence','timebox',{d:'M355 100C355 175 370 200 400 200',lx:402,ly:150}],
+ ['silence','ledger','defaulted',{d:'M560 200C610 200 625 150 630 100',lx:612,ly:146}],['esc','ledger']],
+ r:['Hours, preferably; one or two days at most.','Silence never invents anything: the legacy code stands, logged as defaulted, not decided.','Coding is now faster than deciding, so slow decisions leave teams idle.']},
+
+wiki:{p:'decide',t:'Open wiki',l:'A frictionless way to decide for the people whose time is most precious. Experts are trained together first, then decide on their own.',h:250,
+ n:[['train',20,40,'src','Guided sessions','with Ditto people','','New experts first work alongside people who know Ditto.'],
+ ['free',20,170,'src','Trained expert','spare minutes','','Once trained, experts comment on their own.'],
+ ['post',210,105,'soft','Issue posted','one per page'],
+ ['comm',400,105,'hub','Comments','open, asynchronous'],
+ ['cons',590,105,'hub','Consensus','becomes a mandate','ledger','Recorded in the ledger.'],
+ ['ssot',780,40,'hub','SSOT','updated','ssot'],
+ ['backlog',780,170,'ext','Backlog','technical team','build']],
+ e:[['train','free','after a few sessions'],['free','post'],['post','comm'],['comm','cons'],['cons','ssot'],['cons','backlog']],
+ r:['Experts get the freedom to decide alone only after guided sessions.','Hours, preferably; one or two days at most.']},
+
+authority:{p:'decide',t:'Who may decide',l:'The system implements policy, not law. The committee decides first, mandated technical experts take over in the long run, and the legacy code is the default.',h:410,
+ n:[['law',20,40,'src','Law','never implemented directly'],
+ ['policy',20,160,'src','Policy','law, translated','','What the system actually implements.'],
+ ['board',290,30,'gate','Board member','legal risk','escalation','Final word on legal risk; may delegate to a cluster leader.',220],
+ ['com',290,130,'hub','1 · Committee','domain experts + policy','','Decides first, and may revisit its own decisions.',220],
+ ['tech',290,230,'hub','2 · Technical experts','by committee mandate','','Continuous service; may fix practical production problems; carry the responsibility long term.',220],
+ ['code',290,330,'soft','3 · Legacy code','default on silence','','The extracted truth stands when nobody decides.',220],
+ ['impact',590,130,'src','Impact assessors','policy voice later','','UWV people who weigh law and policy changes once the committee is gone.']],
+ e:[['law','policy'],['policy','com'],['com','board','legal risk'],['com','tech','mandate'],['tech','code','silence'],['impact','com']],
+ r:['Nobody takes authority; it is always handed down, and every mandate is a ledger entry.','Over time, authority moves from the committee to the mandated technical experts.','When law is unclear, Ditto never decides: it escalates.']},
+
+escalation:{p:'decide',t:'Escalation',l:'Two things Ditto never decides on its own: what unclear law means, and whether to accept a legal risk.',h:240,
+ n:[['unclear',20,40,'src','Unclear law'],['never',210,40,'gate','Ditto never decides','logged, not guessed'],['com',400,40,'hub','Committee','','authority','Decides what unclear law means for policy.'],
+ ['risk',20,160,'src','Legal risk','legacy or greenfield'],['dash',210,160,'soft','Dashboard','visible to all','dashboard','Open legal risks are shown until someone decides.'],['board',400,160,'gate','Board member','or a cluster leader','','The final, named, accountable person.'],
+ ['ledger',590,100,'hub','Ledger','decided or defaulted','ledger']],
+ e:[['unclear','never'],['never','com'],['risk','dash'],['dash','board'],['com','ledger'],['board','ledger']],
+ r:['These initiatives need board support anyway: without it, pipelines and environments take longer than the rebuild.']},
+
+ssot:{p:'overview',t:'Single source of truth',l:'The centre of Ditto. Every change is recorded with its authority and checked as valid spec before it is committed.',h:390,
+ n:[['in1',20,60,'src','Intake','','intake'],['in2',20,160,'src','Differences','','diff'],['in3',20,260,'src','Decisions','','decide'],
+ ['check',240,160,'gate','Valid spec?','every commit','','No contradictions, no ambiguity, every term in the glossary, no open foot guns.'],
+ ['rej',240,290,'soft','Not valid','back to the wiki','wiki'],
+ ['ssot',430,20,'group','SSOT','','','',190,350],
+ ['c1',445,55,'chip','User flows','','','',160,38],['c2',445,103,'chip','Processes','','','Background processes.',160,38],['c3',445,151,'chip','Business rules','','','',160,38],
+ ['c4',445,199,'chip','PRD drill-down','','','At least PRD-level detail, with foot guns disambiguated.',160,38],['c5',445,247,'chip','Glossary','','','One meaning per term.',160,38],
+ ['c6',445,300,'hub','Ledger','','ledger','Who decided what, on whose authority.',160,54],
+ ['tests',800,100,'hub','Tests','','tests'],['design',800,220,'hub','HLD + LLD','','design']],
+ e:[['in1','check'],['in2','check'],['in3','check'],['check','ssot'],['check','rej','reject'],['ssot','tests'],['ssot','design']],
+ r:['Nothing changes the SSOT without a ledger entry and a passed valid-spec check.','Written for domain experts, so they can judge whether the system implements policy well.','When law or policy changes, impact assessors can point at the exact rule to change.']},
+
+ledger:{p:'ssot',t:'The ledger',l:'Every rule traces back to an authoritative source. Entries are superseded, never overwritten, so anyone can see what the system did then and why it changed.',h:310,
+ n:[['entry',20,105,'hub','Ledger entry','rule · source · mandate|status · date · supersedes','','',200,90],
+ ['dec',290,30,'soft','Decided','by a mandated body'],['def',290,130,'soft','Defaulted','nobody chose'],['ai',290,230,'soft','AI-filled','greenfield gap'],
+ ['sup',520,30,'src','Superseded','never overwritten','','A body may revisit a decision, for example when the law changes; both stay visible.',200],
+ ['mand',520,130,'src','Mandates','are entries too','','So every later change traces back to the committee.',200],
+ ['sign',520,230,'src','Sign-offs','e.g. the parallel split','','Human-in-the-loop approvals are recorded the same way.',200]],
+ e:[['entry','dec'],['entry','def'],['entry','ai'],['dec','sup','revisited']],
+ r:['Decided, defaulted and AI-filled stay apart, so reviewers see which behaviour no person chose.','Old and new entries both stay visible.']},
+
+build:{p:'overview',t:'Build',l:'Tests and design are generated from the SSOT within the Enterprise Repo rules. The plan splits the work, Grounded guards it, and agents build until green.',h:410,
+ n:[['ssot',20,150,'hub','SSOT','','ssot'],
+ ['tests',210,60,'hub','Tests','DSL','tests'],['design',210,220,'hub','HLD + LLD','','design'],
+ ['repo',210,330,'ext','Enterprise Repo','secure coding','','Secure-coding rules and coding guidelines for all design and code.'],
+ ['plan',420,150,'hub','Plan','parallel, verified','','AI suggests which parts can be built in parallel; a person verifies and signs off.'],
+ ['gate',610,150,'gate','Grounded','rule → test','gate','No moving forward unless every rule has a traced test.'],
+ ['agents',800,150,'hub','Build agents','O · T · A','','Independent parts are built in parallel, iterating until every test is green.'],
+ ['rel',800,290,'ext','Release','','release']],
+ e:[['ssot','tests'],['ssot','design'],['tests','plan'],['design','plan'],['repo','design'],['repo','plan','',{d:'M370 360C460 360 500 280 500 210'}],
+ ['plan','gate'],['gate','agents'],['agents','rel'],['tests','tests','hardening',{self:1}],['agents','agents','until green',{self:1}]],
+ r:['AI writes tests, designs, plan and code; developers verify the designs.','Test quality matters as much as code quality, because the tests are AI-written too.'],
+ o:['Instructions for the plan agent on common parallel pitfalls.']},
+
+tests:{p:'build',t:'Tests',l:'Behaviour- and test-driven tests in a DSL, generated from the SSOT and hardened automatically.',h:250,
+ n:[['ssot',20,100,'hub','SSOT rules','','ssot'],['gen',210,100,'hub','Generated tests','BDD / TDD in a DSL'],['fuzz',420,40,'soft','Fuzzing','unexpected input'],['mut',420,160,'soft','Mutation testing','break code on purpose','','The tests must notice when the code is broken deliberately.'],['adr',630,100,'gate','How deep?','depth vs iteration time']],
+ e:[['ssot','gen'],['gen','fuzz'],['gen','mut'],['fuzz','adr'],['mut','adr']],
+ o:['Where the boundary lies between hardening depth and iteration time. Never 100% either way.']},
+
+design:{p:'build',t:'Technical design',l:'A high-level and a low-level design, borrowed from RUP, written by AI and verified by developers. The system is cut into pieces an LLM can hold.',h:300,
+ n:[['ssot',20,110,'hub','SSOT','','ssot'],['hld',210,50,'hub','HLD','main choices'],['lld',210,170,'hub','LLD','low-level choices'],['dev',420,110,'src','Developers verify','AI writes, people check'],['repo',420,220,'ext','Enterprise Repo','secure coding'],['dom',630,50,'soft','Domains','units of the system'],['fn',630,170,'soft','Functions','fit an LLM context','','Small enough that an LLM stays accurate instead of hallucinating.']],
+ e:[['ssot','hld'],['ssot','lld'],['hld','dev'],['lld','dev'],['repo','dev'],['dev','dom'],['dom','fn']],
+ o:['How large a domain and a function may be.']},
+
+gate:{p:'build',t:'Grounded',l:'Agents may not move forward unless every rule has a traced test. A hardening agent checks every rule is implemented, and sensibly.',h:240,
+ n:[['rules',20,90,'hub','Every rule','in the SSOT'],['trace',210,90,'hub','Traced test','rule → test → code'],['agent',400,90,'gate','Hardening agent','implemented? sensible?'],['go',610,30,'soft','Move forward','to build agents','build'],['stop',610,150,'gate','Stop','untested rule blocks']],
+ e:[['rules','trace'],['trace','agent'],['agent','go','yes'],['agent','stop','no']],
+ r:['No exceptions for agents.','On the dashboard: rules without tests, always zero.'],
+ o:['What "makes sense" means for the hardening agent.']},
+
+release:{p:'overview',t:'Release',l:'Only an all-green code base is snapshotted. It runs on the real server behind an I/O layer, is compared with the old system, and goes live by canary.',h:260,
+ n:[['green',20,40,'hub','All green on A','','build'],['snap',210,40,'ext','Snapshot','all-green only'],['tag',400,40,'ext','Tag','release tag'],['art',590,40,'ext','Artifacts','builds'],['io',780,40,'ext','Target server','behind the I/O layer','io'],
+ ['par',780,170,'gate','Parallel run','experts compare','parallel'],['can',590,170,'hub','Canary','blue / green','canary'],['prod',400,170,'ext','Production'],['met',210,170,'soft','Metrics','CPU · memory · logs'],['fb',20,170,'src','Back to SSOT','via the wiki','decide']],
+ e:[['green','snap'],['snap','tag'],['tag','art'],['art','io'],['io','par'],['par','can'],['can','prod'],['prod','met'],['met','fb','regression',{red:1}]],
+ r:['Nothing is tried out in the street: only all-green snapshots reach production.','Early releases may be demos. An agile artifact needs no parallel run; real canary releases do.']},
+
+io:{p:'release',t:'External I/O layer',l:'The rebuild runs on its real production server before it is connected to anything.',h:260,
+ n:[['app',20,100,'hub','Rebuilt system','on target server'],['io',240,100,'ext','I/O layer','between system and world'],['miss',460,20,'soft','Missing links','keeps working'],['api',460,100,'soft','Test API','drive it for tests'],['sim',460,180,'soft','Simulators','stand-in web pages','','Web pages stand in for external systems until they are connected.']],
+ e:[['app','io'],['io','miss'],['io','api'],['io','sim']],
+ o:['How each simulator is checked against the real system.']},
+
+parallel:{p:'release',t:'Parallel run',l:'Before the legacy system is switched off, mandated domain experts use both on production data until they find no more differences.',h:250,
+ n:[['prod',20,100,'src','Production data','migrated'],['old',210,40,'ext','Legacy system'],['neu',210,160,'hub','Rebuild'],['exp',420,100,'gate','Domain experts','mandated'],['done',630,40,'soft','Good enough','no differences, set time'],['diff',630,160,'src','Difference','to the wiki','decide']],
+ e:[['prod','old'],['prod','neu'],['old','exp'],['neu','exp'],['exp','done'],['exp','diff']],
+ r:['Experts compare output products, such as a citizen asking to read their file.','Running on production data also validates the data migration.'],
+ o:['How long "no differences" has to last, and who mandates the experts.']},
+
+canary:{p:'release',t:'Canary and rollback',l:'Standard DevOps: release to a few first, watch closely, and switch back to blue in one move.',h:300,
+ n:[['art',20,100,'ext','Artifacts','tagged builds'],['users',210,30,'src','Power users','told first'],['green',210,170,'hub','Canary','on green'],['met',420,30,'soft','Metrics','past threshold'],['bug',420,170,'src','Bug report','by a power user'],['blue',630,100,'gate','Back to blue','one switch'],['integ',630,220,'out','Data check','placeholder ADR','boundaries']],
+ e:[['art','users'],['art','green'],['green','met'],['green','bug'],['met','blue','threshold'],['bug','blue'],['bug','integ']],
+ r:['A reported bug also goes back to the SSOT as a defect.'],
+ o:['Repairing data written during a failed canary. Not urgent: UWV documents rather than pays out instantly.']},
+
+dashboard:{p:'overview',t:'Transparency dashboard',l:'Measure as much as possible. Teams should want transparency themselves, and show government how to handle it.',h:200,
+ n:[['dora',20,30,'soft','Process metrics','DORA · lead time · MTTR · MTTD','','',200],['burn',240,30,'soft','Difference burn-down','fixed · kept · escalated','','',200],['led',460,30,'soft','Ledger health','decided · defaulted · AI-filled','ledger','',200],
+ ['ai',20,120,'soft','AI credits','use · effect · waste','','A prototype already exists.',200],['unt',240,120,'gate','Rules without tests','always zero','gate','',200],['legal',460,120,'gate','Open legal risks','until a board member decides','escalation','',200]],
+ e:[],
+ r:['Infra and hardware lead times live on the UWV layer\'s dashboard, not the project\'s.'],
+ o:['The full metric set; this is a start.']},
+
+layers:{p:'overview',t:'Three layers',l:'An open-source core anyone can inspect, a UWV layer set up once, and the projects that use both.',h:320,
+ n:[['core',20,20,'hub','Open-source core','Ditto process + Claude Code plugin (MIT)','','Anyone can review how Ditto works.',680,56],
+ ['uwv',20,96,'group','UWV layer','','','',680,120],
+ ['board',35,138,'ext','Board sponsorship','','','',150,56],['repo',200,138,'ext','Enterprise Repo','','','',150,56],['cicd',365,138,'ext','CI/CD and OTAP','','','',150,56],['aid',530,138,'out','AI division','laws and norms','','Checks laws and norms; a possible extension.',155,56],
+ ['p1',20,236,'soft','Project: IMF','first use case','overview','',220],['p2',250,236,'soft','Next rebuild','its own SSOT','','',220],['p3',480,236,'soft','Greenfield','starts from an idea','','',220]],
+ e:[],
+ r:['A project should not rebuild or report on what the UWV layer provides once.'],
+ o:['Where exactly the line runs between the core and the UWV layer.']},
+
+boundaries:{p:'overview',t:'Boundaries and ADRs',l:'What Ditto leaves to others, and the architecture decisions so far. About forty are expected.',h:220,
+ n:[['core',250,80,'hub','Ditto project','','overview','',180],['law',20,20,'out','Law and norms','AI division'],['infra',470,20,'out','Infra, hardware','UWV layer','layers'],['roll',20,140,'out','Rollback data','later'],['comms',470,140,'out','Public story','later']],
+ e:[],
+ r:['Audiences: internal and external reviewers first, new team members always, the public later.','The handoff also feeds the AI that project teams use to define the process they follow, so it has to be readable by agents as well as people.']}
+};
+
+const ADR=[
+['The SSOT is the hub; everything is generated from it','agreed'],['Every SSOT commit passes a valid-spec check by agents','agreed'],['Accountability instead of proof: every rule traces to an authority','agreed'],
+['Authority order: committee, then mandated technical experts, then the legacy code','agreed'],['Technical experts act only on a committee mandate','agreed'],
+['The system implements policy, not law','agreed'],['Ditto never decides on unclear law','agreed'],['Legal risk goes to a board member, possibly delegated','agreed'],
+['Decided, defaulted and AI-filled are recorded apart','agreed'],['Ledger entries are superseded, never overwritten','agreed'],
+['Greenfield: AI fills gaps by default; iterate rather than aim to be right first time','agreed'],['Decision timebox: hours, one or two days at most','agreed'],
+['Experts are trained in guided sessions before deciding alone','agreed'],['Grounded: no moving forward with a rule that has no traced test','agreed'],
+['Design and code follow the Enterprise Repo\'s secure-coding rules and guidelines','agreed'],
+['What "makes sense" means for the hardening agent','open'],['Hardening depth versus iteration time','open'],['Size of domains and functions','open'],
+['The plan marks independent parts, so agents can build them in parallel','agreed'],['Parallel building is safe because AI suggests the split and a person verifies it','agreed'],
+['The person\'s sign-off on the parallel split is a ledger entry','agreed'],['Instructions for the plan agent on parallel pitfalls, kept in the open-source core','open'],
+['Only all-green snapshots from A go to production','agreed'],['Release flow: snapshot, tag, artifacts, then the target server','agreed'],
+['External I/O layer in front of the target server','agreed'],['Demo releases versus production releases, and their gates','open'],
+['Canary rollback triggers and thresholds','open'],['Ditto is descriptive, not prescriptive: best-of-breed approaches plug into each lifecycle step','agreed'],['A GitHub repository is the communication layer for the handoff','agreed'],
+['Data integrity after a rollback','later'],['Three layers: open-source core, UWV layer, project','agreed']];
+
+const P=Object.fromEntries(Object.entries(V).map(([k,v])=>[k,v.p]));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const node=a=>({id:a[0],x:a[1],y:a[2],k:a[3],t:a[4],s:a[5]||'',go:a[6]||'',d:a[7]||'',w:a[8]||160,h:a[9]||60});
+
+function route(a,b,o){
+ if(o&&o.d)return{d:o.d,lx:o.lx,ly:o.ly,an:'middle'};
+ if(a===b){const c=a.x+a.w/2;return{d:`M${c-26} ${a.y}C${c-26} ${a.y-42} ${c+26} ${a.y-42} ${c+26} ${a.y}`,lx:c,ly:a.y-40,an:'middle',self:1}}
+ const ax=a.x+a.w/2,ay=a.y+a.h/2,bx=b.x+b.w/2,by=b.y+b.h/2;let x1,y1,x2,y2,d;
+ if(b.x>=a.x+a.w-2||b.x+b.w<=a.x+2){const r=b.x>=a.x+a.w-2;x1=r?a.x+a.w:a.x;x2=r?b.x:b.x+b.w;y1=ay;y2=by;const k=Math.max(22,Math.abs(x2-x1)/2)*(r?1:-1);
+  d=y1===y2?`M${x1} ${y1}H${x2}`:`M${x1} ${y1}C${x1+k} ${y1} ${x2-k} ${y2} ${x2} ${y2}`;return{d,lx:(x1+x2)/2,ly:(y1+y2)/2-7,an:'middle'}}
+ const dn=b.y>=a.y+a.h-2;x1=ax;x2=bx;y1=dn?a.y+a.h:a.y;y2=dn?b.y:b.y+b.h;const k=Math.max(18,Math.abs(y2-y1)/2)*(dn?1:-1);
+ d=x1===x2?`M${x1} ${y1}V${y2}`:`M${x1} ${y1}C${x1} ${y1+k} ${x2} ${y2-k} ${x2} ${y2}`;return{d,lx:(x1+x2)/2+8,ly:(y1+y2)/2+4,an:'start'};
+}
+
+function draw(v){
+ const N={};v.n.forEach(a=>{const n=node(a);N[n.id]=n});
+ const W=Math.max(...Object.values(N).map(n=>n.x+n.w),...(v.g||[]).map(g=>g[0]+g[2]))+20;
+ const grp=(v.g||[]).map(([x,y,w,h,l])=>`<rect class="grp" x="${x}" y="${y}" width="${w}" height="${h}" rx="14"/><text class="grl" x="${x+14}" y="${y+22}">${esc(l)}</text>`).join('');
+ const edges=v.e.map(([f,t,l,o])=>{const r=route(N[f],N[t],o);const red=(o&&o.red)||r.self;
+  return `<path class="e${red?' red':''}" d="${r.d}" marker-end="url(#${red?'mr':'ma'})"/>`+(l?`<text class="el${red?' red':''}" x="${r.lx}" y="${r.ly}" text-anchor="${r.an}">${r.self?'↻ ':''}${esc(l)}</text>`:'')}).join('');
+ const nodes=Object.values(N).map(n=>{const go=n.go&&V[n.go];const cx=n.x+n.w/2;
+  const a=go?` data-go="${n.go}" tabindex="0" role="link" aria-label="Zoom in: ${esc(V[n.go].t)}"`:'';
+  if(n.k==='group')return `<g class="n k-group"><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="14"/><text class="gl" x="${n.x+14}" y="${n.y+22}">${esc(n.t)}</text></g>`;
+  const sub=n.s?n.s.split('|'):[];const tot=17+14*sub.length;let y=n.y+n.h/2-tot/2+13;
+  let tx=`<text class="t" x="${cx}" y="${y}" text-anchor="middle">${esc(n.t)}</text>`;
+  sub.forEach((s,i)=>{tx+=`<text class="s" x="${cx}" y="${y+16+14*i}" text-anchor="middle">${esc(s)}</text>`});
+  const b=go?`<g class="badge"><circle cx="${n.x+n.w-2}" cy="${n.y+2}" r="9"/><path d="M${n.x+n.w-6} ${n.y+2}h8M${n.x+n.w-2} ${n.y-2}v8"/></g>`:'';
+  return `<g class="n k-${n.k}${go?' go':''}"${a}><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="10"/>${tx}${b}</g>`}).join('');
+ return `<svg viewBox="0 -4 ${W} ${v.h+4}" style="max-width:${Math.round(W*1.08)}px;min-width:${Math.round(W*0.74)}px" role="img" aria-label="${esc(v.t)} diagram"><defs>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--line)"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker></defs>${grp}${edges}${nodes}</svg>`;
+}
+
+const $=id=>document.getElementById(id);
+const order=['overview','intake','diff','decide','wiki','authority','escalation','ssot','ledger','build','tests','design','gate','release','io','parallel','canary','dashboard','layers','boundaries'];
+function show(){
+ let id=(location.hash||'').slice(1);if(!V[id])id='overview';const v=V[id];
+ const chain=[];let c=id;while(c){chain.unshift(c);c=P[c]}
+ $('crumbs').innerHTML=chain.map((k,i)=>i<chain.length-1?`<a href="#${k}">${k==='overview'?'Ditto architecture':esc(V[k].t)}</a><span>›</span>`:`<span>${k==='overview'?'Ditto architecture':esc(V[k].t)}</span>`).join('');
+ $('vt').textContent=v.t;$('vl').textContent=v.l;
+ $('dia').innerHTML=draw(v);
+ $('hint').hidden=!v.n.some(a=>a[6]&&V[a[6]]);
+ $('parts').innerHTML=v.n.map(node).filter(n=>n.k!=='group'&&(n.d||n.go)).map(n=>{const inner=`<b>${esc(n.t)}</b><span>${esc(n.d||(n.go?'Zoom in for detail.':''))}</span>`;return `<li>${n.go&&V[n.go]?`<a href="#${n.go}">${inner}</a>`:inner}</li>`}).join('');
+ $('notes').innerHTML=(v.r?`<h2>Rules</h2><ul>${v.r.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(v.o?`<h2>Still open</h2><ul class="op">${v.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'');
+ $('extra').innerHTML=id==='boundaries'?`<div class="tbl"><table class="stack"><thead><tr><th>Decisions so far</th><th>Status</th></tr></thead><tbody>${ADR.map(([t,s])=>`<tr><td>${esc(t)}</td><td><span class="st st-${s}">${s==='later'?'placeholder':s}</span></td></tr>`).join('')}</tbody></table></div>`:'';
+ $('all').innerHTML='<span>Every view</span>'+order.map(k=>`<a href="#${k}"${k===id?' class="cur" aria-current="page"':''}>${esc(V[k].t)}</a>`).join('');
+}
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+let prev=null,busy=false;
+function origin(svg,g){const r=g.getBoundingClientRect(),s=svg.getBoundingClientRect();return `${r.left+r.width/2-s.left}px ${r.top+r.height/2-s.top}px`}
+function zoomTo(id,g){
+ if(busy)return;const svg=$('dia').querySelector('svg');
+ if(still.matches||!svg.animate){location.hash=id;return}
+ busy=true;$('dia').classList.add('anim');svg.style.transformOrigin=origin(svg,g);
+ const a=svg.animate([{transform:'scale(1)',opacity:1},{transform:'scale(2.8)',opacity:0}],{duration:300,easing:'cubic-bezier(.55,0,.85,.45)',fill:'forwards'});
+ a.onfinish=()=>{busy=false;location.hash=id};
+}
+function arrive(id){
+ const svg=$('dia').querySelector('svg');const was=prev;prev=id;
+ if(!was||was===id||still.matches||!svg.animate)return;
+ let c=was,out=false;while(c=P[c])if(c===id)out=true;
+ $('dia').classList.add('anim');
+ let kf;
+ if(out){let child=was;while(P[child]!==id)child=P[child];const g=svg.querySelector(`[data-go="${child}"]`);if(g)svg.style.transformOrigin=origin(svg,g);kf=[{transform:'scale(2.8)',opacity:0},{transform:'scale(1)',opacity:1}]}
+ else kf=[{transform:'scale(.55)',opacity:0},{transform:'scale(1)',opacity:1}];
+ svg.animate(kf,{duration:340,easing:'cubic-bezier(.2,.6,.3,1)'}).onfinish=()=>$('dia').classList.remove('anim');
+ const d=$('dia').getBoundingClientRect();if(d.top<0)$('vt').scrollIntoView({block:'start'});
+}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)zoomTo(g.dataset.go,g)});
+document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();zoomTo(g.dataset.go,g)}});
+addEventListener('hashchange',()=>{show();arrive((location.hash||'').slice(1)in V?(location.hash||'').slice(1):'overview')});
+show();prev=(location.hash||'').slice(1)in V?(location.hash||'').slice(1):'overview';
+}
+</script>
+</body></html>

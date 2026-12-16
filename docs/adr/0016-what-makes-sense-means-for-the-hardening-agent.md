@@ -1,0 +1,30 @@
+---
+status: proposed
+date: 2026-12-16
+decision-makers: architecture owner
+---
+# ADR-0016: What 'makes sense' means for the hardening agent
+
+## Context and Problem Statement
+
+ADR-0014 asks the hardening agent to check that an implementation makes sense. That needs a definition an agent can apply.
+
+## Considered Options
+
+* Not recorded yet; only one option was discussed.
+
+## Decision Outcome
+
+* To be decided. Probably several ADRs.
+
+### Consequences
+
+* Open.
+
+### Confirmation
+
+To be decided together with the decision.
+
+## More Information
+
+Related: [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md)
