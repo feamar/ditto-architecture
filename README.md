@@ -47,8 +47,12 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 
 ## Audiences
 
-Internal and external reviewers first; new team members, who should be able to contribute within a day; the AI that project teams use to define their process; and later the public.
+Internal and external reviewers first; new project team members, who should be able to contribute to a project that uses Ditto within a day; the AI that project teams use to define their process; and later the public.
 
-## Contributing
+## About this repository
 
-Open an issue to question or propose a decision. Changes to decisions come as pull requests that add or supersede an ADR; existing ADRs are superseded, never rewritten.
+Ditto describes the people in a project that uses it (the project team), not the people who develop Ditto itself (the Ditto maintainers). This repository's own governance is therefore described here, not in the architecture:
+
+- The **architecture owner** decides on the ADRs and is named as their decision-maker.
+- Anyone can open an issue to question or propose a decision. Changes come as pull requests that add or change an ADR.
+- While the architecture is a working draft, the architecture owner corrects ADRs in place; the git history shows every change. Once reviewed, accepted ADRs are superseded, never rewritten.

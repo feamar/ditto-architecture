@@ -30,4 +30,10 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 - Infrastructure lead times per project (UWV layer).
 - Deferred: data integrity after a rollback; how UWV tells the public about Ditto.
 
+## Not described: the people who develop Ditto
+
+Ditto describes the people who work in a project that uses it: domain experts, technical experts, the board member, the project team and the others above. It does not describe the people who develop Ditto itself, the Ditto maintainers. How Ditto is maintained is not part of Ditto.
+
+This repository has its own governance, which is not part of the architecture: the architecture owner decides on the ADRs (see the README).
+
 See [ADR-0029](../adr/0029-three-layers.md) and [ADR-0031](../adr/0031-boundaries-of-ditto.md).

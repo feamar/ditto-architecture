@@ -11,6 +11,9 @@ UWV's department that decides which AI use is acceptable. Within Ditto's contrac
 **AI-filled**  
 Ledger status for a greenfield gap filled by AI because no person decided. See ADR-0009 and ADR-0011.
 
+**Architecture owner**  
+The Ditto maintainer who decides on this repository's ADRs and is named as their decision-maker. A role in maintaining Ditto, not one Ditto describes (see the README).
+
 **Assumption**  
 A belief the SSOT depends on that nobody chose. Recorded with what would prove it wrong, how that would be detected, how much breaks if it is wrong, and a fallback. See ADR-0037.
 
@@ -46,6 +49,9 @@ Ledger status for behaviour nobody chose: the legacy code stands. Never recorded
 
 **Difference**  
 A place where extracted legacy behaviour differs from the functional spec or the law.
+
+**Ditto maintainers**  
+The people who develop Ditto itself: its process, its open-source core and this architecture. Named only to tell them apart from a project team; Ditto does not describe their roles. The architecture owner is one of them.
 
 **DSL**  
 Domain-specific language in which agents write the SSOT's behaviours as scenarios. A deterministic implementation runs the scenarios as tests; people can read them. See ADR-0036.
@@ -149,6 +155,9 @@ A user who is told about changes before they go live and reports bugs during a c
 **Process rule**  
 A standing rule that every session follows, naming what enforces it: a script, a person at a named moment, or a file that must exist. Proposed in ADR-0046.
 
+**Project team**  
+The people who contribute to a project that uses Ditto, such as the IMF rebuild. Ditto describes their roles. Not to be confused with the Ditto maintainers.
+
 **RUP**  
 Rational Unified Process. Ditto's documentation standard for the SSOT and the technical design is derived from it. See ADR-0045.
 
@@ -200,3 +209,6 @@ Replaced by AI department.
 
 **Test generator**  
 Replaced by scenario agent and test implementation: agents write the tests, as scenarios in a DSL.
+
+**Team member**  
+Ambiguous. Use project team member or Ditto maintainer.

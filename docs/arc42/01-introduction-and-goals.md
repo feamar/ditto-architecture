@@ -30,6 +30,6 @@ See [section 10](10-quality-requirements.md) for how each goal is measured.
 | Domain experts and policy people (the committee) | A frictionless way to decide, in spare minutes |
 | Technical experts | Designs they can verify, and a system they can run and maintain |
 | Board | A named point of accountability for legal risk |
-| New team members | To understand the system well enough to contribute within a day |
+| New project team members | To understand Ditto well enough to contribute to a project that uses it within a day |
 | Project teams and their AI | A process they can follow without guessing |
 | The public (later) | Evidence that a public organisation uses AI responsibly |

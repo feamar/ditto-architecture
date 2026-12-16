@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-The handoff must be readable by reviewers, new team members and the AI that project teams use to define their process.
+The handoff must be readable by reviewers, new project team members and the AI that project teams use to define their process.
 
 ## Considered Options
 
