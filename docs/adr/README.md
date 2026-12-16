@@ -1,12 +1,23 @@
 # Architecture decision records
 
-Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto addition: rules in the Decision Outcome use MUST, MUST NOT and MAY, so agents can follow them. Every decision has a stable number; agents cite decisions by number. Accepted decisions are binding; proposed ones are still open.
+Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto addition: rules in the Decision Outcome use MUST, MUST NOT and MAY, so agents can follow them. Every decision has a stable number; agents cite decisions by number. Accepted decisions are binding; proposed ones are still open; superseded ones stay visible.
+
+Decisions we know are coming but have not written yet are in [upcoming.md](upcoming.md).
+
+## Principles
 
 | # | Decision | Status |
 |---|---|---|
 | [ADR-0001](0001-ssot-is-the-hub.md) | SSOT is the hub | Accepted |
-| [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
 | [ADR-0003](0003-accountability-instead-of-proof.md) | Accountability instead of proof | Accepted |
+| [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
+| [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
+| [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
+
+## Authority and the ledger
+
+| # | Decision | Status |
+|---|---|---|
 | [ADR-0004](0004-authority-order.md) | Authority order | Accepted |
 | [ADR-0005](0005-technical-experts-act-only-on-a-committee-mandate.md) | Technical experts act only on a committee mandate | Accepted |
 | [ADR-0006](0006-the-system-implements-policy-not-law.md) | The system implements policy, not law | Accepted |
@@ -14,10 +25,30 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md) | Legal risk escalates to a board member | Accepted |
 | [ADR-0009](0009-decided-defaulted-and-ai-filled-are-recorded-apart.md) | Decided, defaulted and AI-filled are recorded apart | Accepted |
 | [ADR-0010](0010-ledger-entries-are-superseded-never-overwritten.md) | Ledger entries are superseded, never overwritten | Accepted |
+
+## Deciding
+
+| # | Decision | Status |
+|---|---|---|
 | [ADR-0011](0011-greenfield-ai-fills-gaps-iterate.md) | Greenfield: AI fills gaps, iterate | Accepted |
 | [ADR-0012](0012-decision-timebox-and-the-open-wiki.md) | Decision timebox and the open wiki | Accepted |
 | [ADR-0013](0013-experts-are-trained-before-deciding-alone.md) | Experts are trained before deciding alone | Accepted |
+
+## SSOT and checks
+
+| # | Decision | Status |
+|---|---|---|
+| [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
+| [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
+| [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |
+| [ADR-0038](0038-checks-are-independent-and-proven.md) | Checks are independent and proven | Accepted |
 | [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md) | Grounded: no rule without a traced test | Accepted |
+
+## Tests, design, plan and build
+
+| # | Decision | Status |
+|---|---|---|
+| [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |
 | [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
 | [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Superseded |
 | [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |
@@ -25,6 +56,12 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0019](0019-the-plan-enables-parallel-building.md) | The plan enables parallel building | Accepted |
 | [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md) | Parallel split: AI suggests, a person verifies | Accepted |
 | [ADR-0021](0021-plan-agent-instructions-on-parallel-pitfalls.md) | Plan-agent instructions on parallel pitfalls | Proposed |
+| [ADR-0039](0039-plan-structure-check.md) | Plan structure check | Accepted |
+
+## Release
+
+| # | Decision | Status |
+|---|---|---|
 | [ADR-0022](0022-only-all-green-snapshots-reach-production.md) | Only all-green snapshots reach production | Accepted |
 | [ADR-0023](0023-release-flow.md) | Release flow | Accepted |
 | [ADR-0024](0024-external-i-o-layer.md) | External I/O layer | Accepted |
@@ -32,14 +69,11 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0026](0026-demo-releases-versus-production-releases.md) | Demo releases versus production releases | Proposed |
 | [ADR-0027](0027-canary-and-rollback-triggers.md) | Canary and rollback triggers | Proposed |
 | [ADR-0028](0028-data-integrity-after-a-rollback.md) | Data integrity after a rollback | Placeholder |
+
+## Organisation and scope
+
+| # | Decision | Status |
+|---|---|---|
 | [ADR-0029](0029-three-layers.md) | Three layers | Accepted |
-| [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
 | [ADR-0031](0031-boundaries-of-ditto.md) | Boundaries of Ditto | Accepted |
-| [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
-| [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
-| [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
-| [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |
-| [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |
-| [ADR-0038](0038-checks-are-independent-and-proven.md) | Checks are independent and proven | Accepted |
-| [ADR-0039](0039-plan-structure-check.md) | Plan structure check | Accepted |
