@@ -41,6 +41,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | # | Decision | Status |
 |---|---|---|
 | [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md) | The SSOT follows a documentation standard derived from RUP | Accepted |
+| [ADR-0046](0046-the-ssot-s-document-set.md) | The SSOT's document set | Proposed |
 | [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
 | [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |

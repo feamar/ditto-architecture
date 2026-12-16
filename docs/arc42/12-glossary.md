@@ -17,6 +17,9 @@ A belief the SSOT depends on that nobody chose. Recorded with what would prove i
 **Authoritative source**  
 Anyone or anything allowed to decide behaviour: the committee, mandated technical experts, or (as default) the legacy code. See ADR-0004.
 
+**Behaviour**  
+One numbered user flow, background process or business rule in the SSOT, with its contract, failure cases, edge cases, source and ledger status. Proposed in ADR-0046.
+
 **Blue/green**  
 Two production environments. Blue runs the current version, green the new one. The load balancer switches between them.
 
@@ -98,6 +101,9 @@ The guarantee that people can carry on without AI after any step, because every 
 **Impact assessor**  
 A UWV person who weighs what a change in law or policy means for systems and procedures. Takes over the policy voice when the committee is gone.
 
+**Increment plan**  
+The SSOT document for one increment: what it is for and which behaviours it adds or changes. Derived from RUP's iteration plan. Proposed in ADR-0046.
+
 **Ledger**  
 The part of the SSOT that traces every rule to the authority that chose it. Entries are superseded, never overwritten.
 
@@ -140,8 +146,14 @@ Law translated into what the system must do. The SSOT describes policy, not law.
 **Power user**  
 A user who is told about changes before they go live and reports bugs during a canary.
 
+**Process rule**  
+A standing rule that every session follows, naming what enforces it: a script, a person at a named moment, or a file that must exist. Proposed in ADR-0046.
+
 **RUP**  
 Rational Unified Process. Ditto's documentation standard for the SSOT and the technical design is derived from it. See ADR-0045.
+
+**Scenario**  
+A behaviour expressed in a DSL and tagged with the behaviour's number. Tests are generated from scenarios. Proposed in ADR-0046.
 
 **Snapshot**  
 A frozen copy of an all-green code base, the only thing CI/CD may release.
@@ -163,6 +175,9 @@ What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/C
 
 **Valid-spec check**  
 One of the SSOT health checks: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
+
+**Vision**  
+The SSOT document that describes the whole system: problem, users, features, constraints and quality levels. Derived from RUP's Vision. Proposed in ADR-0046.
 
 ## Retired terms
 

@@ -29,7 +29,7 @@ Chosen option: "Every artifact readable and usable by people without AI", becaus
 
 ### Confirmation
 
-A person who did not take part can continue the next step from the documents alone, without AI.
+Reviewers can see that every artifact is plain, readable text in the documentation standard, that agent instructions are in plain language, and that no result exists only in an index or a model.
 
 ## More Information
 

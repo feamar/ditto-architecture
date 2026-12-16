@@ -4,6 +4,7 @@
 
 | ADR | What is open |
 |---|---|
+| [0046](../adr/0046-the-ssot-s-document-set.md) | The SSOT's document set (proposed) |
 | [0017](../adr/0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time |
 | [0018](../adr/0018-size-of-domains-and-functions.md) | Size of domains and functions |
 | [0021](../adr/0021-plan-agent-instructions-on-parallel-pitfalls.md) | Instructions for the plan agent |

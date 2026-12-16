@@ -1,0 +1,39 @@
+---
+status: proposed
+date: 2026-12-16
+decision-makers: architecture owner
+---
+# ADR-0046: The SSOT's document set
+
+## Context and Problem Statement
+
+ADR-0045 says the SSOT follows a documentation standard derived from RUP, but not which documents. People must be able to find their way through them without AI (ADR-0044), so each document needs a clear purpose and a clear point at which it is done.
+
+## Considered Options
+
+* The full RUP artefact set
+* A lean set derived from RUP, each document with a purpose and a ready point
+
+## Decision Outcome
+
+* Every document type MUST state what it is for, what it is written from, what it holds, and when it is ready.
+* Vision (from RUP's Vision): the whole system: the problem, the users, the core; every feature and the increment it belongs to; the constraints and quality levels that hold across the system, such as privacy, retention and languages; the later features the architecture must keep possible.
+* Increment plan (from RUP's iteration plan): what one increment is for, the features it releases, and the behaviours it adds or changes.
+* Behaviours (from RUP's use-case model and business rules): every user flow, background process and business rule, numbered once and never reused. Each MUST state its contract (inputs, outputs, what stays true), its failure cases and its edge cases, its source (ADR-0037) and its ledger status.
+* Scenarios: each behaviour in a DSL, tagged with the behaviour's number. Tests are generated from them (ADR-0036).
+* Standing documents, kept current in every step: the glossary, the foot guns, the assumptions, and the process rules. Each process rule MUST name what enforces it: a script, a person at a named moment, or a file that must exist. Open questions live in the open wiki (ADR-0012).
+* Architecture (from RUP's Software Architecture Document): the parts and the key flows. Every behaviour MUST be walked through the parts: which parts take part, in what order, and what state changes. A behaviour that cannot be walked through means the architecture is incomplete.
+* HLD for a change to the architecture; LLD for each work item, naming the files it adds or changes, the contracts that cross a boundary, and the tests with the behaviour numbers they cover.
+* For a legacy system, the extraction drafts the Vision and the Behaviours from the legacy code; every extracted behaviour cites its place in the code.
+
+### Consequences
+
+* Open: to be confirmed by the architecture owner.
+
+### Confirmation
+
+Every SSOT document names its type and has the four parts: for, written from, holds, ready when.
+
+## More Information
+
+Related: [ADR-0001](0001-ssot-is-the-hub.md), [ADR-0012](0012-decision-timebox-and-the-open-wiki.md), [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md), [ADR-0044](0044-people-can-continue-without-ai.md), [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md)

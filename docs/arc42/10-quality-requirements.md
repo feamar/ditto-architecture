@@ -14,4 +14,4 @@
 | Accountability | A project starts | UWV's AI department has signed off the AI use, recorded in the ledger | Agreed |
 | Accountability | Any go/no-go gate | Named people decided, recorded in the ledger with the evidence | Agreed; criteria open |
 | Accountability | A release has been live for a while | It is evaluated against its business goal | Agreed |
-| Continuity without AI | AI becomes unavailable halfway through a project | A person who did not take part continues the next step from the documents alone | Agreed |
+| Continuity without AI | A reviewer asks whether people could carry on if AI became unavailable | Every artifact is plain, readable text in the documentation standard; agent instructions are in plain language; nothing exists only in an index or model | Agreed |
