@@ -18,16 +18,23 @@ body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-
 .band{padding-block:clamp(20px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1120px;margin:0 auto}
 header.band{padding-bottom:12px}
-.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:flex-start}
+.hd{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 24px;align-items:flex-start}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:15px;color:var(--mute);margin:0}
 .crumbs a{color:var(--blue);font-weight:700;text-decoration:none;padding:6px 0}
 .crumbs a:hover{text-decoration:underline}
 .draft{font-size:13px;color:var(--mute);border:1px solid var(--pline);border-radius:999px;padding:4px 12px;white-space:nowrap}
 h1{font-size:clamp(32px,4.2vw,44px);line-height:1.05;margin:6px 0 6px;font-weight:800;color:var(--ink)}
 .lead{font-size:17px;max-width:68ch;margin:0;color:var(--ink)}
-.dia{background:var(--panel);border:1px solid var(--pline);border-radius:12px;overflow-x:auto;padding:18px 12px}
+.dia{background:var(--panel);border:1px solid var(--pline);border-radius:12px;overflow:hidden}
 .dia svg{display:block;margin:0 auto;width:100%;height:auto}
-.dia.anim{overflow:hidden}
+#svgwrap{overflow-x:auto;padding:18px 12px}
+.dia.anim #svgwrap{overflow:hidden}
+.dcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:12px 14px;border-bottom:1px solid var(--pline);background:var(--bg)}
+.dc{display:inline-flex;flex-direction:column;justify-content:center;line-height:1.15;min-height:44px;padding:5px 12px;border-radius:8px;border:1px solid var(--pline);text-decoration:none;color:var(--ink);background:var(--bg)}
+.dc small{font-size:11.5px;color:var(--mute)}.dc b{font-size:14px}
+a.dc b{color:var(--blue)}a.dc:hover{border-color:var(--blue)}a.dc:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.dc.cur{background:var(--blue);border-color:var(--blue);color:#fff}.dc.cur small{color:#dceafa}
+.dcrumbs .sep{color:var(--mute);font-weight:700}
 .hint{font-size:14px;color:var(--mute);margin:8px 2px 0}
 .n rect{fill:var(--soft);stroke:var(--line);stroke-width:1.2}
 .n .t{font:700 14px "Source Sans 3",system-ui,sans-serif;fill:var(--ink)}
@@ -94,7 +101,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
 <header class="band"><div class="wrap">
-<div class="hd"><nav class="crumbs" id="crumbs" aria-label="Zoom path"></nav><span class="draft">Working draft · 16 Dec 2026</span></div>
+<div class="hd"><span class="draft">Working draft · 16 Dec 2026</span></div>
 <nav class="tabs" id="tabs" aria-label="Views"></nav>
 <h1 id="vt">System context</h1>
 <p class="lead" id="vl"></p>
@@ -102,7 +109,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </div></header>
 
 <main class="band" style="padding-top:8px"><div class="wrap">
-<div class="dia" id="dia"></div>
+<div class="dia" id="dia"><nav class="dcrumbs" id="dcrumbs" aria-label="Zoom levels"></nav><div id="svgwrap"></div></div>
 <p class="hint" id="hint">Click a block marked + to zoom in.</p>
 <div class="below">
 <section><h2>The parts</h2><ul class="parts" id="parts"></ul></section>
@@ -348,10 +355,10 @@ const cur=()=>{const h=(location.hash||'').slice(1);return V[h]?h:DEF};
 function show(){
  const id=cur(),v=V[id],r=root(id);
  const chain=[];let c=id;while(c){chain.unshift(c);c=P[c]}
- $('crumbs').innerHTML=chain.map((k,i)=>i<chain.length-1?`<a href="#${k}">${esc(V[k].t)}</a><span>›</span>`:`<span>${esc(V[k].t)}</span>`).join('');
+ $('dcrumbs').innerHTML=chain.map((k,i)=>{const inner=`<small>Level ${i+1}</small><b>${esc(V[k].t)}</b>`;return i<chain.length-1?`<a class="dc" href="#${k}" title="Zoom out to ${esc(V[k].t)}">${inner}</a><span class="sep" aria-hidden="true">›</span>`:`<span class="dc cur" aria-current="page">${inner}</span>`}).join('');
  $('tabs').innerHTML=TABS.map(([k,t,s])=>`<a href="#${k}"${k===r?' class="on" aria-current="true"':''}><b>${t}</b><small>${s}</small></a>`).join('');
  $('vt').textContent=v.t;$('vl').textContent=v.l;$('tag').textContent=v.a||'';
- $('dia').innerHTML=draw(v);
+ $('svgwrap').innerHTML=draw(v);
  $('hint').hidden=!v.n.some(a=>a[6]&&V[a[6]]);
  $('parts').innerHTML=v.n.map(node).filter(n=>n.k!=='group'&&(n.d||n.go)).map(n=>{const inner=`<b>${esc(n.t)}</b><span>${esc(n.d||(n.go?'Zoom in for detail.':''))}</span>`;return `<li>${n.go&&V[n.go]?`<a href="#${n.go}">${inner}</a>`:inner}</li>`}).join('');
  $('notes').innerHTML=(v.r?`<h2>Rules</h2><ul>${v.r.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(v.o?`<h2>Still open</h2><ul class="op">${v.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'');
