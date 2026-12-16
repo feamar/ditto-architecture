@@ -7,7 +7,18 @@ Every rule traces to an authoritative source. Each entry is decided, defaulted o
 Committee first, mandated technical experts second, legacy code as default. Unclear law and legal risk are never decided by agents. [ADR-0004](../adr/0004-authority-order.md) to [ADR-0008](../adr/0008-legal-risk-escalates-to-a-board-member.md)
 
 ## SSOT health checks
-Before every SSOT commit, and so before any test is generated: no contradictions, no ambiguity, every term in the glossary, no open foot guns. Bad spec leads to bad tests, so quality is checked on the spec, not on the code. [ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
+Before every SSOT commit, and so before any test is generated. Bad spec leads to bad tests, so quality is checked on the spec, not on the code. [ADR-0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
+
+- Valid spec: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns ([ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md)).
+- No forbidden words: no word the glossary says not to use, and no retired term.
+- Complete rules: normal case, failure cases and edge cases, all in the DSL.
+- Nothing undecided written as settled: every rule has a ledger status; open questions live in the wiki with a level.
+- No hidden assumptions: each is recorded with how it would be proven wrong; risky ones get a proof of concept first.
+- Foot guns anchored and dated.
+- Every rule names its source: a place in the legacy code, or a greenfield decision, prototype or AI-fill.
+
+## Independent, proven checks
+Checks run as a script or in a fresh session, never on the word of the agent that made the change. A check counts once it has caught a real failure. Every checkpoint shows what changed and what it affects. [ADR-0038](../adr/0038-checks-are-independent-and-proven.md)
 
 ## Grounded and deterministic tests
 Every rule is expressed in a DSL; tests are generated from it deterministically, so every test traces to its rule by construction. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-tests-are-generated-deterministically-from-the-ssot.md)

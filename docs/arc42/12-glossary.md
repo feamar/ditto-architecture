@@ -8,6 +8,9 @@ Architecture decision record. A numbered file in docs/adr that records one decis
 **AI-filled**  
 Ledger status for a greenfield gap filled by AI because no person decided. See ADR-0009 and ADR-0011.
 
+**Assumption**  
+A belief the SSOT depends on that nobody chose. Recorded with what would prove it wrong, how that would be detected, how much breaks if it is wrong, and a fallback. See ADR-0037.
+
 **Authoritative source**  
 Anyone or anything allowed to decide behaviour: the committee, mandated technical experts, or (as default) the legacy code. See ADR-0004.
 
@@ -50,8 +53,17 @@ Sending a question an agent must not decide (unclear law, legal risk) to the com
 **External I/O layer**  
 The layer between the rebuilt system and the outside world: handles missing connections, offers a test API, and simulates external systems.
 
+**Failure case / edge case**  
+What a rule does when its input is wrong or unavailable (failure), and at the limits of its input (edge). Every rule states both, next to its normal case.
+
 **Foot gun**  
-A phrase or rule that can easily be read in a way that causes harm or error. Must be disambiguated in the SSOT.
+A phrase, rule or tool that looks like one thing and does another. Recorded with where it lives and when it was last verified. Must be resolved before an SSOT change is committed.
+
+**Fresh session**  
+An agent session that did not make the change it checks. Checks run in a fresh session or as a script. See ADR-0038.
+
+**Glossary**  
+This list. Every term has one meaning; where needed it also names the words not to use for it. Retired terms may not be used in new text.
 
 **Good enough**  
 Mandated domain experts can no longer tell the old and new system apart, and every deliberate difference is in the ledger. See ADR-0003.
@@ -64,6 +76,9 @@ The rule that agents may not move forward unless every SSOT rule is expressed in
 
 **Hardening**  
 Making tests trustworthy, for example with fuzzing and mutation testing.
+
+**Health checker**  
+The container that runs the SSOT health checks.
 
 **HLD / LLD**  
 High-level design (main areas and overall choices) and low-level design (literal implementation choices), from the Rational Unified Process.
@@ -86,6 +101,9 @@ The reverse-engineering harness that extracts behaviour from legacy code.
 **MTTD / MTTR**  
 Mean time to detect / mean time to restore a production problem.
 
+**Open question**  
+Anything not yet decided. Lives in the open wiki, never in the SSOT as settled. Has a level (large: could change the architecture; medium: changes behaviour; small: an implementation detail), a state, and who needs the answer.
+
 **Open wiki**  
 Where issues needing a decision are posted and trained experts comment in spare minutes.
 
@@ -97,6 +115,9 @@ Ontwikkeling, Test, Acceptatie, Productie: development, test, acceptance and pro
 
 **Parallel run**  
 Running legacy and rebuilt systems side by side on production data while mandated experts compare them.
+
+**Plan structure check**  
+The check that the plan has no dependency cycles, no dependency on a missing item, and a work item for every SSOT rule. See ADR-0039.
 
 **Policy**  
 Law translated into what the system must do. The SSOT describes policy, not law.
@@ -110,17 +131,30 @@ A frozen copy of an all-green code base, the only thing CI/CD may release.
 **SSOT**  
 Single source of truth: the one place where intended behaviour is described, and from which everything is generated.
 
+**SSOT health checks**  
+The checks every SSOT change must pass before it is committed, and so before tests are generated from it: valid spec, no forbidden words, complete rules, nothing undecided written as settled, no hidden assumptions, foot guns anchored and dated, every rule names its source. See ADR-0037.
+
 **Superseded**  
 A ledger entry replaced by a newer decision. Both stay visible.
+
+**Test generator**  
+The deterministic process that turns DSL rules in the SSOT into tests. No agent is involved. See ADR-0036.
 
 **UWV layer**  
 What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics.
 
 **Valid-spec check**  
-The check before every SSOT commit: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
+One of the SSOT health checks: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
 
-**Test generator**  
-The deterministic process that turns DSL rules in the SSOT into tests. No agent is involved. See ADR-0036.
+## Retired terms
 
-**SSOT health checks**  
-The checks every SSOT change must pass before it is committed, and so before tests are generated from it. They include the valid-spec check. See ADR-0037.
+Not to be used in new text.
+
+**Spec checker**  
+Replaced by health checker.
+
+**Hardening agent**  
+Replaced by the Grounded check and the SSOT health checks (ADR-0037).
+
+**Self-improving (of the SSOT)**  
+Replaced by SSOT health checks: the checks refuse bad changes; they do not improve the spec.

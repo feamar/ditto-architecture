@@ -16,8 +16,8 @@ Turn a legacy system or a greenfield idea into a first draft of the SSOT.
 
 **Must be true afterwards**
 
-- Every extracted rule traces to the code it came from.
-- Greenfield gaps are marked AI-filled.
+- Every extracted rule cites the place in the legacy code it came from.
+- Every greenfield rule cites the decision, prototype or AI-fill it came from; gaps are marked AI-filled.
 
 ## Who
 

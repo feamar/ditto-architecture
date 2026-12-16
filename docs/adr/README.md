@@ -41,3 +41,5 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
 | [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |
 | [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |
+| [ADR-0038](0038-checks-are-independent-and-proven.md) | Checks are independent and proven | Accepted |
+| [ADR-0039](0039-plan-structure-check.md) | Plan structure check | Accepted |

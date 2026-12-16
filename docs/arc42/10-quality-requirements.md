@@ -9,3 +9,5 @@
 | Decision speed | An issue is posted in the open wiki | Decided within hours; at most one or two days | Agreed |
 | Safe change | A canary misbehaves | One switch back to blue | Thresholds open |
 | Changeability | A better method for a step appears | It replaces the old one without changing the step's contract | Agreed |
+| Accountability | A new health check is introduced | It has caught a real bad spec before anyone relies on it | Agreed |
+| Traceability | A plan is made | It passes the structure check: every rule delivered by a work item | Agreed |

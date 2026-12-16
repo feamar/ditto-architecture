@@ -19,6 +19,7 @@ Settle anything that needs a decision quickly, on clear authority.
 - Decisions take hours, at most one or two days.
 - Silence leaves the legacy behaviour in place, logged as defaulted.
 - Unclear law and legal risk are never decided by agents.
+- Every open question carries its level (large, medium, small), its state and who needs the answer.
 
 ## Who
 
