@@ -30,8 +30,8 @@ The project team; reviewers; the board.
 
 ## Still open
 
-- The full metric set ([ADR-0034](../adr/0034-transparency-dashboard.md)).
+- The full metric set ([ADR-0034](../../adr/0034-transparency-dashboard.md)).
 
 ## Decisions
 
-[ADR-0034](../adr/0034-transparency-dashboard.md)
+[ADR-0034](../../adr/0034-transparency-dashboard.md)

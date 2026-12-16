@@ -28,4 +28,4 @@ Technical experts who know the system in production; domain experts.
 
 ## Decisions
 
-[ADR-0009](../adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md), [ADR-0035](../adr/0035-difference-analysis.md)
+[ADR-0009](../../adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md), [ADR-0035](../../adr/0035-difference-analysis.md)

@@ -7,18 +7,19 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-'A defect is a defect in the SSOT' only holds if every rule is tested. A rule without a test can be built wrong and still pass.
+'A defect is a defect in the SSOT' only holds if every rule is tested. A rule without a test can be built wrong and still pass. Tests are generated deterministically from the SSOT through DSLs (ADR-0036), so a rule that is expressed in the DSL has its tests by construction.
 
 ## Considered Options
 
 * Show rules without tests on the dashboard only
-* A hard gate: no moving forward without a traced test
+* A hard gate: every rule in a DSL, with generated tests, before moving forward
 
 ## Decision Outcome
 
-Chosen option: "A hard gate: no moving forward without a traced test", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
+Chosen option: "A hard gate: every rule in a DSL, with generated tests, before moving forward", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
 
-* Agents MUST NOT move forward unless every SSOT rule links to at least one test, and every test to the code that passes it.
+* Every SSOT rule MUST be expressed in a DSL from which its tests are generated.
+* Agents MUST NOT move forward unless every SSOT rule links to at least one generated test, and every test to the code that passes it.
 * A hardening agent MUST check that every rule is implemented and that the implementation makes sense (ADR-0016).
 
 ### Consequences
@@ -27,7 +28,7 @@ Chosen option: "A hard gate: no moving forward without a traced test", because '
 
 ### Confirmation
 
-The plan agent refuses to proceed while a rule lacks a test; the dashboard shows zero rules without tests.
+The plan agent refuses to proceed while a rule is not expressed in a DSL or lacks generated tests; the dashboard shows zero rules without tests.
 
 ## More Information
 

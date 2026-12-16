@@ -39,3 +39,4 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
+| [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |

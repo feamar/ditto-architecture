@@ -31,10 +31,10 @@ CI/CD; mandated domain experts; informed power users.
 
 ## Still open
 
-- Demo versus production release gates ([ADR-0026](../adr/0026-demo-releases-versus-production-releases.md)).
-- Rollback triggers and thresholds ([ADR-0027](../adr/0027-canary-and-rollback-triggers.md)).
-- Data integrity after rollback ([ADR-0028](../adr/0028-data-integrity-after-a-rollback.md)).
+- Demo versus production release gates ([ADR-0026](../../adr/0026-demo-releases-versus-production-releases.md)).
+- Rollback triggers and thresholds ([ADR-0027](../../adr/0027-canary-and-rollback-triggers.md)).
+- Data integrity after rollback ([ADR-0028](../../adr/0028-data-integrity-after-a-rollback.md)).
 
 ## Decisions
 
-[ADR-0022](../adr/0022-only-all-green-snapshots-reach-production.md), [ADR-0023](../adr/0023-release-flow.md), [ADR-0024](../adr/0024-external-i-o-layer.md), [ADR-0025](../adr/0025-parallel-run-gates-real-releases.md), [ADR-0026](../adr/0026-demo-releases-versus-production-releases.md), [ADR-0027](../adr/0027-canary-and-rollback-triggers.md), [ADR-0028](../adr/0028-data-integrity-after-a-rollback.md)
+[ADR-0022](../../adr/0022-only-all-green-snapshots-reach-production.md), [ADR-0023](../../adr/0023-release-flow.md), [ADR-0024](../../adr/0024-external-i-o-layer.md), [ADR-0025](../../adr/0025-parallel-run-gates-real-releases.md), [ADR-0026](../../adr/0026-demo-releases-versus-production-releases.md), [ADR-0027](../../adr/0027-canary-and-rollback-triggers.md), [ADR-0028](../../adr/0028-data-integrity-after-a-rollback.md)

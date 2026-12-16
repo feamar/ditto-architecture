@@ -29,4 +29,4 @@ Agents write and check; domain experts read and decide.
 
 ## Decisions
 
-[ADR-0001](../adr/0001-ssot-is-the-hub.md), [ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0003](../adr/0003-accountability-instead-of-proof.md), [ADR-0009](../adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md), [ADR-0010](../adr/0010-ledger-entries-are-superseded-never-overwritten.md), [ADR-0033](../adr/0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)
+[ADR-0001](../../adr/0001-ssot-is-the-hub.md), [ADR-0002](../../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0003](../../adr/0003-accountability-instead-of-proof.md), [ADR-0009](../../adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md), [ADR-0010](../../adr/0010-ledger-entries-are-superseded-never-overwritten.md), [ADR-0033](../../adr/0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)

@@ -15,7 +15,7 @@ Settle anything that needs a decision quickly, on clear authority.
 
 **Must be true afterwards**
 
-- Authority follows [ADR-0004](../adr/0004-authority-order.md).
+- Authority follows [ADR-0004](../../adr/0004-authority-order.md).
 - Decisions take hours, at most one or two days.
 - Silence leaves the legacy behaviour in place, logged as defaulted.
 - Unclear law and legal risk are never decided by agents.
@@ -31,4 +31,4 @@ Trained domain experts and policy people (the committee); mandated technical exp
 
 ## Decisions
 
-[ADR-0004](../adr/0004-authority-order.md), [ADR-0005](../adr/0005-technical-experts-act-only-on-a-committee-mandate.md), [ADR-0006](../adr/0006-the-system-implements-policy-not-law.md), [ADR-0007](../adr/0007-ditto-never-decides-on-unclear-law.md), [ADR-0008](../adr/0008-legal-risk-escalates-to-a-board-member.md), [ADR-0012](../adr/0012-decision-timebox-and-the-open-wiki.md), [ADR-0013](../adr/0013-experts-are-trained-before-deciding-alone.md)
+[ADR-0004](../../adr/0004-authority-order.md), [ADR-0005](../../adr/0005-technical-experts-act-only-on-a-committee-mandate.md), [ADR-0006](../../adr/0006-the-system-implements-policy-not-law.md), [ADR-0007](../../adr/0007-ditto-never-decides-on-unclear-law.md), [ADR-0008](../../adr/0008-legal-risk-escalates-to-a-board-member.md), [ADR-0012](../../adr/0012-decision-timebox-and-the-open-wiki.md), [ADR-0013](../../adr/0013-experts-are-trained-before-deciding-alone.md)

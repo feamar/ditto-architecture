@@ -29,8 +29,8 @@ Agents write; developers verify.
 
 ## Still open
 
-- How large a domain and a function may be ([ADR-0018](../adr/0018-size-of-domains-and-functions.md)).
+- How large a domain and a function may be ([ADR-0018](../../adr/0018-size-of-domains-and-functions.md)).
 
 ## Decisions
 
-[ADR-0015](../adr/0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0018](../adr/0018-size-of-domains-and-functions.md)
+[ADR-0015](../../adr/0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0018](../../adr/0018-size-of-domains-and-functions.md)

@@ -30,4 +30,4 @@ Reverse-engineering harness team (McKinsey with engineers and business experts);
 
 ## Decisions
 
-[ADR-0001](../adr/0001-ssot-is-the-hub.md), [ADR-0011](../adr/0011-greenfield-ai-fills-gaps-iterate.md), [ADR-0035](../adr/0035-difference-analysis.md)
+[ADR-0001](../../adr/0001-ssot-is-the-hub.md), [ADR-0011](../../adr/0011-greenfield-ai-fills-gaps-iterate.md), [ADR-0035](../../adr/0035-difference-analysis.md)

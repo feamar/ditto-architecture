@@ -1,4 +1,4 @@
-# Glossary
+# 12. Glossary
 
 One meaning per term. Agents and people use these terms only in these meanings. A term not in this list must be added before it is used in the SSOT or in a decision.
 
@@ -39,7 +39,7 @@ Ledger status for behaviour nobody chose: the legacy code stands. Never recorded
 A place where extracted legacy behaviour differs from the functional spec or the law.
 
 **DSL**  
-Domain-specific language. Tests are written in one so domain experts can read them.
+Domain-specific language in which SSOT rules are expressed. Tests are generated from it deterministically, and domain experts can read it.
 
 **Enterprise Repo**  
 UWV's repository of secure-coding rules and coding guidelines. Part of the UWV layer.
@@ -60,13 +60,13 @@ Mandated domain experts can no longer tell the old and new system apart, and eve
 A new system with no legacy code to extract.
 
 **Grounded**  
-The rule that agents may not move forward unless every SSOT rule has a traced test. See ADR-0014.
+The rule that agents may not move forward unless every SSOT rule is expressed in a DSL and has generated tests. See ADR-0014.
 
 **Hardening**  
 Making tests trustworthy, for example with fuzzing and mutation testing.
 
 **Hardening agent**  
-The agent that checks every rule is implemented and that the implementation makes sense.
+The agent that checks every rule is implemented and that the implementation makes sense. Whether it is still needed beside deterministic tests is open (ADR-0016).
 
 **HLD / LLD**  
 High-level design (main areas and overall choices) and low-level design (literal implementation choices), from the Rational Unified Process.
@@ -121,3 +121,6 @@ What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/C
 
 **Valid-spec check**  
 The check before every SSOT commit: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
+
+**Test generator**  
+The deterministic process that turns DSL rules in the SSOT into tests. No agent is involved. See ADR-0036.

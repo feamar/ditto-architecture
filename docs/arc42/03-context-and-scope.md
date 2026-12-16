@@ -1,0 +1,33 @@
+# 3. Context and scope
+
+Open the [map](../map/index.html#context) for the clickable version (C4 level 1).
+
+## Business context
+
+| Partner | Role towards Ditto |
+|---|---|
+| Domain experts and policy people (committee) | Decide what the system must do, in the open wiki |
+| Technical experts | Verify designs; run the system; by mandate, take over in the long run |
+| Board member | Accepts or rejects legal risk |
+| Reviewers | Review the architecture, the ledger and the dashboard |
+| Project teams and their AI | Read this repository to define the process they follow |
+| Legacy system (e.g. IMF) | Source of extracted behaviour; the default authority |
+| Rebuilt system | What Ditto produces and releases |
+| UWV layer | Provides Enterprise Repo, CI/CD, OTAP environments and hardware |
+| AI division | Checks laws and norms; outside Ditto's scope |
+
+## Three layers
+
+| Layer | Contains |
+|---|---|
+| Open-source core | The Ditto process and its Claude Code plugin (MIT licence) |
+| UWV layer | Board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics, a dashboard across projects |
+| Project | Intake, SSOT and ledger, build, release, the project dashboard |
+
+## Out of scope
+
+- In-depth checking of laws and norms (UWV's AI division; possible extension).
+- Infrastructure lead times per project (UWV layer).
+- Deferred: data integrity after a rollback; how UWV tells the public about Ditto.
+
+See [ADR-0029](../adr/0029-three-layers.md) and [ADR-0031](../adr/0031-boundaries-of-ditto.md).

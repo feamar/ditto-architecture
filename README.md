@@ -6,18 +6,29 @@ Ditto is an AI-driven development lifecycle framework for replacing legacy syste
 
 ## In one paragraph
 
-A legacy system can't be formally proven equal to its rebuild. Ditto replaces proof with accountability: every behaviour traces to someone with the authority to choose it. Intended behaviour lives in one single source of truth (SSOT) that domain experts can read. Tests, design, plan and code are generated from it by AI, checked by people, and released with an easy way back. The rebuild is good enough when mandated domain experts can no longer tell the old and new systems apart, and every deliberate difference is on record.
+A legacy system can't be formally proven equal to its rebuild. Ditto replaces proof with accountability: every behaviour traces to someone with the authority to choose it. Intended behaviour lives in one single source of truth (SSOT) that domain experts can read. Tests are generated from it deterministically; design, plan and code are written by AI and checked by people; and the result is released with an easy way back. The rebuild is good enough when mandated domain experts can no longer tell the old and new systems apart, and every deliberate difference is on record.
 
 ## How to read this repository
 
-| Where | What | For |
-|---|---|---|
-| [docs/map](docs/map/index.html) | A clickable map: start at the overview, click a block to zoom in | Everyone, first |
-| [docs/steps](docs/steps/) | Each lifecycle step as a contract: what comes in, goes out, and must be true | Reviewers, new team members |
-| [docs/adr](docs/adr/) | Every decision, numbered | Reviewers, agents |
-| [docs/glossary.md](docs/glossary.md) | One meaning per term | Everyone |
-| [docs/sources.md](docs/sources.md) | Outside work Ditto borrows from | Contributors |
-| [AGENTS.md](AGENTS.md) | Instructions for AI agents reading this repository | Agents |
+The architecture follows the [arc42](https://arc42.org) outline; diagrams follow the [C4 model](https://c4model.com).
+
+| Section | |
+|---|---|
+| [Map](docs/map/index.html) | Clickable diagrams: structure (C4), runtime and deployment. Click a block to zoom in. |
+| [1. Introduction and goals](docs/arc42/01-introduction-and-goals.md) | What Ditto is for, quality goals, stakeholders |
+| [2. Constraints](docs/arc42/02-constraints.md) | What can't be changed |
+| [3. Context and scope](docs/arc42/03-context-and-scope.md) | Who and what is around Ditto; three layers; out of scope |
+| [4. Solution strategy](docs/arc42/04-solution-strategy.md) | The few big ideas |
+| [5. Building block view](docs/arc42/05-building-block-view.md) | Containers and components |
+| [6. Runtime view](docs/arc42/06-runtime-view/README.md) | Each lifecycle step as a contract |
+| [7. Deployment view](docs/arc42/07-deployment-view.md) | OTAP, CI/CD, target server, I/O layer |
+| [8. Crosscutting concepts](docs/arc42/08-crosscutting-concepts.md) | Ledger, authority, valid spec, Grounded, transparency |
+| [9. Architecture decisions](docs/adr/README.md) | Every decision, numbered (MADR) |
+| [10. Quality requirements](docs/arc42/10-quality-requirements.md) | How the quality goals are measured |
+| [11. Risks and technical debt](docs/arc42/11-risks-and-technical-debt.md) | Open decisions and risks |
+| [12. Glossary](docs/arc42/12-glossary.md) | One meaning per term |
+| [Sources](docs/sources.md) | Outside work Ditto borrows from |
+| [AGENTS.md](AGENTS.md) | Instructions for AI agents reading this repository |
 
 ## Principles
 
