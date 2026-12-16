@@ -12,6 +12,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0003](0003-accountability-instead-of-proof.md) | Accountability instead of proof | Accepted |
 | [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
 | [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md) | UWV's AI department chooses the AI use within Ditto's contracts | Accepted |
+| [ADR-0044](0044-people-can-continue-without-ai.md) | People can continue without AI | Accepted |
 | [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
 | [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
 
@@ -39,6 +40,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 
 | # | Decision | Status |
 |---|---|---|
+| [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md) | The SSOT follows a documentation standard derived from RUP | Accepted |
 | [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
 | [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |

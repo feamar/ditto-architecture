@@ -16,7 +16,9 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
-| How the SSOT is stored, for example as RULE files with a search layer | wiki |
+| How the SSOT is stored, for example as RULE files with a search layer (the readable files stay the source, ADR-0044) | wiki |
+| Which RUP document types the SSOT uses, and how user flows, processes and rules map onto them | session |
+| How the human fallback is rehearsed in a project | proposed |
 | Where and how the ledger is stored, and how it stays append-only | proposed |
 | Which DSLs rules are written in, and what a DSL must offer to generate tests from it | session |
 | The language of the SSOT and the glossary (Dutch for domain experts, English, or both) | proposed |

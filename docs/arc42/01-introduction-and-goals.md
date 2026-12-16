@@ -18,6 +18,7 @@ Ditto is an AI-driven development lifecycle framework for replacing legacy syste
 | 2 | Transparency | Process and product are measurable and open to see. |
 | 3 | Safe change | Releases carry as little risk as possible and can be undone in one move. |
 | 4 | Changeability | Methods for each step can be swapped as technology advances. |
+| 5 | Continuity without AI | People can carry on by hand after any step, because every document is readable without AI. |
 
 See [section 10](10-quality-requirements.md) for how each goal is measured.
 

@@ -92,6 +92,9 @@ The container that runs the SSOT health checks.
 **HLD / LLD**  
 High-level design (main areas and overall choices) and low-level design (literal implementation choices), from the Rational Unified Process.
 
+**Human fallback**  
+The guarantee that people can carry on without AI after any step, because every artifact is readable and usable by people. See ADR-0044.
+
 **Impact assessor**  
 A UWV person who weighs what a change in law or policy means for systems and procedures. Takes over the policy voice when the committee is gone.
 
@@ -136,6 +139,9 @@ Law translated into what the system must do. The SSOT describes policy, not law.
 
 **Power user**  
 A user who is told about changes before they go live and reports bugs during a canary.
+
+**RUP**  
+Rational Unified Process. Ditto's documentation standard for the SSOT and the technical design is derived from it. See ADR-0045.
 
 **Snapshot**  
 A frozen copy of an all-green code base, the only thing CI/CD may release.

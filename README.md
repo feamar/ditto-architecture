@@ -33,6 +33,7 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 ## Principles
 
 - **Descriptive, not prescriptive.** Ditto describes what each step must achieve, not which tools or AI to use. Best-of-breed methods plug in, and UWV's AI department chooses the AI use that fits the goal and timelines, within each step's contract (ADR-0030, ADR-0040).
+- **People can always continue without AI.** Every document is readable by people, following a standard derived from RUP (ADR-0044, ADR-0045).
 - **Accountability instead of proof** (ADR-0003). UWV cannot afford a public failure with AI, so accountability comes before speed.
 - **The SSOT is the hub**; nothing changes behaviour except through it (ADR-0001).
 - **Three checks on every SSOT change**: authority (ledger), validity (health checks), traceability (Grounded).

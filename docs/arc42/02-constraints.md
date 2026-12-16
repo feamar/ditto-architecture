@@ -3,6 +3,7 @@
 | Constraint | Consequence |
 |---|---|
 | UWV is a public organisation; anyone may hold it to account. | Everything is written to be reviewable from outside. |
+| UWV must be able to continue without AI at any point. | Every artifact is readable and usable by people ([ADR-0044](../adr/0044-people-can-continue-without-ai.md)); documentation follows a standard derived from RUP ([ADR-0045](../adr/0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md)). |
 | UWV cannot afford a public failure with AI. | Safety and accountability come before speed. When in doubt, Ditto stops and asks a person. |
 | UWV's AI department decides which AI use is acceptable. | Ditto prescribes contracts, not AI. Within the contracts, the AI department chooses the AI use per project ([ADR-0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)). |
 | Legacy systems do not yield the analytics needed for formal proof of equivalence. | Accountability instead of proof ([ADR-0003](../adr/0003-accountability-instead-of-proof.md)). |
