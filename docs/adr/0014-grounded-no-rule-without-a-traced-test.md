@@ -20,7 +20,7 @@ Chosen option: "A hard gate: every rule in a DSL, with generated tests, before m
 
 * Every SSOT rule MUST be expressed in a DSL from which its tests are generated.
 * Agents MUST NOT move forward unless every SSOT rule links to at least one generated test, and every test to the code that passes it.
-* A hardening agent MUST check that every rule is implemented and that the implementation makes sense (ADR-0016).
+* Whether the implementation is right is judged by those generated tests. Spec quality is checked before tests are generated (ADR-0037).
 
 ### Consequences
 
@@ -32,4 +32,4 @@ The plan agent refuses to proceed while a rule is not expressed in a DSL or lack
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)
+Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md), [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md)

@@ -4,7 +4,6 @@
 
 | ADR | What is open |
 |---|---|
-| [0016](../adr/0016-what-makes-sense-means-for-the-hardening-agent.md) | What "makes sense" means beyond passing the generated tests |
 | [0017](../adr/0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time |
 | [0018](../adr/0018-size-of-domains-and-functions.md) | Size of domains and functions |
 | [0021](../adr/0021-plan-agent-instructions-on-parallel-pitfalls.md) | Instructions for the plan agent |

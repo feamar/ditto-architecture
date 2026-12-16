@@ -19,7 +19,7 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0013](0013-experts-are-trained-before-deciding-alone.md) | Experts are trained before deciding alone | Accepted |
 | [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md) | Grounded: no rule without a traced test | Accepted |
 | [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
-| [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Proposed |
+| [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Superseded |
 | [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |
 | [ADR-0018](0018-size-of-domains-and-functions.md) | Size of domains and functions | Proposed |
 | [ADR-0019](0019-the-plan-enables-parallel-building.md) | The plan enables parallel building | Accepted |
@@ -40,3 +40,4 @@ Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto additio
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
 | [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |
+| [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |

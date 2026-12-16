@@ -65,9 +65,6 @@ The rule that agents may not move forward unless every SSOT rule is expressed in
 **Hardening**  
 Making tests trustworthy, for example with fuzzing and mutation testing.
 
-**Hardening agent**  
-The agent that checks every rule is implemented and that the implementation makes sense. Whether it is still needed beside deterministic tests is open (ADR-0016).
-
 **HLD / LLD**  
 High-level design (main areas and overall choices) and low-level design (literal implementation choices), from the Rational Unified Process.
 
@@ -124,3 +121,6 @@ The check before every SSOT commit: no contradictions, no ambiguity, every term 
 
 **Test generator**  
 The deterministic process that turns DSL rules in the SSOT into tests. No agent is involved. See ADR-0036.
+
+**SSOT health checks**  
+The checks every SSOT change must pass before it is committed, and so before tests are generated from it. They include the valid-spec check. See ADR-0037.

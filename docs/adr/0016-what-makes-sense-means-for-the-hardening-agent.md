@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: superseded by ADR-0037
 date: 2026-12-16
 decision-makers: architecture owner
 ---
@@ -26,5 +26,7 @@ ADR-0014 asks the hardening agent to check that an implementation makes sense. T
 To be decided together with the decision.
 
 ## More Information
+
+Superseded by [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md): quality is checked on the SSOT before tests are generated, not on the code afterwards.
 
 Related: [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md)

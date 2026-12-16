@@ -6,8 +6,8 @@ Every rule traces to an authoritative source. Each entry is decided, defaulted o
 ## Authority
 Committee first, mandated technical experts second, legacy code as default. Unclear law and legal risk are never decided by agents. [ADR-0004](../adr/0004-authority-order.md) to [ADR-0008](../adr/0008-legal-risk-escalates-to-a-board-member.md)
 
-## Valid spec
-Before every SSOT commit: no contradictions, no ambiguity, every term in the glossary, no open foot guns. [ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md)
+## SSOT health checks
+Before every SSOT commit, and so before any test is generated: no contradictions, no ambiguity, every term in the glossary, no open foot guns. Bad spec leads to bad tests, so quality is checked on the spec, not on the code. [ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
 
 ## Grounded and deterministic tests
 Every rule is expressed in a DSL; tests are generated from it deterministically, so every test traces to its rule by construction. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-tests-are-generated-deterministically-from-the-ssot.md)

@@ -6,7 +6,7 @@ Turn every SSOT rule into tests that can be trusted, without an AI writing them.
 
 **Comes in**
 
-- SSOT rules expressed in DSLs.
+- SSOT rules expressed in DSLs, from a committed SSOT that passed its health checks.
 
 **Goes out**
 
@@ -33,4 +33,4 @@ A deterministic generator; no agent writes or edits tests.
 
 ## Decisions
 
-[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-tests-are-generated-deterministically-from-the-ssot.md)
+[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0037](../../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
