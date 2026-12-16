@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-Going live is not the end: the system and the AI used to build and maintain it must be watched, and the result judged against what it was for.
+Going live is not the end: the Target System and the AI used to build and maintain it must be watched, and the result judged against what it was for.
 
 ## Considered Options
 
@@ -15,7 +15,7 @@ Going live is not the end: the system and the AI used to build and maintain it m
 
 ## Decision Outcome
 
-* In production, the system MUST be logged and monitored, and reported on through the dashboard (ADR-0034).
+* In production, the Target System MUST be logged and monitored, and reported on through the dashboard (ADR-0034).
 * The use of AI agents MUST be logged and watched for misuse.
 * After each release, the result MUST be evaluated against the business goal and the quality goals, not only against the legacy system.
 * Every evaluation MUST be recorded in the ledger and feeds the change-or-phase-out gate (ADR-0041).

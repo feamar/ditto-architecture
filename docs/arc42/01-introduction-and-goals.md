@@ -5,7 +5,7 @@ Ditto is an AI-driven development lifecycle framework for replacing legacy syste
 ## Goals
 
 1. **Replace legacy systems without formal proof.** Systems such as IMF on OpenVMS cannot be proven equal to a rebuild. Ditto replaces proof with accountability ([ADR-0003](../adr/0003-accountability-instead-of-proof.md)).
-2. **Make the result easy to change.** Behaviour lives in the SSOT, so changing the system means changing a readable spec.
+2. **Make the result easy to change.** Behaviour lives in the SSOT, so changing the Target System means changing a readable spec.
 3. **Make decisions, not code, the visible bottleneck.** With AI writing the code, the organisation's decisions set the pace. Ditto makes that visible and solvable.
 4. **Leave the choice of AI to UWV.** Ditto describes what each step must achieve and what AI may not do; UWV's AI department chooses the AI use that fits the goal and timelines ([ADR-0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
 5. **Be reviewable by anyone.** Internal and external reviewers, and in principle every citizen, can check that Ditto meets the standards the public may demand of a public organisation.

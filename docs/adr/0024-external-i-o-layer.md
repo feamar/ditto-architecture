@@ -15,7 +15,7 @@ The rebuild should run on its real production server before it is connected to a
 
 ## Decision Outcome
 
-* The target server MUST sit behind an external I/O layer that keeps the system working when a connection is not there yet, offers API access for testing, and offers web-page-like simulations of external systems.
+* The target server MUST sit behind an external I/O layer that keeps the Target System working when a connection is not there yet, offers API access for testing, and offers web-page-like simulations of external systems.
 
 ### Consequences
 

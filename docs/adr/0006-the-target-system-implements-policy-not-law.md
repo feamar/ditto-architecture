@@ -3,7 +3,7 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
-# ADR-0006: The system implements policy, not law
+# ADR-0006: The Target System implements policy, not law
 
 ## Context and Problem Statement
 
@@ -24,7 +24,7 @@ Chosen option: "The SSOT describes policy; law enters only through policy", beca
 
 ### Consequences
 
-* Domain experts judge whether the system implements policy well.
+* Domain experts judge whether the Target System implements policy well.
 
 ### Confirmation
 

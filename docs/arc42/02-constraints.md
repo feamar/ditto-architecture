@@ -7,7 +7,7 @@
 | UWV cannot afford a public failure with AI. | Safety and accountability come before speed. When in doubt, Ditto stops and asks a person. |
 | UWV's AI department decides which AI use is acceptable. | Ditto prescribes contracts, not AI. Within the contracts, the AI department chooses the AI use per project ([ADR-0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)). |
 | Legacy systems do not yield the analytics needed for formal proof of equivalence. | Accountability instead of proof ([ADR-0003](../adr/0003-accountability-instead-of-proof.md)). |
-| Law reaches a system only through policy. | The SSOT describes policy, not law ([ADR-0006](../adr/0006-the-system-implements-policy-not-law.md)). |
+| Law reaches a system only through policy. | The SSOT describes policy, not law ([ADR-0006](../adr/0006-the-target-system-implements-policy-not-law.md)). |
 | UWV's AI department checks laws and norms. | Ditto does not check law in depth ([ADR-0031](../adr/0031-boundaries-of-ditto.md)). |
 | Pipelines, environments and hardware need board support. | Board sponsorship sits in the UWV layer ([ADR-0029](../adr/0029-three-layers.md)). |
 | Domain experts have little time. | Decisions happen asynchronously, in an open wiki ([ADR-0012](../adr/0012-decision-timebox-and-the-open-wiki.md)). |

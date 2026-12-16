@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-Rebuilding a legacy system with AI produces many artifacts: tests, designs, plans, code. If each can be changed on its own, they drift apart and nobody can say what the system is meant to do.
+Rebuilding a legacy system with AI produces many artifacts: tests, designs, plans, code. If each can be changed on its own, they drift apart and nobody can say what the Target System is meant to do.
 
 ## Considered Options
 
@@ -22,7 +22,7 @@ Rebuilding a legacy system with AI produces many artifacts: tests, designs, plan
 
 ### Consequences
 
-* Ditto is a hub, not a pipeline. Reviewers can check one place to see what the system should do.
+* Ditto is a hub, not a pipeline. Reviewers can check one place to see what the Target System should do.
 
 ### Confirmation
 

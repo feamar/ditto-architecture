@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-Decisions change, for example when law changes. Overwriting them would hide what the system did before and why.
+Decisions change, for example when law changes. Overwriting them would hide what the Target System did before and why.
 
 ## Considered Options
 
@@ -16,13 +16,13 @@ Decisions change, for example when law changes. Overwriting them would hide what
 
 ## Decision Outcome
 
-Chosen option: "Supersede, keeping both visible", because anyone must be able to see what the system did then and why it changed.
+Chosen option: "Supersede, keeping both visible", because anyone must be able to see what the Target System did then and why it changed.
 
 * A new decision MUST supersede the old one with a reference and a reason. Both MUST stay visible.
 
 ### Consequences
 
-* Anyone can see what the system did at any time and why it changed.
+* Anyone can see what the Target System did at any time and why it changed.
 
 ### Confirmation
 

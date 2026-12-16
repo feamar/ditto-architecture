@@ -22,7 +22,7 @@ Chosen option: "Named, mandated people decide at four gates", because UWV cannot
   * Start: the business goal and requirements are clear, and the AI use for the project is chosen and signed off (ADR-0040).
   * To acceptance and implementation: the SSOT passes its health checks and the code is all green on A.
   * To production: the parallel run is signed off by the mandated experts; users are informed of what changes.
-  * Change or phase out: the evaluation (ADR-0043) shows whether to change the system further or to phase it out.
+  * Change or phase out: the evaluation (ADR-0043) shows whether to change the Target System further or to phase it out.
 * Every gate decision MUST be a ledger entry, with who decided and on what evidence.
 
 ### Consequences

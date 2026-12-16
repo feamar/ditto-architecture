@@ -20,7 +20,7 @@ Find where the legacy code behaves differently from what was intended.
 
 ## Who
 
-Technical experts who know the system in production; domain experts.
+Technical experts who know the legacy system in production; domain experts.
 
 ## AI use
 

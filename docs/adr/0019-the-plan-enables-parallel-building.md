@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-Not every part of the system has to be built one after another.
+Not every part of the Target System has to be built one after another.
 
 ## Considered Options
 

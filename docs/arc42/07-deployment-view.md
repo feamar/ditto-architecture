@@ -6,7 +6,7 @@ Open the [map](../map/index.html#deployment) for the diagram.
 |---|---|
 | O, T, A environments | Where build agents iterate until every test is green |
 | CI/CD | Takes only all-green snapshots from A; tags them; builds artifacts |
-| Target production server | Runs the rebuild before it is connected to anything |
+| Target production server | Runs the Target System before it is connected to anything |
 | External I/O layer | Handles missing connections, offers a test API, simulates external systems |
 | Load balancer | Switches between blue (current) and green (new) |
 | Legacy system | Runs in parallel during the parallel run |

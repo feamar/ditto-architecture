@@ -22,7 +22,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 |---|---|---|
 | [ADR-0004](0004-authority-order.md) | Authority order | Accepted |
 | [ADR-0005](0005-technical-experts-act-only-on-a-committee-mandate.md) | Technical experts act only on a committee mandate | Accepted |
-| [ADR-0006](0006-the-system-implements-policy-not-law.md) | The system implements policy, not law | Accepted |
+| [ADR-0006](0006-the-target-system-implements-policy-not-law.md) | The Target System implements policy, not law | Accepted |
 | [ADR-0007](0007-ditto-never-decides-on-unclear-law.md) | Ditto never decides on unclear law | Accepted |
 | [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md) | Legal risk escalates to a board member | Accepted |
 | [ADR-0009](0009-decided-defaulted-and-ai-filled-are-recorded-apart.md) | Decided, defaulted and AI-filled are recorded apart | Accepted |

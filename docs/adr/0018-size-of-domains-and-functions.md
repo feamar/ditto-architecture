@@ -15,7 +15,7 @@ LLMs do small tasks nearly perfectly but hallucinate more as their context fills
 
 ## Decision Outcome
 
-* The system is split into domains and then functions small enough for an LLM's context. The size limits are to be decided.
+* The Target System is split into domains and then functions small enough for an LLM's context. The size limits are to be decided.
 
 ### Consequences
 

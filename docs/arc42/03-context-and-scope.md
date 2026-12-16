@@ -4,15 +4,15 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 
 ## Business context
 
-| Partner | Role towards Ditto |
+| Partner | Role in a project that uses Ditto |
 |---|---|
-| Domain experts and policy people (committee) | Decide what the system must do, in the open wiki |
-| Technical experts | Verify designs; run the system; by mandate, take over in the long run |
+| Domain experts and policy people (committee) | Decide what the Target System must do, in the open wiki |
+| Technical experts | Verify designs; run the Target System; by mandate, take over in the long run |
 | Board member | Accepts or rejects legal risk |
 | Reviewers | Review the architecture, the ledger and the dashboard |
 | Project teams and their AI | Read this repository to define the process they follow |
 | Legacy system (e.g. IMF) | Source of extracted behaviour; the default authority |
-| Rebuilt system | What Ditto produces and releases |
+| Target System | What a project builds or rebuilds with Ditto, and releases |
 | UWV layer | Provides Enterprise Repo, CI/CD, OTAP environments and hardware |
 | UWV's AI department | Chooses the AI use within Ditto's contracts; checks laws and norms |
 

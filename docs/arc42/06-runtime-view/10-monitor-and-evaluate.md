@@ -1,6 +1,6 @@
 # Monitor and evaluate
 
-Watch the system and the AI used around it in production, and judge the result against what it was for.
+Watch the Target System and the AI used around it in production, and judge the result against what it was for.
 
 ## Contract
 
@@ -16,7 +16,7 @@ Watch the system and the AI used around it in production, and judge the result a
 
 **Must be true afterwards**
 
-- The system is logged and monitored.
+- The Target System is logged and monitored.
 - The use of AI agents is logged and watched for misuse.
 - Each release is evaluated against the business goal and the quality goals, not only against the legacy system.
 - The evaluation feeds the change-or-phase-out gate.

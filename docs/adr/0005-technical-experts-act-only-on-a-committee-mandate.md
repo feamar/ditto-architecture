@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-The committee will not be available for the whole life of the system. The technical experts who run it in production are the most continuous presence.
+The committee will not be available for the whole life of the Target System. The technical experts who run it in production are the most continuous presence.
 
 ## Considered Options
 

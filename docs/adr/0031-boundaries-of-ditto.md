@@ -26,4 +26,4 @@ Reviewers can check each boundary against the step documents.
 
 ## More Information
 
-Related: [ADR-0006](0006-the-system-implements-policy-not-law.md), [ADR-0028](0028-data-integrity-after-a-rollback.md), [ADR-0029](0029-three-layers.md)
+Related: [ADR-0006](0006-the-target-system-implements-policy-not-law.md), [ADR-0028](0028-data-integrity-after-a-rollback.md), [ADR-0029](0029-three-layers.md)

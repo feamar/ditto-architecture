@@ -16,7 +16,7 @@ Switch the replaced system off without losing what it did or why.
 
 **Must be true afterwards**
 
-- Users are informed before the system is switched off.
+- Users are informed before the legacy system is switched off.
 - Data, code and extracted behaviour are archived, so past decisions stay traceable.
 - The phase-out is recorded in the ledger.
 

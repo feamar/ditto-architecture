@@ -132,14 +132,14 @@ context:{a:'arc42 §3 · C4 level 1',t:'System context',l:'Ditto as one box, wit
  ['rev',540,20,'src','Reviewers','Person · inside and outside UWV','','Check that Ditto meets the standards the public may demand.'],
  ['board',780,20,'src','Board member','Person','','Accepts or rejects legal risk.'],
  ['legacy',60,190,'xsys','Legacy system','External · e.g. IMF','','The system being replaced. Its code is the default authority.'],
- ['ditto',380,180,'hub','Ditto','Software system','containers','Turns a legacy system or an idea into a rebuilt system, with every behaviour accounted for.',220,80],
- ['rebuilt',780,190,'hub','Rebuilt system','Software system','','What Ditto produces and releases.'],
+ ['ditto',380,180,'hub','Ditto','Software system','containers','Turns a legacy system or an idea into a Target System, with every behaviour accounted for.',220,80],
+ ['rebuilt',780,190,'hub','Target System','Software system','','What a project builds or rebuilds with Ditto, and releases.'],
  ['aidiv',60,360,'src','AI department','UWV · chooses AI use','','Chooses which AI is used within Ditto’s contracts, given goal and timelines; checks laws and norms.'],
  ['uwv',300,360,'ext','UWV layer','Enterprise Repo · CI/CD · OTAP','layers','Set up once for all projects.',200],
  ['teams',540,360,'src','Project teams','Person · with their AI','','Read this architecture to define the process they follow.'],
  ['repo',780,360,'xsys','Architecture repo','GitHub','','This handoff: decisions, steps, glossary.'],
  ['scope',380,470,'out','Scope and boundaries','','scope','What Ditto leaves to others.',220,44]],
- e:[['aidiv','ditto','chooses AI use',{d:'M220 390C300 390 330 300 380 250',lx:300,ly:330}],['committee','ditto','decides'],['tech','ditto','verifies'],['rev','ditto','reviews'],['board','ditto','legal risk',{d:'M780 50C690 50 640 195 600 195',lx:690,ly:120}],
+ e:[['aidiv','ditto','chooses AI use',{d:'M220 390C300 390 330 300 380 250',lx:300,ly:330}],['committee','ditto','decide on the Target System'],['tech','ditto','verifies'],['rev','ditto','reviews'],['board','ditto','legal risk',{d:'M780 50C690 50 640 195 600 195',lx:690,ly:120}],
  ['legacy','ditto','extracted from'],['ditto','rebuilt','builds, releases'],['uwv','ditto','pipeline, rules'],['teams','repo','reads']],
  r:['Ditto is descriptive, not prescriptive: it describes what each step must achieve; UWV’s AI department chooses the AI use within that.','Accountability instead of proof: every behaviour traces to someone with the authority to choose it.','People take every go/no-go decision.']},
 
@@ -252,7 +252,7 @@ wiki:{p:'decide',a:'arc42 §6',t:'Open wiki',l:'Experts are trained together fir
  ['comm',400,105,'hub','Comments','open, asynchronous'],['cons',590,105,'hub','Consensus','becomes a mandate','ledger'],['ssot',780,40,'hub','SSOT','updated','ssotc'],['backlog',780,170,'ext','Backlog','technical team']],
  e:[['train','free','after a few sessions'],['free','post'],['post','comm'],['comm','cons'],['cons','ssot'],['cons','backlog']]},
 
-authority:{p:'decide',a:'arc42 §6 · §8',t:'Who may decide',l:'The system implements policy, not law. Committee first, mandated technical experts second, legacy code as default.',h:410,
+authority:{p:'decide',a:'arc42 §6 · §8',t:'Who may decide',l:'The Target System implements policy, not law. Committee first, mandated technical experts second, legacy code as default.',h:410,
  n:[['law',20,40,'src','Law','never implemented directly'],['policy',20,160,'src','Policy','law, translated'],
  ['board',290,30,'gate','Board member','legal risk','escalation','',220],['com',290,130,'hub','1 · Committee','domain experts + policy','','',220],
  ['tech',290,230,'hub','2 · Technical experts','by committee mandate','','',220],['code',290,330,'soft','3 · Legacy code','default on silence','','',220],
@@ -278,7 +278,7 @@ tests:{p:'build',a:'arc42 §6',t:'Tests',l:'An agent writes each behaviour as sc
  r:['Agents write the tests, by writing the DSL.','Scenarios are checked against the SSOT by a script or a fresh session.','Every scenario carries its behaviour number.'],o:['Hardening depth versus iteration time.']},
 
 design:{p:'build',a:'arc42 §6',t:'Technical design',l:'HLD and LLD, written by AI and verified by developers, cut into pieces an LLM can hold.',h:300,
- n:[['ssot',20,110,'hub','SSOT'],['hld',210,50,'hub','HLD','main choices'],['lld',210,170,'hub','LLD','low-level choices'],['dev',420,110,'src','Developers verify','AI writes, people check'],['repo',420,220,'ext','Enterprise Repo','secure coding'],['dom',630,50,'soft','Domains','units of the system'],['fn',630,170,'soft','Functions','fit an LLM context']],
+ n:[['ssot',20,110,'hub','SSOT'],['hld',210,50,'hub','HLD','main choices'],['lld',210,170,'hub','LLD','low-level choices'],['dev',420,110,'src','Developers verify','AI writes, people check'],['repo',420,220,'ext','Enterprise Repo','secure coding'],['dom',630,50,'soft','Domains','units of the Target System'],['fn',630,170,'soft','Functions','fit an LLM context']],
  e:[['ssot','hld'],['ssot','lld'],['hld','dev'],['lld','dev'],['repo','dev'],['dev','dom'],['dom','fn']],o:['How large a domain and a function may be.']},
 
 gate:{p:'build',a:'arc42 §6 · §8',t:'Grounded',l:'Agents may not move forward unless every behaviour has tagged scenarios in the DSL.',h:240,
@@ -292,7 +292,7 @@ release:{p:'lifecycle',a:'arc42 §6',t:'Release',l:'Only an all-green code base 
  r:['Early releases may be demos: an agile artifact needs no parallel run; real canary releases do.']},
 
 parallel:{p:'release',a:'arc42 §6',t:'Parallel run',l:'Mandated domain experts use both systems on production data until they find no more differences.',h:250,
- n:[['prod',20,100,'src','Production data','migrated'],['old',210,40,'ext','Legacy system'],['neu',210,160,'hub','Rebuild'],['exp',420,100,'gate','Domain experts','mandated'],['done',630,40,'soft','Good enough','no differences, set time'],['diff',630,160,'src','Difference','to the wiki','decide']],
+ n:[['prod',20,100,'src','Production data','migrated'],['old',210,40,'ext','Legacy system'],['neu',210,160,'hub','Target System'],['exp',420,100,'gate','Domain experts','mandated'],['done',630,40,'soft','Good enough','no differences, set time'],['diff',630,160,'src','Difference','to the wiki','decide']],
  e:[['prod','old'],['prod','neu'],['old','exp'],['neu','exp'],['exp','done'],['exp','diff']],o:['How long "no differences" has to last, and who mandates the experts.']},
 
 canary:{p:'release',a:'arc42 §6',t:'Canary and rollback',l:'Release to a few first, watch closely, switch back to blue in one move.',h:300,
@@ -309,7 +309,7 @@ deployment:{a:'arc42 §7',t:'Deployment',l:'Where things run: build agents work 
  r:['Only all-green snapshots from A reach production.','Rolling back is one switch of the load balancer to blue.'],o:['Data integrity after a rollback.']},
 
 io:{p:'deployment',a:'arc42 §7',t:'External I/O layer',l:'The rebuild runs on its real production server before it is connected to anything.',h:260,
- n:[['app',20,100,'hub','Rebuilt system','on target server'],['io',240,100,'ext','I/O layer','between system and world'],['miss',460,20,'soft','Missing links','keeps working'],['api',460,100,'soft','Test API','drive it for tests'],['sim',460,180,'soft','Simulators','stand-in web pages']],
+ n:[['app',20,100,'hub','Target System','on target server'],['io',240,100,'ext','I/O layer','between system and world'],['miss',460,20,'soft','Missing links','keeps working'],['api',460,100,'soft','Test API','drive it for tests'],['sim',460,180,'soft','Simulators','stand-in web pages']],
  e:[['app','io'],['io','miss'],['io','api'],['io','sim']],o:['How each simulator is checked against the real system.']}
 };
 

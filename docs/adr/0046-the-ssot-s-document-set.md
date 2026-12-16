@@ -17,7 +17,7 @@ ADR-0045 says the SSOT follows a documentation standard derived from RUP, but no
 ## Decision Outcome
 
 * Every document type MUST state what it is for, what it is written from, what it holds, and when it is ready.
-* Vision (from RUP's Vision): the whole system: the problem, the users, the core; every feature and the increment it belongs to; the constraints and quality levels that hold across the system, such as privacy, retention and languages; the later features the architecture must keep possible.
+* Vision (from RUP's Vision): the whole system: the problem, the users, the core; every feature and the increment it belongs to; the constraints and quality levels that hold across the Target System, such as privacy, retention and languages; the later features the architecture must keep possible.
 * Increment plan (from RUP's iteration plan): what one increment is for, the features it releases, and the behaviours it adds or changes.
 * Behaviours (from RUP's use-case model and business rules): every user flow, background process and business rule, numbered once and never reused. Each MUST state its contract (inputs, outputs, what stays true), its failure cases and its edge cases, its source (ADR-0037) and its ledger status.
 * Scenarios: each behaviour written by an agent in a DSL, tagged with the behaviour's number. A deterministic implementation runs them as tests (ADR-0036).

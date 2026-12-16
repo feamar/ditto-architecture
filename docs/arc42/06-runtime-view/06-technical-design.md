@@ -1,6 +1,6 @@
 # Technical design
 
-Describe how the system will be built, in pieces an LLM can hold.
+Describe how the Target System will be built, in pieces an LLM can hold.
 
 ## Contract
 

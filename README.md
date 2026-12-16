@@ -54,5 +54,6 @@ Internal and external reviewers first; new project team members, who should be a
 Ditto describes the people in a project that uses it (the project team), not the people who develop Ditto itself (the Ditto maintainers). This repository's own governance is therefore described here, not in the architecture:
 
 - The **architecture owner** decides on the ADRs and is named as their decision-maker.
-- Anyone can open an issue to question or propose a decision. Changes come as pull requests that add or change an ADR.
+- Issues and pull requests here are about Ditto's architecture. Anyone can open an issue to question or propose a change; changes come as pull requests that add or change an ADR.
+- Decisions in a project that uses Ditto, such as what its Target System must do, do not go here. They go through that project's open wiki.
 - While the architecture is a working draft, the architecture owner corrects ADRs in place; the git history shows every change. Once reviewed, accepted ADRs are superseded, never rewritten.

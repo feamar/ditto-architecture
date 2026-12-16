@@ -36,7 +36,7 @@ An AI agent that writes code from the plan and iterates until every test is gree
 Releasing a new version to a small part of production first, watching it, and switching back if anything is off.
 
 **Committee**  
-The mandated body of domain experts and policy people that decides first. See ADR-0004.
+The mandated body of domain experts and policy people in a project. It decides first on what the Target System must do. See ADR-0004.
 
 **Contract**  
 What a lifecycle step takes in, gives out, and guarantees. Methods that meet the contract are pluggable. See ADR-0030.
@@ -66,7 +66,7 @@ Sending a question an agent must not decide (unclear law, legal risk) to the com
 Judging a release against its business goal and quality goals. Feeds the change-or-phase-out gate. See ADR-0043.
 
 **External I/O layer**  
-The layer between the rebuilt system and the outside world: handles missing connections, offers a test API, and simulates external systems.
+The layer between the Target System and the outside world: handles missing connections, offers a test API, and simulates external systems.
 
 **Failure case / edge case**  
 What a rule does when its input is wrong or unavailable (failure), and at the limits of its input (edge). Every rule states both, next to its normal case.
@@ -138,7 +138,7 @@ The Ditto process and its Claude Code plugin, under the MIT licence.
 Ontwikkeling, Test, Acceptatie, Productie: development, test, acceptance and production environments.
 
 **Parallel run**  
-Running legacy and rebuilt systems side by side on production data while mandated experts compare them.
+Running the legacy system and the Target System side by side on production data while mandated experts compare them.
 
 **Phase-out**  
 Switching off a replaced legacy system after a gate decision, with users informed and data, code and extracted behaviour archived. See ADR-0042.
@@ -147,7 +147,7 @@ Switching off a replaced legacy system after a gate decision, with users informe
 The check that the plan has no dependency cycles, no dependency on a missing item, and a work item for every SSOT rule. See ADR-0039.
 
 **Policy**  
-Law translated into what the system must do. The SSOT describes policy, not law.
+Law translated into what the Target System must do. The SSOT describes policy, not law.
 
 **Power user**  
 A user who is told about changes before they go live and reports bugs during a canary.
@@ -178,6 +178,9 @@ The checks every SSOT change must pass before it is committed, and so before any
 
 **Superseded**  
 A ledger entry replaced by a newer decision. Both stay visible.
+
+**Target System**  
+The system a project builds or rebuilds with Ditto, such as the new IMF. Written with capitals, as the name of a thing. Not Ditto itself, and not the legacy system it replaces.
 
 **Test implementation**  
 The deterministic code behind a DSL that runs scenarios as tests: the same scenarios always run as the same tests. See ADR-0036.
@@ -212,3 +215,9 @@ Replaced by scenario agent and test implementation: agents write the tests, as s
 
 **Team member**  
 Ambiguous. Use project team member or Ditto maintainer.
+
+**The system**  
+Ambiguous. Use Target System, legacy system or Ditto.
+
+**Rebuilt system**  
+Use Target System.

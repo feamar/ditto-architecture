@@ -1,6 +1,6 @@
 # Plan and build
 
-Build the system from the design, in parallel where safe, until every test is green.
+Build the Target System from the design, in parallel where safe, until every test is green.
 
 ## Contract
 

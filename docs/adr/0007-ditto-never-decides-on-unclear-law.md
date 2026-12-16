@@ -27,4 +27,4 @@ The escalation log shows every unclear-law question; no ledger entry on unclear 
 
 ## More Information
 
-Related: [ADR-0006](0006-the-system-implements-policy-not-law.md), [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md)
+Related: [ADR-0006](0006-the-target-system-implements-policy-not-law.md), [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md)

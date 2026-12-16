@@ -2,7 +2,7 @@
 
 | Quality goal | Scenario | Measure | Status |
 |---|---|---|---|
-| Accountability | A reviewer picks any behaviour of the rebuilt system | It traces to a ledger entry with authority and status | Agreed |
+| Accountability | A reviewer picks any behaviour of the Target System | It traces to a ledger entry with authority and status | Agreed |
 | Accountability | The legacy system is phased out | Mandated experts found no differences for a set period | Period open |
 | Transparency | Anyone involved opens the dashboard | DORA, lead time, MTTR, MTTD, difference burn-down, ledger health, AI credits, rules without tests, open legal risks are shown | Full set open |
 | Traceability | A behaviour is added to the SSOT | It has tagged scenarios in the DSL, checked against the SSOT, before building starts; behaviours without scenarios = 0 | Agreed |
