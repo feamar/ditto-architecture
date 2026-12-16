@@ -52,7 +52,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 
 | # | Decision | Status |
 |---|---|---|
-| [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md) | Tests are generated deterministically from the SSOT | Accepted |
+| [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md) | Agents write tests in a DSL; a deterministic implementation runs them | Accepted |
 | [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
 | [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Superseded |
 | [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |

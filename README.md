@@ -10,7 +10,7 @@ Ditto is an AI-driven development lifecycle framework for replacing legacy syste
 
 ## In one paragraph
 
-A legacy system can't be formally proven equal to its rebuild. Ditto replaces proof with accountability: every behaviour traces to someone with the authority to choose it. Intended behaviour lives in one single source of truth (SSOT) that domain experts can read. Tests are generated from it deterministically; design, plan and code are written by AI and checked by people; and the result is released with an easy way back. The rebuild is good enough when mandated domain experts can no longer tell the old and new systems apart, and every deliberate difference is on record.
+A legacy system can't be formally proven equal to its rebuild. Ditto replaces proof with accountability: every behaviour traces to someone with the authority to choose it. Intended behaviour lives in one single source of truth (SSOT) that domain experts can read. AI writes its behaviours as test scenarios in a DSL, which a deterministic implementation runs, and writes the design, plan and code; people check them; and the result is released with an easy way back. The rebuild is good enough when mandated domain experts can no longer tell the old and new systems apart, and every deliberate difference is on record.
 
 ## How to read this repository
 

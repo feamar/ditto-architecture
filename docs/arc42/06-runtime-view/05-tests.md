@@ -1,34 +1,36 @@
 # Tests
 
-Turn every SSOT rule into tests that can be trusted, without an AI writing them.
+Turn every SSOT behaviour into tests that can be trusted.
 
 ## Contract
 
 **Comes in**
 
-- SSOT rules expressed in DSLs, from a committed SSOT that passed its health checks.
+- Behaviours from a committed SSOT that passed its health checks.
 
 **Goes out**
 
-- Hardened tests, each traced to the rule it was generated from.
+- Scenarios in a DSL, each tagged with its behaviour.
+- Hardened tests that run them.
 
 **Must be true afterwards**
 
-- Every rule has at least one generated test.
-- The same SSOT always yields the same tests.
+- Every behaviour has scenarios for its normal, failure and edge cases.
+- Scenarios are checked against the SSOT by a script or a fresh session.
+- The same scenarios always run as the same tests.
 - Tests are hardened automatically.
 
 ## Who
 
-A deterministic generator; no agent writes or edits tests.
+An agent writes the scenarios; a deterministic implementation runs them; a script or fresh session checks them against the SSOT.
 
 ## AI use
 
-None. Tests are generated deterministically; no AI writes or edits them.
+AI MAY write the scenarios in the DSL. The implementation that runs them is deterministic. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
 
 ## Current methods (pluggable)
 
-- Behaviour- and test-driven tests generated from DSLs.
+- Behaviour- and test-driven scenarios in a DSL, such as Gherkin, with a deterministic implementation.
 - Fuzzing and mutation testing for hardening.
 
 ## Still open
@@ -37,4 +39,4 @@ None. Tests are generated deterministically; no AI writes or edits them.
 
 ## Decisions
 
-[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0037](../../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
+[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0017](../../adr/0017-hardening-depth-versus-iteration-time.md), [ADR-0036](../../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](../../adr/0037-ssot-health-is-checked-before-tests-are-generated.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md)

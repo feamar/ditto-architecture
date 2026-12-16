@@ -16,7 +16,7 @@ Human-readable documentation needs a standard that people already know. The Rati
 ## Decision Outcome
 
 * The SSOT and the technical design MUST follow a documentation standard derived from RUP.
-* Rules MAY additionally be expressed in DSLs for test generation (ADR-0036); the RUP documents stay readable on their own.
+* Agents write the behaviours as scenarios in a DSL for testing (ADR-0036); the RUP documents stay readable on their own and remain the source.
 
 ### Consequences
 
@@ -28,4 +28,4 @@ Every SSOT and design document names the RUP document type it follows.
 
 ## More Information
 
-Related: [ADR-0001](0001-ssot-is-the-hub.md), [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0044](0044-people-can-continue-without-ai.md)
+Related: [ADR-0001](0001-ssot-is-the-hub.md), [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0044](0044-people-can-continue-without-ai.md)

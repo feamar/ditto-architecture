@@ -19,5 +19,6 @@
 | Decisions take longer than building, leaving teams idle | Timebox, open wiki, decision speed on the dashboard |
 | Without board support, environments and hardware take longer than the rebuild | Board sponsorship in the UWV layer |
 | Defaulting keeps legacy errors alive | Defaulted is recorded apart from decided and shown on the dashboard |
-| Parallel agents' parts don't fit together | A person verifies the split; generated tests cover the seams |
+| Parallel agents' parts don't fit together | A person verifies the split; the tests cover the seams |
+| An agent misreads the SSOT when writing scenarios | An independent check of the scenarios against the SSOT; scenarios are readable by people |
 | A wiki generated earlier contradicts this architecture | The wiki is regenerated from this repository |

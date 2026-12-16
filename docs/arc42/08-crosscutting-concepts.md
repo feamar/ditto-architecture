@@ -7,7 +7,7 @@ Every rule traces to an authoritative source. Each entry is decided, defaulted o
 Committee first, mandated technical experts second, legacy code as default. Unclear law and legal risk are never decided by agents. [ADR-0004](../adr/0004-authority-order.md) to [ADR-0008](../adr/0008-legal-risk-escalates-to-a-board-member.md)
 
 ## SSOT health checks
-Before every SSOT commit, and so before any test is generated. Bad spec leads to bad tests, so quality is checked on the spec, not on the code. [ADR-0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
+Before every SSOT commit, and so before any test is written from it. Bad spec leads to bad tests, so quality is checked on the spec, not on the code. [ADR-0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md)
 
 - Valid spec: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns ([ADR-0002](../adr/0002-every-ssot-commit-passes-a-valid-spec-check.md)).
 - No forbidden words: no word the glossary says not to use, and no retired term.
@@ -20,8 +20,8 @@ Before every SSOT commit, and so before any test is generated. Bad spec leads to
 ## Independent, proven checks
 Checks run as a script or in a fresh session, never on the word of the agent that made the change. A check counts once it has caught a real failure. Every checkpoint shows what changed and what it affects. [ADR-0038](../adr/0038-checks-are-independent-and-proven.md)
 
-## Grounded and deterministic tests
-Every rule is expressed in a DSL; tests are generated from it deterministically, so every test traces to its rule by construction. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-tests-are-generated-deterministically-from-the-ssot.md)
+## Grounded, and tests in a DSL
+An agent writes every behaviour as scenarios in a DSL, tagged with the behaviour's number; a deterministic implementation runs them, and a script or fresh session checks them against the SSOT. Grounded blocks work while any behaviour has no scenarios. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md)
 
 ## Human in the loop
 AI suggests; people verify designs and the parallel split. Their sign-off is recorded. [ADR-0020](../adr/0020-parallel-split-ai-suggests-a-person-verifies.md)

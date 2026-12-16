@@ -14,7 +14,7 @@ Build the system from the design, in parallel where safe, until every test is gr
 
 **Must be true afterwards**
 
-- Grounded: no step forward with a rule that is not in a DSL or has no generated test.
+- Grounded: no step forward with a behaviour that has no tagged scenarios.
 - A person verifies the parallel split, recorded in the ledger.
 - The plan passes the structure check: no dependency cycles, no missing dependencies, every rule delivered by a work item.
 

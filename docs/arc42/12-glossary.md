@@ -48,7 +48,7 @@ Ledger status for behaviour nobody chose: the legacy code stands. Never recorded
 A place where extracted legacy behaviour differs from the functional spec or the law.
 
 **DSL**  
-Domain-specific language in which SSOT rules are expressed. Tests are generated from it deterministically, and domain experts can read it.
+Domain-specific language in which agents write the SSOT's behaviours as scenarios. A deterministic implementation runs the scenarios as tests; people can read them. See ADR-0036.
 
 **Enterprise Repo**  
 UWV's repository of secure-coding rules and coding guidelines. Part of the UWV layer.
@@ -84,7 +84,7 @@ Mandated domain experts can no longer tell the old and new system apart, and eve
 A new system with no legacy code to extract.
 
 **Grounded**  
-The rule that agents may not move forward unless every SSOT rule is expressed in a DSL and has generated tests. See ADR-0014.
+The rule that agents may not move forward unless every SSOT behaviour has tagged scenarios in a DSL. See ADR-0014.
 
 **Hardening**  
 Making tests trustworthy, for example with fuzzing and mutation testing.
@@ -153,7 +153,10 @@ A standing rule that every session follows, naming what enforces it: a script, a
 Rational Unified Process. Ditto's documentation standard for the SSOT and the technical design is derived from it. See ADR-0045.
 
 **Scenario**  
-A behaviour expressed in a DSL and tagged with the behaviour's number. Tests are generated from scenarios. Proposed in ADR-0046.
+A behaviour written by an agent in a DSL, tagged with the behaviour's number. The test implementation runs it. See ADR-0036.
+
+**Scenario agent**  
+The agent that writes the SSOT's behaviours as scenarios in a DSL. See ADR-0036.
 
 **Snapshot**  
 A frozen copy of an all-green code base, the only thing CI/CD may release.
@@ -162,13 +165,13 @@ A frozen copy of an all-green code base, the only thing CI/CD may release.
 Single source of truth: the one place where intended behaviour is described, and from which everything is generated.
 
 **SSOT health checks**  
-The checks every SSOT change must pass before it is committed, and so before tests are generated from it: valid spec, no forbidden words, complete rules, nothing undecided written as settled, no hidden assumptions, foot guns anchored and dated, every rule names its source. See ADR-0037.
+The checks every SSOT change must pass before it is committed, and so before any test is written from it: valid spec, no forbidden words, complete rules, nothing undecided written as settled, no hidden assumptions, foot guns anchored and dated, every rule names its source. See ADR-0037.
 
 **Superseded**  
 A ledger entry replaced by a newer decision. Both stay visible.
 
-**Test generator**  
-The deterministic process that turns DSL rules in the SSOT into tests. No agent is involved. See ADR-0036.
+**Test implementation**  
+The deterministic code behind a DSL that runs scenarios as tests: the same scenarios always run as the same tests. See ADR-0036.
 
 **UWV layer**  
 What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics.
@@ -194,3 +197,6 @@ Replaced by SSOT health checks: the checks refuse bad changes; they do not impro
 
 **AI division**  
 Replaced by AI department.
+
+**Test generator**  
+Replaced by scenario agent and test implementation: agents write the tests, as scenarios in a DSL.

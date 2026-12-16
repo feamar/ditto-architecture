@@ -8,11 +8,12 @@ Open the [map](../map/index.html#containers) for the clickable C4 diagrams.
 |---|---|---|
 | McHarnas | Extracts behaviour from legacy code | Tool (harness) |
 | Open wiki | Where experts settle issues and form mandates | Collaboration tool |
-| Health checker | Runs the SSOT health checks before every commit, so tests are only generated from a healthy spec | Script or fresh-session agent |
+| Health checker | Runs the SSOT health checks before every commit, so tests are only written from a healthy spec | Script or fresh-session agent |
 | SSOT | Flows, processes, rules (in DSLs), glossary and the ledger | Store |
-| Test generator | Turns DSL rules into tests, deterministically | Deterministic tool |
+| Scenario agent | Writes each behaviour as tagged scenarios in a DSL | Agent |
+| Test implementation | Runs the DSL scenarios as tests, deterministically | Deterministic tool |
 | Design and plan agents | Write HLD and LLD; split the plan into parallel parts | Agents, verified by people |
-| Grounded check | Blocks work unless every rule is in a DSL and has generated tests | Check |
+| Grounded check | Blocks work unless every behaviour has tagged scenarios, checked against the SSOT | Check |
 | Build agents | Build independent parts in parallel until every test is green | Agents |
 | Dashboard | Shows everything measurable about a project | Tool |
 

@@ -7,20 +7,20 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-'A defect is a defect in the SSOT' only holds if every rule is tested. A rule without a test can be built wrong and still pass. Tests are generated deterministically from the SSOT through DSLs (ADR-0036), so a rule that is expressed in the DSL has its tests by construction.
+'A defect is a defect in the SSOT' only holds if every rule is tested. A rule without a test can be built wrong and still pass. Agents write each behaviour as tagged scenarios in a DSL (ADR-0036), so the trace from behaviour to test runs through the tag.
 
 ## Considered Options
 
 * Show rules without tests on the dashboard only
-* A hard gate: every rule in a DSL, with generated tests, before moving forward
+* A hard gate: every behaviour has tagged scenarios before moving forward
 
 ## Decision Outcome
 
-Chosen option: "A hard gate: every rule in a DSL, with generated tests, before moving forward", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
+Chosen option: "A hard gate: every behaviour has tagged scenarios before moving forward", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
 
-* Every SSOT rule MUST be expressed in a DSL from which its tests are generated.
-* Agents MUST NOT move forward unless every SSOT rule links to at least one generated test, and every test to the code that passes it.
-* Whether the implementation is right is judged by those generated tests. Spec quality is checked before tests are generated (ADR-0037).
+* Every SSOT behaviour MUST have scenarios in a DSL, tagged with the behaviour's number (ADR-0036).
+* Agents MUST NOT move forward unless every SSOT behaviour links to at least one scenario, and every scenario to the code that passes it.
+* Whether the implementation is right is judged by those tests. Spec quality is checked before tests are generated (ADR-0037).
 
 ### Consequences
 
@@ -28,8 +28,8 @@ Chosen option: "A hard gate: every rule in a DSL, with generated tests, before m
 
 ### Confirmation
 
-The plan agent refuses to proceed while a rule is not expressed in a DSL or lacks generated tests; the dashboard shows zero rules without tests.
+The plan agent refuses to proceed while a behaviour has no tagged scenarios; the dashboard shows zero rules without tests.
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md), [ADR-0036](0036-tests-are-generated-deterministically-from-the-ssot.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md)
+Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md), [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md)
