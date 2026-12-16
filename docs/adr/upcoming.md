@@ -34,6 +34,8 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
+| How the legacy system is phased out after replacement: decommissioning, informing users, archiving data | session |
+| Checking the business goal after release | session |
 | How long "no differences" must last in the parallel run | session |
 | How a data migration (for example OpenVMS to Linux or Windows) is validated beyond the parallel run | session |
 | How each simulator in the I/O layer is checked against the real system | session |
@@ -42,6 +44,10 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
+| Does UWV's AI lifecycle apply to Ditto once, as a way of working, or to every project? Ditto uses AI to build; the rebuilt system need not contain AI | session |
+| Which Ditto evidence each go/no-go gate of the AI lifecycle needs | session |
+| Misuse detection for the agents Ditto uses | proposed |
+| How the AI models Ditto uses are procured and assessed | session |
 | How production data may be used in the parallel run and by AI agents, under the GDPR | proposed |
 | Which AI models are used, where they run, and who may see the data they process | proposed |
 | How AI cost is governed, beyond the credits dashboard | session |

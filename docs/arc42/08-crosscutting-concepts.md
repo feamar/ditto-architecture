@@ -34,3 +34,24 @@ Everything measurable is published on the dashboard. [ADR-0034](../adr/0034-tran
 
 ## Dogfooding
 This repository follows the same rules as an SSOT. [ADR-0032](../adr/0032-github-is-the-communication-layer.md)
+
+## Fit with UWV's AI lifecycle
+
+UWV's AI division judges AI use against UWV's AI lifecycle. This is how Ditto's parts line up with it. The mapping is a first proposal, to be checked with the AI division.
+
+| AI lifecycle phase | What the phase asks | Where Ditto provides it | Gap |
+|---|---|---|---|
+| 0 Governance | AI policy, governance set up | ADRs, the open-source core, board sponsorship in the UWV layer | |
+| 1 Initiate and change | Business goal, AI compliance analysis (AI-Toets), requirements, procurement assessment | Intake; the SSOT as requirements | AI-Toets per project or once for Ditto; procurement of AI models |
+| *Go/no-go: start* | | | Which Ditto evidence the gate needs |
+| 2 Design and develop | Architecture, data and model training, prompt engineering, compliance | SSOT, HLD and LLD, agent instructions in the open-source core | Use of production data by agents |
+| 3 Verify and validate | Testing, compliance, human intervention | SSOT health checks, deterministic tests, Grounded, people verify designs and the parallel split | |
+| *Go/no-go: to implementation* | | All green on A | |
+| 4 Implement | Integration, compliance, user communication | I/O layer, connections one by one, power users told first | |
+| *Go/no-go: to production* | | Parallel run signed off by mandated experts; canary | |
+| 5 Monitor | Logging, reporting, misuse detection | Dashboard, production metrics, rollback to blue | Misuse detection |
+| 6 Evaluate | Business goal check, quality checks | "Good enough", the dashboard | Checking the business goal after release |
+| *Go/no-go: change or phase out* | | | |
+| 7 Phase out | Decommission, inform users, archive data and model | | Phasing out the legacy system after replacement |
+| Every phase: account for it | | The ledger | |
+

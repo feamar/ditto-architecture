@@ -13,7 +13,7 @@ Ditto is an AI-driven development lifecycle framework for replacing legacy syste
 
 | Priority | Quality goal | Meaning |
 |---|---|---|
-| 1 | Accountability | Every behaviour traces to someone with the authority to choose it. |
+| 1 | Accountability | Every behaviour traces to someone with the authority to choose it. UWV cannot afford a public failure with AI, so accountability comes before speed. |
 | 2 | Transparency | Process and product are measurable and open to see. |
 | 3 | Safe change | Releases carry as little risk as possible and can be undone in one move. |
 | 4 | Changeability | Methods for each step can be swapped as technology advances. |
