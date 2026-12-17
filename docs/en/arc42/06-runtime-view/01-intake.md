@@ -31,7 +31,7 @@ AI MAY extract behaviour and draft the SSOT. Every extracted rule cites its sour
 
 ## Current methods (pluggable)
 
-- Legacy: the McHarnas reverse-engineering harness.
+- Legacy: an extraction harness that reverse-engineers the legacy code.
 - Greenfield: an idea framework refined by rapid prototypes.
 
 ## Decisions

@@ -64,6 +64,9 @@ Een release beoordelen tegen haar bedrijfsdoel en kwaliteitsdoelen. Voedt de gat
 **Externe I/O-laag** (External I/O layer)  
 De laag tussen het Target System en de buitenwereld: vangt ontbrekende koppelingen op, biedt een test-API en simuleert externe systemen.
 
+**Extractieharnas** (Extraction harness)  
+De reverse-engineeringtool die gedrag uit legacycode haalt, zodat de intake er de SSOT mee kan opstellen.
+
 **Foutgeval / randgeval** (Failure case / edge case)  
 Wat een regel doet als de invoer fout of afwezig is (foutgeval), en aan de grenzen van de invoer (randgeval). Elke regel noemt beide, naast het normale geval.
 
@@ -111,9 +114,6 @@ Het bestaande systeem dat wordt vervangen, bijvoorbeeld IMF.
 
 **Mandaat** (Mandate)  
 Gezag dat de commissie overdraagt, bijvoorbeeld aan technische experts voor doorlopend beheer. Vastgelegd in de ledger.
-
-**McHarnas** (McHarnas)  
-Het reverse-engineeringharnas dat gedrag uit legacycode haalt.
 
 **Menselijke terugvaloptie** (Human fallback)  
 De garantie dat mensen na elke stap zonder AI verder kunnen, omdat elk artefact leesbaar en bruikbaar is voor mensen. Zie ADR-0044.
@@ -238,3 +238,6 @@ Geen container. De health checks draaien in CI bij elke pull request.
 
 **UWV-laag** (UWV layer)  
 Gebruik organisatie.
+
+**McHarnas** (McHarnas)  
+Een tijdelijke naam. Gebruik extractieharnas.

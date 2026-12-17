@@ -8,7 +8,7 @@ Open the [map](../../map/index.html#containers) for the clickable C4 diagrams.
 
 | Container | Responsibility | Kind |
 |---|---|---|
-| McHarnas | Extracts behaviour from legacy code | Tool (harness) |
+| Extraction harness | Extracts behaviour from legacy code | Tool (harness) |
 | Open wiki | Where experts answer questions and form mandates; also holds the dashboard | Collaboration tool |
 | SSOT | Flows, processes, rules, glossary and the ledger | Store |
 | Scenario agent | Writes each behaviour as tagged scenarios in a DSL | Agent |

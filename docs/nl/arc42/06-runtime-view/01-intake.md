@@ -31,7 +31,7 @@ AI MAG gedrag extraheren en de SSOT als concept opstellen. Elke geëxtraheerde r
 
 ## Huidige methoden (inwisselbaar)
 
-- Legacy: het reverse-engineeringharnas McHarnas.
+- Legacy: een extractieharnas dat de legacycode reverse-engineert.
 - Greenfield: een ideeënkader, scherper gemaakt met snelle prototypes.
 
 ## Besluiten

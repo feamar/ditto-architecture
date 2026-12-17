@@ -73,6 +73,9 @@ Users and domain experts validating every delivered item; their confirmations go
 **External I/O layer**  
 The layer between the Target System and the outside world: handles missing connections, offers a test API, and simulates external systems.
 
+**Extraction harness**  
+The reverse-engineering tool that extracts behaviour from legacy code, so the intake can draft the SSOT from it.
+
 **Failure case / edge case**  
 What a rule does when its input is wrong or unavailable (failure), and at the limits of its input (edge). Every rule states both, next to its normal case.
 
@@ -123,9 +126,6 @@ The existing system being replaced, for example IMF.
 
 **Mandate**  
 Authority handed down by the committee, for example to technical experts for continuous service. Recorded in the ledger.
-
-**McHarnas**  
-The reverse-engineering harness that extracts behaviour from legacy code.
 
 **MTTD / MTTR**  
 Mean time to detect / mean time to restore a production problem.
@@ -238,3 +238,6 @@ Not a container. The health checks run in CI on every pull request.
 
 **UWV layer**  
 Use organisation.
+
+**McHarnas**  
+A placeholder name. Use extraction harness.

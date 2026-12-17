@@ -8,7 +8,7 @@ Open de [kaart](../../map/index.html#containers) voor de klikbare C4-diagrammen.
 
 | Container | Verantwoordelijkheid | Soort |
 |---|---|---|
-| McHarnas | Haalt gedrag uit legacycode | Tool (harnas) |
+| Extractieharnas | Haalt gedrag uit legacycode | Tool (harnas) |
 | Open wiki | Waar experts vragen beantwoorden en mandaten vormen; bevat ook het dashboard | Samenwerkingstool |
 | SSOT | Flows, processen, regels, begrippenlijst en de ledger | Opslag |
 | Scenario-agent | Schrijft elk gedrag als gelabelde scenario's in een DSL | Agent |
