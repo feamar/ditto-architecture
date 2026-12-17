@@ -2,7 +2,7 @@
 
 **[Open the architecture map →](https://feamar.github.io/ditto-architecture/map/)** Click any block to zoom in; tabs switch between structure, runtime and deployment.
 
-[![Ditto system context: the people and systems around Ditto](docs/map/context.png)](https://feamar.github.io/ditto-architecture/map/)
+[![Ditto system context: the people and systems around Ditto](../map/context.png)](https://feamar.github.io/ditto-architecture/map/)
 
 Ditto is an AI-driven development lifecycle framework for replacing legacy systems at large public organisations such as UWV, and for building new ones. This repository holds its architecture: the handoff from which UWV builds its wiki and from which project teams' AI defines the process they follow.
 
@@ -18,21 +18,21 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 
 | Section | |
 |---|---|
-| [Map](https://feamar.github.io/ditto-architecture/map/) ([source](docs/map/index.html)) | Clickable diagrams: structure (C4), runtime and deployment. Click a block to zoom in. |
-| [1. Introduction and goals](docs/arc42/01-introduction-and-goals.md) | What Ditto is for, quality goals, stakeholders |
-| [2. Constraints](docs/arc42/02-constraints.md) | What can't be changed |
-| [3. Context and scope](docs/arc42/03-context-and-scope.md) | Who and what is around Ditto; three layers; out of scope |
-| [4. Solution strategy](docs/arc42/04-solution-strategy.md) | The few big ideas |
-| [5. Building block view](docs/arc42/05-building-block-view.md) | Containers and components |
-| [6. Runtime view](docs/arc42/06-runtime-view/README.md) | Each lifecycle step as a contract |
-| [7. Deployment view](docs/arc42/07-deployment-view.md) | OTAP, CI/CD, target server, I/O layer |
-| [8. Crosscutting concepts](docs/arc42/08-crosscutting-concepts.md) | Ledger, authority, valid spec, Grounded, transparency |
-| [9. Architecture decisions](docs/adr/README.md) | Every decision, numbered (MADR) |
-| [10. Quality requirements](docs/arc42/10-quality-requirements.md) | How the quality goals are measured |
-| [11. Risks and technical debt](docs/arc42/11-risks-and-technical-debt.md) | Open decisions and risks |
-| [12. Glossary](docs/arc42/12-glossary.md) | One meaning per term |
-| [Sources](docs/sources.md) | Outside work Ditto borrows from |
-| [AGENTS.md](AGENTS.md) | Instructions for AI agents reading this repository |
+| [Map](https://feamar.github.io/ditto-architecture/map/) ([source](../map/index.html)) | Clickable diagrams: structure (C4), runtime and deployment. Click a block to zoom in. |
+| [1. Introduction and goals](arc42/01-introduction-and-goals.md) | What Ditto is for, quality goals, stakeholders |
+| [2. Constraints](arc42/02-constraints.md) | What can't be changed |
+| [3. Context and scope](arc42/03-context-and-scope.md) | Who and what is around Ditto; three layers; out of scope |
+| [4. Solution strategy](arc42/04-solution-strategy.md) | The few big ideas |
+| [5. Building block view](arc42/05-building-block-view.md) | Containers and components |
+| [6. Runtime view](arc42/06-runtime-view/README.md) | Each lifecycle step as a contract |
+| [7. Deployment view](arc42/07-deployment-view.md) | OTAP, CI/CD, target server, I/O layer |
+| [8. Crosscutting concepts](arc42/08-crosscutting-concepts.md) | Ledger, authority, valid spec, Grounded, transparency |
+| [9. Architecture decisions](adr/README.md) | Every decision, numbered (MADR) |
+| [10. Quality requirements](arc42/10-quality-requirements.md) | How the quality goals are measured |
+| [11. Risks and technical debt](arc42/11-risks-and-technical-debt.md) | Open decisions and risks |
+| [12. Glossary](arc42/12-glossary.md) | One meaning per term |
+| [Sources](sources.md) | Outside work Ditto borrows from |
+| [AGENTS.md](../../AGENTS.md) | Instructions for AI agents reading this repository |
 
 ## Principles
 

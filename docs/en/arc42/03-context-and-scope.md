@@ -1,6 +1,6 @@
 # 3. Context and scope
 
-Open the [map](../map/index.html#context) for the clickable version (C4 level 1).
+Open the [map](../../map/index.html#context) for the clickable version (C4 level 1).
 
 ## Business context
 

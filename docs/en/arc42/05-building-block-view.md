@@ -1,6 +1,6 @@
 # 5. Building block view
 
-Open the [map](../map/index.html#containers) for the clickable C4 diagrams.
+Open the [map](../../map/index.html#containers) for the clickable C4 diagrams.
 
 ## Level 2: containers
 

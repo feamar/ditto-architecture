@@ -1,6 +1,6 @@
 # 7. Deployment view
 
-Open the [map](../map/index.html#deployment) for the diagram.
+Open the [map](../../map/index.html#deployment) for the diagram.
 
 | Element | Role |
 |---|---|
