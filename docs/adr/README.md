@@ -13,6 +13,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
 | [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md) | UWV's AI department chooses the AI use within Ditto's contracts | Accepted |
 | [ADR-0044](0044-people-can-continue-without-ai.md) | People can continue without AI | Accepted |
+| [ADR-0048](0048-documentation-in-dutch-and-english.md) | Documentation in Dutch and English | Accepted |
 | [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |
 | [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) | A defect in the product is a defect in the SSOT | Accepted |
 
@@ -27,6 +28,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0008](0008-legal-risk-escalates-to-a-board-member.md) | Legal risk escalates to a board member | Accepted |
 | [ADR-0009](0009-decided-defaulted-and-ai-filled-are-recorded-apart.md) | Decided, defaulted and AI-filled are recorded apart | Accepted |
 | [ADR-0010](0010-ledger-entries-are-superseded-never-overwritten.md) | Ledger entries are superseded, never overwritten | Accepted |
+| [ADR-0047](0047-experts-validate-every-delivered-item.md) | Experts validate every delivered item | Proposed |
 
 ## Deciding
 
@@ -42,7 +44,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 |---|---|---|
 | [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md) | The SSOT follows a documentation standard derived from RUP | Accepted |
 | [ADR-0046](0046-the-ssot-s-document-set.md) | The SSOT's document set | Proposed |
-| [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md) | Every SSOT commit passes a valid-spec check | Accepted |
+| [ADR-0002](0002-every-ssot-change-passes-a-valid-spec-check.md) | Every SSOT change passes a valid-spec check | Accepted |
 | [ADR-0035](0035-difference-analysis.md) | Difference analysis | Accepted |
 | [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md) | SSOT health is checked before tests are generated | Accepted |
 | [ADR-0038](0038-checks-are-independent-and-proven.md) | Checks are independent and proven | Accepted |
@@ -54,7 +56,6 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 |---|---|---|
 | [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md) | Agents write tests in a DSL; a deterministic implementation runs them | Accepted |
 | [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md) | Design and code follow the Enterprise Repo | Accepted |
-| [ADR-0016](0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | Superseded |
 | [ADR-0017](0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time | Proposed |
 | [ADR-0018](0018-size-of-domains-and-functions.md) | Size of domains and functions | Proposed |
 | [ADR-0019](0019-the-plan-enables-parallel-building.md) | The plan enables parallel building | Accepted |
@@ -89,3 +90,11 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0029](0029-three-layers.md) | Three layers | Accepted |
 | [ADR-0031](0031-boundaries-of-ditto.md) | Boundaries of Ditto | Accepted |
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
+
+## Superseded
+
+Kept in [superseded/](superseded/) for traceability only. These decisions no longer drive this version.
+
+| # | Decision | Superseded by |
+|---|---|---|
+| [ADR-0016](superseded/0016-what-makes-sense-means-for-the-hardening-agent.md) | What 'makes sense' means for the hardening agent | ADR-0037 |

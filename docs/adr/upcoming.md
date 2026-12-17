@@ -2,7 +2,7 @@
 
 Decisions we know Ditto needs but have not written as ADRs yet. When one is written, it moves out of this list. Open ADRs (status proposed) are listed in the [index](README.md), not here.
 
-Source: **session** = raised in an architecture session; **wiki** = mentioned in the earlier AI-generated wiki, to be confirmed; **proposed** = suggested while drafting, to be confirmed.
+Source: **session** = raised in an architecture session; **wiki** = mentioned in the earlier AI-generated wiki, to be confirmed; **proposed** = suggested while drafting, to be confirmed; **review** = raised in a review by a project team member, to be confirmed.
 
 ## Authority and the ledger
 
@@ -19,7 +19,7 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 | How the SSOT is stored, for example as RULE files with a search layer (the readable files stay the source, ADR-0044) | wiki |
 | Where and how the ledger is stored, and how it stays append-only | proposed |
 | Which DSLs rules are written in, and what a DSL must offer to generate tests from it | session |
-| The language of the SSOT and the glossary (Dutch for domain experts, English, or both) | proposed |
+| The language of the SSOT itself (Ditto's own documentation is Dutch and English, ADR-0048) | proposed |
 | Forbidden words for each glossary term | session |
 | How ADR-0046's document set maps onto UWV's existing document structure, checked inside UWV on a real project | session |
 
@@ -27,14 +27,16 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
+| A source report with every build pull request: per change, where the behaviour comes from (legacy code, manual, functional documentation) and where those sources contradict each other. Still to be confirmed | review |
 | The "trust stops": which steps wait for a person, and when a stop may be switched off | wiki |
-| The four phases of Ditto, if they hold | wiki |
+| Whether Ditto defines phases. The review speaks of finishing "phase 2", which ADR-0041 now covers as the functional design gate | review |
 | How an SSOT version is linked to the code and the release built from it | proposed |
 
 ## Release
 
 | Question | Source |
 |---|---|
+| How the canary and blue/green end state is reconciled with a one-time cutover for all offices at once | review |
 | Retention periods for archived legacy data, and how it stays readable | session |
 | How long "no differences" must last in the parallel run | session |
 | How a data migration (for example OpenVMS to Linux or Windows) is validated beyond the parallel run | session |

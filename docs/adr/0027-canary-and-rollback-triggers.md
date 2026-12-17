@@ -15,6 +15,7 @@ Standard DevOps: release to a few, watch closely, switch back in one move.
 
 ## Decision Outcome
 
+* Canary and blue/green are the end state. A project MAY still decide on a one-time cutover; how the two are reconciled is open.
 * Power users are told about changes before they go live.
 * A technical metric past its threshold, or a bug reported by a power user, MUST switch the load balancer back to blue.
 * A reported bug MUST also trigger a data integrity check and go back to the SSOT as a defect.

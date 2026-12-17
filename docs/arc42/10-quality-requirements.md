@@ -5,7 +5,7 @@
 | Accountability | A reviewer picks any behaviour of the Target System | It traces to a ledger entry with authority and status | Agreed |
 | Accountability | The legacy system is phased out | Mandated experts found no differences for a set period | Period open |
 | Transparency | Anyone involved opens the dashboard | DORA, lead time, MTTR, MTTD, difference burn-down, ledger health, AI credits, rules without tests, open legal risks are shown | Full set open |
-| Traceability | A behaviour is added to the SSOT | It has tagged scenarios in the DSL, checked against the SSOT, before building starts; behaviours without scenarios = 0 | Agreed |
+| Traceability | A behaviour is added to the SSOT | It has tagged scenarios in the DSL, checked against the SSOT, before its pull request is merged; behaviours without scenarios = 0 | Agreed |
 | Decision speed | An issue is posted in the open wiki | Decided within hours; at most one or two days | Agreed |
 | Safe change | A canary misbehaves | One switch back to blue | Thresholds open |
 | Changeability | A better method for a step appears | It replaces the old one without changing the step's contract | Agreed |

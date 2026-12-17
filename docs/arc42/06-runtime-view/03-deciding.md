@@ -31,8 +31,8 @@ AI MUST NOT decide. AI MAY prepare questions and summarise comments; people deci
 
 ## Current methods (pluggable)
 
-- An open wiki where experts comment in spare minutes.
-- Guided training sessions for new experts.
+- An open wiki where trained experts log in and answer questions online, as comments. The dashboard lives in the same wiki.
+- Onboarding and collaboration sessions with decision sheets and small review blocks, before experts decide on their own.
 
 ## Decisions
 

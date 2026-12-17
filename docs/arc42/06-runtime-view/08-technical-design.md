@@ -1,23 +1,23 @@
 # Technical design
 
-Describe how the Target System will be built, in pieces an LLM can hold.
+Per work package, describe how it will be built: an HLD, then an LLD per work unit, in pieces an LLM can hold.
 
 ## Contract
 
 **Comes in**
 
-- The SSOT.
+- A work package and its scenarios.
 - Secure-coding rules and coding guidelines from the Enterprise Repo.
 
 **Goes out**
 
-- A high-level design (HLD) and a low-level design (LLD).
-- A split into domains and functions.
+- An HLD for the work package.
+- An LLD for each work unit.
 
 **Must be true afterwards**
 
 - Developers verify every design.
-- Every function fits in an LLM's context.
+- Every work unit fits in an LLM's context.
 
 ## Who
 
@@ -33,8 +33,8 @@ AI MAY write the HLD and LLD. Developers verify them. Within this, UWV’s AI de
 
 ## Still open
 
-- How large a domain and a function may be ([ADR-0018](../../adr/0018-size-of-domains-and-functions.md)).
+- How large a work unit may be ([ADR-0018](../../adr/0018-size-of-domains-and-functions.md)).
 
 ## Decisions
 
-[ADR-0015](../../adr/0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0018](../../adr/0018-size-of-domains-and-functions.md)
+[ADR-0015](../../adr/0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0018](../../adr/0018-size-of-domains-and-functions.md), [ADR-0046](../../adr/0046-the-ssot-s-document-set.md)

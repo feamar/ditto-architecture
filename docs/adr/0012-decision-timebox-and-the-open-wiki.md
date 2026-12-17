@@ -18,7 +18,7 @@ With AI writing the code, decisions become the bottleneck. Slow decisions leave 
 
 Chosen option: "Hours in an open wiki, one or two days at most", because coding is now faster than deciding, and the open wiki fits how experts work.
 
-* Issues that need a decision MUST be posted in an open wiki where trained domain experts comment in spare minutes.
+* Issues that need a decision MUST be posted in an open wiki where trained domain experts log in and answer questions online, as comments, in spare minutes. The dashboard (ADR-0034) lives in the same wiki.
 * Consensus becomes a mandate, the SSOT is updated, and the change goes on the backlog.
 * The target is hours; the limit is one or two days.
 * When no decision is made in time, the legacy behaviour stands and MUST be logged as defaulted.

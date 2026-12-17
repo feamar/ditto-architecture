@@ -15,7 +15,7 @@ Releases need a fixed, reviewable path.
 
 ## Decision Outcome
 
-* Snapshot, release tag, artifacts, target production server behind the I/O layer (ADR-0024), parallel run (ADR-0025), canary with blue/green (ADR-0027).
+* Snapshot, release tag, artifacts, target production server behind the I/O layer (ADR-0024), parallel run (ADR-0025), and, as the end state, canary with blue/green (ADR-0027).
 
 ### Confirmation
 

@@ -9,8 +9,6 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 | Domain experts and policy people (committee) | Decide what the Target System must do, in the open wiki |
 | Technical experts | Verify designs; run the Target System; by mandate, take over in the long run |
 | Board member | Accepts or rejects legal risk |
-| Reviewers | Review the architecture, the ledger and the dashboard |
-| Project teams and their AI | Read this repository to define the process they follow |
 | Legacy system (e.g. IMF) | Source of extracted behaviour; the default authority |
 | Target System | What a project builds or rebuilds with Ditto, and releases |
 | UWV layer | Provides Enterprise Repo, CI/CD, OTAP environments and hardware |
@@ -32,7 +30,7 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 
 ## Not described: the people who develop Ditto
 
-Ditto describes the people who work in a project that uses it: domain experts, technical experts, the board member, the project team and the others above. It does not describe the people who develop Ditto itself, the Ditto maintainers. How Ditto is maintained is not part of Ditto.
+Ditto describes the people who work in a project that uses it: domain experts, technical experts, the board member, the project team and the others above. It does not describe the people who develop Ditto itself, the Ditto maintainers, nor the people who review this architecture. How Ditto is maintained is not part of Ditto.
 
 This repository has its own governance, which is not part of the architecture: the architecture owner decides on the ADRs (see the README).
 

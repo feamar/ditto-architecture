@@ -19,7 +19,7 @@ Make everything that happens in a Ditto project visible.
 
 ## Who
 
-The project team; reviewers; the board.
+The project team; the board.
 
 ## AI use
 

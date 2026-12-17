@@ -56,8 +56,9 @@ a.dc b{color:var(--blue)}a.dc:hover{border-color:var(--blue)}a.dc:focus-visible{
 .badge circle{fill:var(--bg);stroke:var(--blue);stroke-width:1.5}.badge path{stroke:var(--blue);stroke-width:1.8}
 .e{fill:none;stroke:var(--line);stroke-width:1.6}
 .e.red{stroke:var(--red);stroke-dasharray:5 4}
+.e.blue{stroke:var(--blue);stroke-width:2;stroke-dasharray:5 4}
 .el{font:600 12px "Source Sans 3",system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
-.el.red{fill:var(--red)}
+.el.red{fill:var(--red)}.el.blue{fill:var(--blue)}
 .below{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;margin-top:26px}
 .below h2{font-size:15px;font-weight:800;margin:0 0 8px;color:var(--mute)}
 .parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:0 24px}
@@ -129,50 +130,43 @@ const V={
 context:{a:'arc42 §3 · C4 level 1',t:'System context',l:'Ditto as one box, with the people and systems around it.',h:530,
  n:[['committee',60,20,'src','Domain experts','Person · committee','','Domain experts and policy people. They decide what the system must do.'],
  ['tech',300,20,'src','Technical experts','Person','','Know the legacy system in production. They verify designs and, by mandate, take over in the long run.'],
- ['rev',540,20,'src','Reviewers','Person · inside and outside UWV','','Check that Ditto meets the standards the public may demand.'],
  ['board',780,20,'src','Board member','Person','','Accepts or rejects legal risk.'],
  ['legacy',60,190,'xsys','Legacy system','External · e.g. IMF','','The system being replaced. Its code is the default authority.'],
  ['ditto',380,180,'hub','Ditto','Software system','containers','Turns a legacy system or an idea into a Target System, with every behaviour accounted for.',220,80],
  ['rebuilt',780,190,'hub','Target System','Software system','','What a project builds or rebuilds with Ditto, and releases.'],
  ['aidiv',60,360,'src','AI department','UWV · chooses AI use','','Chooses which AI is used within Ditto’s contracts, given goal and timelines; checks laws and norms.'],
  ['uwv',300,360,'ext','UWV layer','Enterprise Repo · CI/CD · OTAP','layers','Set up once for all projects.',200],
- ['teams',540,360,'src','Project teams','Person · with their AI','','Read this architecture to define the process they follow.'],
- ['repo',780,360,'xsys','Architecture repo','GitHub','','This handoff: decisions, steps, glossary.'],
  ['scope',380,470,'out','Scope and boundaries','','scope','What Ditto leaves to others.',220,44]],
- e:[['aidiv','ditto','chooses AI use',{d:'M220 390C300 390 330 300 380 250',lx:300,ly:330}],['committee','ditto','decide on the Target System'],['tech','ditto','verifies'],['rev','ditto','reviews'],['board','ditto','legal risk',{d:'M780 50C690 50 640 195 600 195',lx:690,ly:120}],
- ['legacy','ditto','extracted from'],['ditto','rebuilt','builds, releases'],['uwv','ditto','pipeline, rules'],['teams','repo','reads']],
+ e:[['aidiv','ditto','chooses AI use',{d:'M220 390C300 390 330 300 380 250',lx:300,ly:330}],['committee','ditto','decide on the Target System'],['tech','ditto','verifies'],['board','ditto','legal risk',{d:'M780 50C690 50 640 195 600 195',lx:690,ly:120}],
+ ['legacy','ditto','extracted from'],['ditto','rebuilt','builds, releases'],['uwv','ditto','pipeline, rules']],
  r:['Ditto is descriptive, not prescriptive: it describes what each step must achieve; UWV’s AI department chooses the AI use within that.','Accountability instead of proof: every behaviour traces to someone with the authority to choose it.','People take every go/no-go decision.']},
 
-containers:{p:'context',a:'arc42 §5 · C4 level 2',t:'Containers',l:'The main parts of Ditto and what passes between them.',h:525,
+containers:{p:'context',a:'arc42 §5 · C4 level 2',t:'Containers',l:'The main parts of Ditto and what passes between them. The checks are not parts: they run in CI on every pull request (see the runtime view).',h:525,
  g:[[200,95,805,330,'Ditto']],
- n:[['legacy',20,125,'xsys','Legacy system','External'],['experts',20,235,'src','Domain experts','Person'],['rev',20,345,'src','Reviewers','Person'],
+ n:[['legacy',20,125,'xsys','Legacy system','External'],['experts',20,235,'src','Domain experts','Person'],
  ['harness',230,125,'ext','McHarnas','Container · extraction','intake','Reverse-engineering harness that extracts behaviour from legacy code.'],
- ['wiki',230,235,'hub','Open wiki','Container','wiki','Where experts settle issues and form mandates.'],
- ['dash',230,345,'hub','Dashboard','Container','dashboard','Everything measurable about a project, open to see.'],
- ['checker',430,180,'gate','Health checker','Container · before commit','','Runs the SSOT health checks before every commit, as a script or fresh session, so tests only come from a healthy spec.'],
- ['ssot',630,180,'hub','SSOT','Container · rules + ledger','ssotc','Flows, processes, rules, glossary and the ledger.'],
- ['tgen',830,180,'hub','Scenario agent','Container · writes the DSL','tests','Writes each behaviour as tagged scenarios in a DSL; a deterministic implementation runs them as tests.'],
- ['gens',430,345,'hub','Design + plan agents','Container · HLD, LLD, plan','agentsc','Write HLD and LLD and split the plan; people verify.'],
- ['hard',630,345,'gate','Grounded check','Container · rule → test','gate','Blocks work unless every behaviour has tagged scenarios, checked against the SSOT.'],
- ['build',830,345,'hub','Build agents','Container','build','Build independent parts in parallel until every test is green.'],
- ['repo',430,455,'ext','Enterprise Repo','UWV layer','','Secure-coding rules and coding guidelines.'],
- ['target',630,455,'ext','Target server','UWV layer','deployment','Production server behind the I/O layer.'],
- ['cicd',830,455,'ext','CI/CD','UWV layer','deployment','Takes all-green snapshots to the target server.']],
- e:[['legacy','harness'],['experts','wiki','decide'],['rev','dash','read'],['harness','checker','draft'],['wiki','checker','mandates'],['checker','ssot','commit'],
- ['ssot','gens','read by',{d:'M670 240C670 300 510 290 510 345',lx:600,ly:292}],['ssot','tgen','rules'],['tgen','build','tests'],['gens','hard'],['hard','build'],['build','cicd','snapshot'],['cicd','target','deploys'],['repo','gens','rules']],
- r:['Every SSOT change passes three checks: authority (ledger), validity (health checks, before any test is written), traceability (Grounded check).','Checks run as a script or in a fresh session, never on the word of the agent that made the change.']},
+ ['wiki',230,235,'hub','Open wiki','questions · dashboard','wiki','One wiki: experts answer questions and form mandates there, and the dashboard lives there too.'],
+ ['ssot',430,180,'hub','SSOT','Container · rules + ledger','ssotc','Flows, processes, rules, glossary and the ledger.'],
+ ['scen',630,125,'hub','Scenario agent','writes the DSL','tests','Writes each behaviour as tagged scenarios; a deterministic implementation runs them as tests.'],
+ ['gens',630,235,'hub','Design + plan agents','plan · HLD · LLD','agentsc','Split the work into work packages, then write the HLD and the LLD per work unit; people verify.'],
+ ['build',830,180,'hub','Build agents','Container','build','Build independent work packages in parallel until every test is green.'],
+ ['repo',630,455,'xsys','Enterprise Repo','secure coding','','Secure-coding rules and coding guidelines.'],
+ ['cicd',830,455,'xsys','CI/CD','checks every pull request','gate','Runs the checks on every pull request and releases all-green snapshots.']],
+ e:[['legacy','harness'],['experts','wiki'],['harness','ssot'],['wiki','ssot'],
+ ['ssot','scen'],['ssot','gens'],['scen','build'],['gens','build'],['build','cicd','pull requests'],['repo','gens','rules']],
+ r:['Checks (health checks, scenario check, Grounded) run in CI on every pull request, followed by a fresh-session review, before merge.']},
 
 ssotc:{p:'containers',a:'arc42 §5 · C4 level 3',t:'SSOT components',l:'What the single source of truth holds, and the check every change passes before it is committed.',h:390,
  n:[['in1',20,60,'src','Intake','','intake'],['in2',20,160,'src','Differences','','diff'],['in3',20,260,'src','Decisions','','decide'],
- ['check',240,160,'gate','Healthy spec?','before every commit','','Valid spec, no forbidden words, complete rules (normal, failure, edge), nothing undecided as settled, no hidden assumptions, foot guns dated, every rule names its source. Bad spec would make bad tests.'],
- ['rej',240,290,'soft','Not valid','back to the wiki','wiki'],
+ ['check',240,160,'gate','PR checks','in CI + fresh session','','On every pull request: valid spec, no forbidden words, complete rules (normal, failure, edge), nothing undecided as settled, no hidden assumptions, foot guns dated, every rule names its source. Bad spec would make bad tests.'],
+ ['rej',240,290,'soft','Not merged','back to the author or wiki','wiki'],
  ['ssot',430,20,'group','SSOT','','','',190,350],
  ['c1',445,55,'chip','User flows','','','',160,38],['c2',445,103,'chip','Processes','','','Background processes.',160,38],['c3',445,151,'chip','Business rules','','','',160,38],
  ['c4',445,199,'chip','PRD drill-down','','','At least PRD-level detail, with foot guns disambiguated.',160,38],['c5',445,247,'chip','Glossary','','','One meaning per term.',160,38],
  ['c6',445,300,'hub','Ledger','','ledger','Who decided what, on whose authority.',160,54],
  ['tests',800,100,'hub','Scenario agent','writes the DSL','tests'],['design',800,220,'hub','Design + plan agents','','agentsc']],
  e:[['in1','check'],['in2','check'],['in3','check'],['check','ssot'],['check','rej','reject'],['ssot','tests'],['ssot','design']],
- r:['Nothing changes the SSOT without a ledger entry and passed health checks. Tests are only written from a committed, healthy SSOT.','Written for domain experts, so they can judge whether the system implements policy well.']},
+ r:['Nothing changes the SSOT without a ledger entry and passed health checks. Tests are only written from a merged, healthy SSOT.','Written for domain experts, so they can judge whether the system implements policy well.']},
 
 ledger:{p:'ssotc',a:'arc42 §8 · crosscutting',t:'The ledger',l:'Every rule traces back to an authoritative source. Entries are superseded, never overwritten.',h:310,
  n:[['entry',20,105,'hub','Ledger entry','rule · source · mandate|status · date · supersedes','','',200,90],
@@ -181,15 +175,15 @@ ledger:{p:'ssotc',a:'arc42 §8 · crosscutting',t:'The ledger',l:'Every rule tra
  ['mand',520,130,'src','Mandates','are entries too','','Every later change traces back to the committee.',200],
  ['sign',520,230,'src','Sign-offs','e.g. the parallel split','','Human-in-the-loop approvals are recorded the same way.',200]],
  e:[['entry','dec'],['entry','def'],['entry','ai'],['dec','sup','revisited']],
- r:['Decided, defaulted and AI-filled stay apart, so reviewers see which behaviour no person chose.']},
+ r:['Decided, defaulted and AI-filled stay apart, so anyone can see which behaviour no person chose.']},
 
 agentsc:{p:'containers',a:'arc42 §5 · C4 level 3',t:'Design and plan agents',l:'The agents that turn the SSOT into a technical design and a plan, within the Enterprise Repo rules. Tests are written by the scenario agent, in a DSL.',h:450,
  n:[['ssot',20,130,'hub','SSOT','','ssotc'],['repo',20,280,'ext','Enterprise Repo','secure coding','','Secure-coding rules and coding guidelines.'],
  ['tg',250,40,'hub','Scenario agent','writes the DSL','tests','Shown for context: writes behaviours as scenarios that a deterministic implementation runs.'],
  ['dg',250,160,'hub','Design generator','HLD + LLD','design','Writes the technical design; developers verify it.'],
- ['pg',250,280,'hub','Plan agent','parallel split','','Splits work into independent parts for parallel building.'],
+ ['pg',250,280,'hub','Plan agent','work packages','','Splits the work into work packages, before the technical design.'],
  ['person',250,380,'src','Person','verifies the split','','The sign-off is a ledger entry.'],
- ['hard',500,160,'gate','Grounded check','rule → test','gate']],
+ ['hard',500,160,'gate','PR checks','in CI','gate']],
  e:[['ssot','tg'],['ssot','dg'],['repo','dg'],['dg','pg'],['pg','person','sign-off'],['tg','hard'],['dg','hard'],['pg','hard']],
  o:['Instructions for the plan agent on common parallel pitfalls.','Size of domains and functions.']},
 
@@ -202,7 +196,7 @@ layers:{p:'context',a:'arc42 §3',t:'Three layers',l:'An open-source core anyone
 
 scope:{p:'context',a:'arc42 §3',t:'Scope and boundaries',l:'What Ditto leaves to others.',h:250,
  n:[['core',250,80,'hub','Ditto project','','containers','',180],['law',20,20,'out','Law and norms','AI department'],['infra',470,20,'out','Infra, hardware','UWV layer','layers'],['roll',20,140,'out','Rollback data','later'],['comms',470,140,'out','Public story','later'],['devs',245,170,'out','Ditto maintainers','not described','','Ditto describes the people in a project that uses it, not the people who develop Ditto.',190]],
- e:[],r:['Audiences: reviewers first, new project team members always, project teams’ AI, the public later.','Ditto does not describe the people who develop Ditto itself.']},
+ e:[],r:['Ditto does not describe the people who develop Ditto itself, nor the people who review this architecture.']},
 
 dashboard:{p:'containers',a:'arc42 §5 · §10',t:'Transparency dashboard',l:'Measure as much as possible. Teams should want transparency themselves.',h:200,
  n:[['dora',20,30,'soft','Process metrics','DORA · lead time · MTTR · MTTD','','',200],['burn',240,30,'soft','Difference burn-down','fixed · kept · escalated','','',200],['led',460,30,'soft','Ledger health','decided · defaulted · AI-filled','ledger','',200],
@@ -210,21 +204,36 @@ dashboard:{p:'containers',a:'arc42 §5 · §10',t:'Transparency dashboard',l:'Me
  e:[],o:['The full metric set; this is a start.']},
 
 /* ---------- RUNTIME ---------- */
-lifecycle:{a:'arc42 §6 · runtime',t:'Lifecycle',l:'How the parts work together over time. Sources feed the SSOT, everything built is generated from it, and defects flow back into it.',h:400,
- g:[[205,20,765,330,'Ditto']],
- n:[['intake',20,60,'src','Intake','harness or idea','intake','Legacy code is extracted; a greenfield project starts from an idea.'],
- ['decide',20,200,'src','Deciding','open wiki','decide','Experts settle differences and defects within hours.'],
- ['ssot',230,120,'hub','SSOT','single source of truth','ssotc','Every change passes health checks before any test is written from it.'],
- ['ledger',230,250,'hub','Ledger','who decided what','ledger','Traces every rule to its authority.'],
- ['tests',420,60,'hub','Tests','DSL scenarios','tests'],
- ['design',420,200,'hub','HLD + LLD','technical design','design'],
- ['plan',610,130,'hub','Plan','parallel, verified','build'],
- ['build',790,130,'hub','Build agents','O · T · A','build','Iterate until every test is green, behind the Grounded gate.'],
- ['release',790,270,'ext','Release','snapshot → canary','release','Snapshot, parallel run with experts, canary with rollback.']],
- e:[['intake','ssot'],['decide','ledger'],['ledger','ssot'],['ssot','tests'],['ssot','design'],['tests','plan'],['design','plan'],['plan','build'],['build','release'],
- ['release','decide','defect → back to the wiki',{red:1,d:'M790 300C560 390 200 390 100 260',lx:440,ly:382}],
- ['ssot','ssot','health checks',{self:1}],['tests','tests','hardening',{self:1}],['build','build','until green',{self:1}]],
- r:['Good enough means mandated experts can no longer tell old and new apart.','A defect in the product is a defect in the SSOT, fixed at the source.']},
+lifecycle:{a:'arc42 §6 · runtime',t:'Lifecycle',l:'How the parts work together over time. A functional design gate comes before the plan; then each work package is specified, designed and built, and every delivered item is validated by experts.',h:500,
+ g:[[395,160,575,120,'Per work package','r']],
+ n:[['intake',20,40,'src','Intake','harness or idea','intake','Legacy code is extracted; a greenfield project starts from an idea.'],
+ ['ssot',220,40,'hub','SSOT','single source of truth','ssotc','Every change passes checks in CI before merge.'],
+ ['fd',410,40,'hub','Functional design','every behaviour walked through','fdgate'],
+ ['g2',600,40,'gate','Design complete?','review · PoCs · decisions','fdgate','The most important gate, before the plan.'],
+ ['plan',790,40,'hub','Plan','work packages','build'],
+ ['decide',20,170,'src','Deciding','open wiki','decide','Experts settle questions and defects within hours.'],
+ ['ledger',220,170,'hub','Ledger','who decided what','ledger','Traces every rule to its authority.'],
+ ['scen',410,205,'hub','Scenarios','precise requirements','tests'],
+ ['tech',600,205,'hub','HLD · LLD','LLD per work unit','design'],
+ ['build',790,205,'hub','Build agents','until all green','build'],
+ ['checks',790,345,'gate','PR checks','CI + fresh session','gate'],
+ ['release',600,345,'ext','Release','gates · cutover','release'],
+ ['validate',410,345,'src','Expert validation','every delivered item','','Users and experts validate each delivered item; what they confirm goes back into the SSOT.']],
+ e:[['intake','ssot'],['decide','ledger'],['ledger','ssot'],['ssot','fd'],['fd','g2'],['g2','plan'],
+ ['plan','scen','',{d:'M870 100C870 160 490 150 490 205'}],['scen','tech'],['tech','build'],['build','checks'],['checks','release'],['release','validate'],
+ ['validate','ledger','confirmed → SSOT',{blue:1,d:'M410 375C330 375 300 320 300 230',lx:345,ly:305}],
+ ['release','decide','defect → back to the wiki',{red:1,d:'M680 405C680 480 100 480 100 230',lx:390,ly:472}]],
+ r:['Plan first, in work packages; then, per work package: scenarios, HLD, LLD per work unit, build.','Every delivered item is validated by users and experts.','A defect in the product is a defect in the SSOT.']},
+
+fdgate:{p:'lifecycle',a:'arc42 §6',t:'Functional design complete',l:'The most important gate. Before the plan is made, the functional design is reviewed independently, every risky assumption is resolved, and the decisions it rests on are confirmed.',h:260,
+ n:[['fd',20,100,'hub','Functional design','behaviours walked through'],
+ ['rev',240,20,'src','Independent review','fresh session'],
+ ['ass',240,100,'src','Risky assumptions','PoC, decision or accepted risk'],
+ ['dec',240,180,'src','Decisions','confirmed in the ledger','ledger'],
+ ['gate',470,100,'gate','Go / no-go','named people decide'],
+ ['plan',690,100,'hub','Plan','work packages','build']],
+ e:[['fd','rev'],['fd','ass'],['fd','dec'],['rev','gate'],['ass','gate'],['dec','gate'],['gate','plan']],
+ r:['Proofs of concept for risky assumptions belong here, not in every pull request.']},
 
 intake:{p:'lifecycle',a:'arc42 §6',t:'Intake',l:'Two ways in: a legacy system is reverse engineered, a greenfield idea is prototyped.',h:250,
  n:[['legacy',20,40,'src','Legacy system','COBOL, OpenVMS'],['harness',210,40,'ext','McHarnas','extraction harness'],
@@ -234,7 +243,7 @@ intake:{p:'lifecycle',a:'arc42 §6',t:'Intake',l:'Two ways in: a legacy system i
 
 diff:{p:'intake',a:'arc42 §6',t:'Difference analysis',l:'Extracted behaviour is compared with whatever else is authoritative, and each difference is settled.',h:280,
  n:[['code',20,30,'src','Extracted code'],['spec',20,120,'src','Functional spec','if available'],['law',20,210,'src','Law','if available'],
- ['cmp',210,120,'hub','Compare','whatever exists'],['list',400,120,'soft','Difference list','IMF: about 503'],
+ ['cmp',210,120,'hub','Compare','whatever exists'],['list',400,120,'soft','Difference list','one item per mismatch'],
  ['wiki',590,60,'src','Experts decide','technical + domain','wiki'],['ssot',590,180,'hub','SSOT','regenerated','ssotc']],
  e:[['code','cmp'],['spec','cmp'],['law','cmp'],['cmp','list'],['list','wiki'],['wiki','ssot']],
  r:['Every difference is decided or defaulted, and the ledger says which.']},
@@ -247,10 +256,10 @@ decide:{p:'lifecycle',a:'arc42 §6',t:'Deciding',l:'Anything that needs a decisi
  ['wiki','silence','timebox',{d:'M355 100C355 175 370 200 400 200',lx:402,ly:150}],['silence','ledger','defaulted',{d:'M560 200C610 200 625 150 630 100',lx:612,ly:146}],['esc','ledger']],
  r:['Hours, preferably; one or two days at most.','Silence leaves the legacy code in place, logged as defaulted.']},
 
-wiki:{p:'decide',a:'arc42 §6',t:'Open wiki',l:'Experts are trained together first, then decide on their own in spare minutes.',h:250,
- n:[['train',20,40,'src','Guided sessions','with Ditto people'],['free',20,170,'src','Trained expert','spare minutes'],['post',210,105,'soft','Issue posted','one per page'],
- ['comm',400,105,'hub','Comments','open, asynchronous'],['cons',590,105,'hub','Consensus','becomes a mandate','ledger'],['ssot',780,40,'hub','SSOT','updated','ssotc'],['backlog',780,170,'ext','Backlog','technical team']],
- e:[['train','free','after a few sessions'],['free','post'],['post','comm'],['comm','cons'],['cons','ssot'],['cons','backlog']]},
+wiki:{p:'decide',a:'arc42 §6',t:'Open wiki',l:'Experts are guided through onboarding sessions first, then answer questions online in the wiki on their own. The dashboard lives in the same wiki.',h:280,
+ n:[['train',20,40,'src','Onboarding sessions','decision sheets · review blocks','','Experts work alongside people who know Ditto, until they fully understand what they are doing.'],['free',20,170,'src','Trained expert','answers online, as comments'],['post',210,105,'soft','Issue posted','one per page'],
+ ['comm',400,105,'hub','Comments','open, asynchronous'],['cons',590,105,'hub','Consensus','becomes a mandate','ledger'],['ssot',780,40,'hub','SSOT','updated','ssotc'],['backlog',780,170,'ext','Backlog','technical team'],['dash',400,215,'soft','Dashboard','same wiki','dashboard']],
+ e:[['train','free','once they fully understand'],['free','post'],['post','comm'],['comm','cons'],['cons','ssot'],['cons','backlog']]},
 
 authority:{p:'decide',a:'arc42 §6 · §8',t:'Who may decide',l:'The Target System implements policy, not law. Committee first, mandated technical experts second, legacy code as default.',h:410,
  n:[['law',20,40,'src','Law','never implemented directly'],['policy',20,160,'src','Policy','law, translated'],
@@ -258,22 +267,25 @@ authority:{p:'decide',a:'arc42 §6 · §8',t:'Who may decide',l:'The Target Syst
  ['tech',290,230,'hub','2 · Technical experts','by committee mandate','','',220],['code',290,330,'soft','3 · Legacy code','default on silence','','',220],
  ['impact',590,130,'src','Impact assessors','policy voice later']],
  e:[['law','policy'],['policy','com'],['com','board','legal risk'],['com','tech','mandate'],['tech','code','silence'],['impact','com']],
- r:['Nobody takes authority; it is always handed down, and every mandate is a ledger entry.']},
+ r:['Nobody takes authority; it is always handed down, and every mandate is a ledger entry.','This order is the end state. In the first projects the extracted legacy code leads, and the committee decides only on dead code, gaps and catalogue values.']},
 
 escalation:{p:'decide',a:'arc42 §6',t:'Escalation',l:'Two things Ditto never decides: what unclear law means, and whether to accept a legal risk.',h:240,
  n:[['unclear',20,40,'src','Unclear law'],['never',210,40,'gate','Ditto never decides','logged, not guessed'],['com',400,40,'hub','Committee','','authority'],
  ['risk',20,160,'src','Legal risk','legacy or greenfield'],['dash',210,160,'soft','Dashboard','visible to all','dashboard'],['board',400,160,'gate','Board member','or a cluster leader'],['ledger',590,100,'hub','Ledger','decided or defaulted','ledger']],
  e:[['unclear','never'],['never','com'],['risk','dash'],['dash','board'],['com','ledger'],['board','ledger']]},
 
-build:{p:'lifecycle',a:'arc42 §6',t:'Plan and build',l:'Tests and design come from the SSOT, the plan splits the work, Grounded guards it, and agents build until green.',h:410,
- n:[['ssot',20,150,'hub','SSOT','','ssotc'],['tests',210,60,'hub','Tests','DSL scenarios','tests'],['design',210,220,'hub','HLD + LLD','','design'],
- ['repo',210,330,'ext','Enterprise Repo','secure coding'],['plan',420,150,'hub','Plan','parallel, structure-checked','agentsc','No dependency cycles, no missing dependencies, every rule delivered by a work item.'],
- ['gate',610,150,'gate','Grounded','rule → test','gate'],['agents',800,150,'hub','Build agents','O · T · A','deployment'],['rel',800,290,'ext','Release','','release']],
- e:[['ssot','tests'],['ssot','design'],['tests','plan'],['design','plan'],['repo','design'],['repo','plan','',{d:'M370 360C460 360 500 280 500 210'}],
- ['plan','gate'],['gate','agents'],['agents','rel'],['tests','tests','hardening',{self:1}],['agents','agents','until green',{self:1}]]},
+build:{p:'lifecycle',a:'arc42 §6',t:'Plan and build',l:'First the plan, in work packages. Then, per work package: precise requirements as scenarios, an HLD, an LLD per work unit, and only then building. Every pull request passes its checks before merge.',h:370,
+ g:[[200,40,760,190,'Per work package']],
+ n:[['plan',20,140,'hub','Plan','work packages','agentsc','AI proposes the work packages; a person verifies the parallel split.'],
+ ['scen',220,110,'hub','Scenarios','precise requirements','tests'],['hld',410,110,'hub','HLD','per work package','design'],['lld',600,110,'hub','LLD','per work unit','design'],
+ ['agents',790,110,'hub','Build agents','O · T · A','deployment'],
+ ['repo',220,290,'ext','Enterprise Repo','secure coding'],['rel',410,290,'ext','Release','','release'],['merge',600,290,'soft','Merge','into main'],['pr',790,290,'gate','PR checks','CI + fresh session','gate']],
+ e:[['plan','scen'],['scen','hld'],['hld','lld'],['lld','agents'],['agents','pr'],['pr','merge'],['merge','rel'],['repo','hld','',{d:'M300 290C300 240 490 230 490 170'}],['agents','agents','until green',{self:1}]],
+ r:['The plan comes first, at the level of work packages; a person verifies the parallel split.','Checks run in CI on every pull request, then a fresh-session review, before merge.'],
+ o:['Instructions for the plan agent on common parallel pitfalls.']},
 
 tests:{p:'build',a:'arc42 §6',t:'Tests',l:'An agent writes each behaviour as scenarios in a DSL; a deterministic implementation runs them as tests.',h:250,
- n:[['ssot',20,100,'hub','SSOT behaviours','committed, healthy'],['agent',210,100,'hub','Scenario agent','writes the DSL','','Writes normal, failure and edge cases, tagged with the behaviour number.'],['check',400,30,'gate','Scenario check','script or fresh session','','Compares the scenarios with the SSOT before they judge any code.'],['impl',400,170,'ext','Test implementation','deterministic','','The same scenarios always run as the same tests.'],['fuzz',610,100,'soft','Fuzzing, mutation','hardening']],
+ n:[['ssot',20,100,'hub','Behaviours','of one work package'],['agent',210,100,'hub','Scenario agent','writes the DSL','','Writes normal, failure and edge cases, tagged with the behaviour number.'],['check',400,30,'gate','Scenario check','script or fresh session','','Compares the scenarios with the SSOT before they judge any code.'],['impl',400,170,'ext','Test implementation','deterministic','','The same scenarios always run as the same tests.'],['fuzz',610,100,'soft','Fuzzing, mutation','hardening']],
  e:[['ssot','agent'],['agent','check'],['agent','impl'],['impl','fuzz']],
  r:['Agents write the tests, by writing the DSL.','Scenarios are checked against the SSOT by a script or a fresh session.','Every scenario carries its behaviour number.'],o:['Hardening depth versus iteration time.']},
 
@@ -281,13 +293,14 @@ design:{p:'build',a:'arc42 §6',t:'Technical design',l:'HLD and LLD, written by 
  n:[['ssot',20,110,'hub','SSOT'],['hld',210,50,'hub','HLD','main choices'],['lld',210,170,'hub','LLD','low-level choices'],['dev',420,110,'src','Developers verify','AI writes, people check'],['repo',420,220,'ext','Enterprise Repo','secure coding'],['dom',630,50,'soft','Domains','units of the Target System'],['fn',630,170,'soft','Functions','fit an LLM context']],
  e:[['ssot','hld'],['ssot','lld'],['hld','dev'],['lld','dev'],['repo','dev'],['dev','dom'],['dom','fn']],o:['How large a domain and a function may be.']},
 
-gate:{p:'build',a:'arc42 §6 · §8',t:'Grounded',l:'Agents may not move forward unless every behaviour has tagged scenarios in the DSL.',h:240,
- n:[['rules',20,90,'hub','Every rule','in the SSOT'],['trace',210,90,'ext','Scenarios?','tagged per behaviour'],['agent',400,90,'gate','Grounded check','rule → test → code'],['go',610,30,'soft','Move forward','to build agents'],['stop',610,150,'gate','Stop','untested rule blocks']],
- e:[['rules','trace'],['trace','agent'],['agent','go','yes'],['agent','stop','no']],r:['Whether the code is right is judged by the tests; spec quality is checked before they are written.']},
+gate:{p:'build',a:'arc42 §6 · §8',t:'Checks per pull request',l:'The checks are not a step before building: every pull request is checked in CI and then by a fresh session, before it is merged.',h:240,
+ n:[['pr',20,90,'hub','Pull request'],['ci',210,90,'gate','Checks in CI','health · scenarios · Grounded'],['fresh',410,90,'gate','Fresh-session review','did not write it'],['merge',620,30,'soft','Merge','into main'],['stop',620,150,'soft','Back','to the author']],
+ e:[['pr','ci'],['ci','fresh'],['fresh','merge','pass'],['fresh','stop','fail']],
+ r:['Grounded: every behaviour a pull request adds or changes has tagged scenarios that trace to code.']},
 
 release:{p:'lifecycle',a:'arc42 §6',t:'Release',l:'Only an all-green code base is snapshotted, compared with the old system by experts, and released by canary.',h:260,
  n:[['green',20,40,'hub','All green on A'],['snap',210,40,'ext','Snapshot','all-green only'],['tag',400,40,'ext','Tag','release tag'],['art',590,40,'ext','Artifacts','builds'],['io',780,40,'ext','Target server','behind the I/O layer','deployment'],
- ['par',780,170,'gate','Parallel run','experts compare','parallel'],['can',590,170,'hub','Canary','blue / green','canary'],['prod',400,170,'ext','Production'],['met',210,170,'soft','Metrics','CPU · memory · logs'],['fb',20,170,'src','Back to SSOT','via the wiki','decide']],
+ ['par',780,170,'gate','Parallel run','experts compare','parallel'],['can',590,170,'hub','Canary','end state · blue/green','canary'],['prod',400,170,'ext','Production'],['met',210,170,'soft','Metrics','CPU · memory · logs'],['fb',20,170,'src','Back to SSOT','via the wiki','decide']],
  e:[['green','snap'],['snap','tag'],['tag','art'],['art','io'],['io','par'],['par','can'],['can','prod'],['prod','met'],['met','fb','regression',{red:1}]],
  r:['Early releases may be demos: an agile artifact needs no parallel run; real canary releases do.']},
 
@@ -295,7 +308,7 @@ parallel:{p:'release',a:'arc42 §6',t:'Parallel run',l:'Mandated domain experts 
  n:[['prod',20,100,'src','Production data','migrated'],['old',210,40,'ext','Legacy system'],['neu',210,160,'hub','Target System'],['exp',420,100,'gate','Domain experts','mandated'],['done',630,40,'soft','Good enough','no differences, set time'],['diff',630,160,'src','Difference','to the wiki','decide']],
  e:[['prod','old'],['prod','neu'],['old','exp'],['neu','exp'],['exp','done'],['exp','diff']],o:['How long "no differences" has to last, and who mandates the experts.']},
 
-canary:{p:'release',a:'arc42 §6',t:'Canary and rollback',l:'Release to a few first, watch closely, switch back to blue in one move.',h:300,
+canary:{p:'release',a:'arc42 §6',t:'Canary and rollback',l:'The end state: release to a few first, watch closely, switch back to blue in one move. A project may still decide on a one-time cutover.',h:300,
  n:[['art',20,100,'ext','Artifacts','tagged builds'],['users',210,30,'src','Power users','told first'],['green',210,170,'hub','Canary','on green'],['met',420,30,'soft','Metrics','past threshold'],['bug',420,170,'src','Bug report','by a power user'],['blue',630,100,'gate','Back to blue','one switch'],['integ',630,220,'out','Data check','placeholder ADR']],
  e:[['art','users'],['art','green'],['green','met'],['green','bug'],['met','blue','threshold'],['bug','blue'],['bug','integ']],o:['Rollback thresholds; data integrity after a rollback.']},
 
@@ -330,9 +343,9 @@ function route(a,b,o){
 function draw(v){
  const N={};v.n.forEach(a=>{const n=node(a);N[n.id]=n});
  const W=Math.max(...Object.values(N).map(n=>n.x+n.w),...(v.g||[]).map(g=>g[0]+g[2]))+20;
- const grp=(v.g||[]).map(([x,y,w,h,l])=>`<rect class="grp" x="${x}" y="${y}" width="${w}" height="${h}" rx="14"/><text class="grl" x="${x+14}" y="${y+22}">${esc(l)}</text>`).join('');
- const edges=v.e.map(([f,t,l,o])=>{const r=route(N[f],N[t],o);const red=(o&&o.red)||r.self;
-  return `<path class="e${red?' red':''}" d="${r.d}" marker-end="url(#${red?'mr':'ma'})"/>`+(l?`<text class="el${red?' red':''}" x="${r.lx}" y="${r.ly}" text-anchor="${r.an}">${r.self?'↻ ':''}${esc(l)}</text>`:'')}).join('');
+ const grp=(v.g||[]).map(([x,y,w,h,l,al])=>`<rect class="grp" x="${x}" y="${y}" width="${w}" height="${h}" rx="14"/><text class="grl" x="${al==='r'?x+w-14:x+14}" y="${y+22}" text-anchor="${al==='r'?'end':'start'}">${esc(l)}</text>`).join('');
+ const edges=v.e.map(([f,t,l,o])=>{const r=route(N[f],N[t],o);const red=(o&&o.red)||r.self,blue=o&&o.blue,c=red?' red':blue?' blue':'';
+  return `<path class="e${c}" d="${r.d}" marker-end="url(#${red?'mr':blue?'mb':'ma'})"/>`+(l?`<text class="el${c}" x="${r.lx}" y="${r.ly}" text-anchor="${r.an}">${r.self?'↻ ':''}${esc(l)}</text>`:'')}).join('');
  const nodes=Object.values(N).map(n=>{const go=n.go&&V[n.go];const cx=n.x+n.w/2;
   const a=go?` data-go="${n.go}" tabindex="0" role="link" aria-label="Zoom in: ${esc(V[n.go].t)}"`:'';
   if(n.k==='group')return `<g class="n k-group"><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="14"/><text class="gl" x="${n.x+14}" y="${n.y+22}">${esc(n.t)}</text></g>`;
@@ -343,7 +356,8 @@ function draw(v){
   return `<g class="n k-${n.k}${go?' go':''}"${a}><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="10"/>${tx}${b}</g>`}).join('');
  return `<svg viewBox="0 -4 ${W} ${v.h+4}" style="max-width:${Math.round(W*1.08)}px;min-width:${Math.round(W*0.74)}px" role="img" aria-label="${esc(v.t)} diagram"><defs>
 <marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--line)"/></marker>
-<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker></defs>${grp}${edges}${nodes}</svg>`;
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--red)"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker></defs>${grp}${edges}${nodes}</svg>`;
 }
 
 const $=id=>document.getElementById(id);

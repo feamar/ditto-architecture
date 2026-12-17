@@ -27,6 +27,6 @@ To be decided together with the decision.
 
 ## More Information
 
-Superseded by [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md): quality is checked on the SSOT before tests are generated, not on the code afterwards.
+Superseded by [ADR-0037](../0037-ssot-health-is-checked-before-tests-are-generated.md): quality is checked on the SSOT before tests are generated, not on the code afterwards.
 
-Related: [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md)
+Related: [ADR-0014](../0014-grounded-no-rule-without-a-traced-test.md)

@@ -30,4 +30,4 @@ Generated files are only changed by regeneration; reviews reject manual edits th
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0003](0003-accountability-instead-of-proof.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)
+Related: [ADR-0002](0002-every-ssot-change-passes-a-valid-spec-check.md), [ADR-0003](0003-accountability-instead-of-proof.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)

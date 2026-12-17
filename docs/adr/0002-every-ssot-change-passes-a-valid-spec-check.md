@@ -3,7 +3,7 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
-# ADR-0002: Every SSOT commit passes a valid-spec check
+# ADR-0002: Every SSOT change passes a valid-spec check
 
 ## Context and Problem Statement
 
@@ -15,8 +15,8 @@ An SSOT that contradicts itself or can be read two ways gives agents room to gue
 
 ## Decision Outcome
 
-* Before every commit to the SSOT, an agent MUST check that the change leaves the SSOT free of contradictions and ambiguity, that every term is defined in the glossary, and that no foot gun is left unresolved.
-* A change that fails the check MUST NOT be committed. It goes back to its author or to the open wiki.
+* Every pull request that changes the SSOT MUST be checked, before it is merged, for whether it leaves the SSOT free of contradictions and ambiguity, every term defined in the glossary, and no foot gun unresolved.
+* A change that fails the check MUST NOT be merged. It goes back to its author or to the open wiki.
 
 ### Consequences
 
@@ -24,7 +24,7 @@ An SSOT that contradicts itself or can be read two ways gives agents room to gue
 
 ### Confirmation
 
-Every SSOT commit carries a recorded, passing valid-spec check; a commit hook blocks failing changes.
+CI blocks the merge of a pull request that fails the valid-spec check; the result is recorded with the pull request.
 
 ## More Information
 

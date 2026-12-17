@@ -29,4 +29,4 @@ Every step document states its contract separately from its current methods.
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)
+Related: [ADR-0002](0002-every-ssot-change-passes-a-valid-spec-check.md), [ADR-0014](0014-grounded-no-rule-without-a-traced-test.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md)

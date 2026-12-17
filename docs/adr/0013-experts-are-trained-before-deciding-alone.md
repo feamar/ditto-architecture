@@ -15,8 +15,8 @@ Deciding in spare minutes only works when experts understand Ditto.
 
 ## Decision Outcome
 
-* New domain experts MUST first take part in guided sessions with people who already understand Ditto.
-* Only then do they get the freedom to comment and decide on their own.
+* New domain experts MUST first take part in a number of onboarding and collaboration sessions with people who already understand Ditto, working with decision sheets and small review blocks.
+* Only once they fully understand what they are doing do they get the freedom to answer and decide on their own, online in the wiki.
 
 ### Consequences
 

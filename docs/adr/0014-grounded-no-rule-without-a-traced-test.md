@@ -12,14 +12,15 @@ decision-makers: architecture owner
 ## Considered Options
 
 * Show rules without tests on the dashboard only
-* A hard gate: every behaviour has tagged scenarios before moving forward
+* A gate before the build agents start
+* A check on every pull request, before merge
 
 ## Decision Outcome
 
-Chosen option: "A hard gate: every behaviour has tagged scenarios before moving forward", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
+Chosen option: "A check on every pull request, before merge", because 'a defect is a defect in the SSOT' only holds if every rule is tested.
 
 * Every SSOT behaviour MUST have scenarios in a DSL, tagged with the behaviour's number (ADR-0036).
-* Agents MUST NOT move forward unless every SSOT behaviour links to at least one scenario, and every scenario to the code that passes it.
+* Every pull request MUST pass the Grounded check in CI before it is merged: every behaviour it adds or changes links to at least one scenario, and every scenario to the code that passes it.
 * Whether the implementation is right is judged by those tests. Spec quality is checked before tests are generated (ADR-0037).
 
 ### Consequences
@@ -28,8 +29,8 @@ Chosen option: "A hard gate: every behaviour has tagged scenarios before moving 
 
 ### Confirmation
 
-The plan agent refuses to proceed while a behaviour has no tagged scenarios; the dashboard shows zero rules without tests.
+CI blocks the merge of a pull request while a behaviour it touches has no tagged scenarios; the dashboard shows zero behaviours without scenarios.
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md), [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md)
+Related: [ADR-0002](0002-every-ssot-change-passes-a-valid-spec-check.md), [ADR-0033](0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md), [ADR-0036](0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md), [ADR-0037](0037-ssot-health-is-checked-before-tests-are-generated.md)

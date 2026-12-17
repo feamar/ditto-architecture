@@ -7,22 +7,21 @@ Open the [map](../map/index.html#containers) for the clickable C4 diagrams.
 | Container | Responsibility | Kind |
 |---|---|---|
 | McHarnas | Extracts behaviour from legacy code | Tool (harness) |
-| Open wiki | Where experts settle issues and form mandates | Collaboration tool |
-| Health checker | Runs the SSOT health checks before every commit, so tests are only written from a healthy spec | Script or fresh-session agent |
-| SSOT | Flows, processes, rules (in DSLs), glossary and the ledger | Store |
+| Open wiki | Where experts answer questions and form mandates; also holds the dashboard | Collaboration tool |
+| SSOT | Flows, processes, rules, glossary and the ledger | Store |
 | Scenario agent | Writes each behaviour as tagged scenarios in a DSL | Agent |
 | Test implementation | Runs the DSL scenarios as tests, deterministically | Deterministic tool |
-| Design and plan agents | Write HLD and LLD; split the plan into parallel parts | Agents, verified by people |
-| Grounded check | Blocks work unless every behaviour has tagged scenarios, checked against the SSOT | Check |
-| Build agents | Build independent parts in parallel until every test is green | Agents |
-| Dashboard | Shows everything measurable about a project | Tool |
+| Design and plan agents | Split the work into work packages; write the HLD and the LLD per work unit | Agents, verified by people |
+| Build agents | Build independent work packages in parallel until every test is green | Agents |
 
-Outside Ditto, in the UWV layer: Enterprise Repo, CI/CD, target server.
+The checks (health checks, scenario check, Grounded) are not containers: they run in CI on every pull request, followed by a fresh-session review. See the [runtime view](06-runtime-view/09-build.md).
+
+Outside Ditto: Enterprise Repo, CI/CD, target server.
 
 ## Level 3: SSOT
 
-User flows, background processes, business rules (expressed in DSLs), PRD-level drill-down with foot guns disambiguated, the glossary, and the ledger.
+User flows, background processes, business rules, PRD-level drill-down with foot guns disambiguated, the glossary, and the ledger.
 
 ## Level 3: design and plan agents
 
-The design agent writes HLD and LLD within the Enterprise Repo rules; developers verify them. The plan agent splits work into independent parts; a person verifies the split and the sign-off is a ledger entry.
+The design agent writes HLD and LLD within the Enterprise Repo rules; developers verify them. The plan agent splits the work into work packages, before the technical design; a person verifies the split and the sign-off is a ledger entry.

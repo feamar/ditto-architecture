@@ -12,14 +12,15 @@ A replacement should only move forward when the people accountable for it say so
 ## Considered Options
 
 * Agents decide when a step is done
-* Named, mandated people decide at four gates
+* Named, mandated people decide at five gates
 
 ## Decision Outcome
 
-Chosen option: "Named, mandated people decide at four gates", because UWV cannot afford a public failure with AI, so people stay accountable for every step forward.
+Chosen option: "Named, mandated people decide at five gates", because UWV cannot afford a public failure with AI, so people stay accountable for every step forward.
 
-* A Ditto project has four go/no-go gates, each decided by named, mandated people and never by an agent:
+* A Ditto project has five go/no-go gates, each decided by named, mandated people and never by an agent:
   * Start: the business goal and requirements are clear, and the AI use for the project is chosen and signed off (ADR-0040).
+  * Functional design complete, before the plan is made. This is the most important gate: the functional design has been reviewed independently; every risky assumption has a proof of concept, a decision that makes it not matter, or an accepted risk; and the decisions it rests on are confirmed in the ledger.
   * To acceptance and implementation: the SSOT passes its health checks and the code is all green on A.
   * To production: the parallel run is signed off by the mandated experts; users are informed of what changes.
   * Change or phase out: the evaluation (ADR-0043) shows whether to change the Target System further or to phase it out.

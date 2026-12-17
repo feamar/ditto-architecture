@@ -10,7 +10,7 @@ Get an all-green code base into production with as little risk as possible, and 
 
 **Goes out**
 
-- A live system, released in canary steps.
+- A live system.
 
 **Must be true afterwards**
 
@@ -31,7 +31,7 @@ AI MUST NOT take a go/no-go decision. People do. Within this, UWV’s AI departm
 - Snapshot, release tag, artifacts.
 - Target production server behind an external I/O layer.
 - Parallel run on production data.
-- Canary with blue/green.
+- Canary with blue/green, as the end state.
 
 ## Still open
 
@@ -39,6 +39,7 @@ AI MUST NOT take a go/no-go decision. People do. Within this, UWV’s AI departm
 - Demo versus production release gates ([ADR-0026](../../adr/0026-demo-releases-versus-production-releases.md)).
 - Rollback triggers and thresholds ([ADR-0027](../../adr/0027-canary-and-rollback-triggers.md)).
 - Data integrity after rollback ([ADR-0028](../../adr/0028-data-integrity-after-a-rollback.md)).
+- The canary end state versus a one-time cutover for all offices at once.
 
 ## Decisions
 

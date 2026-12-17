@@ -29,4 +29,4 @@ This repository passes the valid-spec check; reviewers can file issues and pull 
 
 ## More Information
 
-Related: [ADR-0002](0002-every-ssot-commit-passes-a-valid-spec-check.md), [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md)
+Related: [ADR-0002](0002-every-ssot-change-passes-a-valid-spec-check.md), [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md)

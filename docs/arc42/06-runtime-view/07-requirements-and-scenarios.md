@@ -1,12 +1,13 @@
-# Tests
+# Requirements and scenarios
 
-Turn every SSOT behaviour into tests that can be trusted.
+Per work package, write precise requirements as scenarios, and make them tests that can be trusted.
 
 ## Contract
 
 **Comes in**
 
-- Behaviours from a committed SSOT that passed its health checks.
+- A work package.
+- Its behaviours, from a merged SSOT that passed its health checks.
 
 **Goes out**
 

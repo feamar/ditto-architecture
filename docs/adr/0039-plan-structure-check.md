@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-A plan with missing or circular dependencies, or a rule no work item delivers, lets gaps through to the build.
+A plan with missing or circular dependencies, or a behaviour no work package delivers, lets gaps through to the build.
 
 ## Considered Options
 
@@ -15,7 +15,7 @@ A plan with missing or circular dependencies, or a rule no work item delivers, l
 
 ## Decision Outcome
 
-* Before building starts, the plan MUST pass a structure check: no dependency cycles, no dependency on an item that does not exist, and every SSOT rule delivered by a work item.
+* Before building starts, the plan MUST pass a structure check: no dependency cycles, no dependency on an item that does not exist, and every SSOT behaviour delivered by a work package.
 
 ### Consequences
 
@@ -23,7 +23,7 @@ A plan with missing or circular dependencies, or a rule no work item delivers, l
 
 ### Confirmation
 
-The structure check runs with the other gates before the first build item, and its result is on the dashboard.
+The structure check runs before the first work package starts, and its result is on the dashboard.
 
 ## More Information
 

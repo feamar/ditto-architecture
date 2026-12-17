@@ -15,7 +15,8 @@ Not every part of the Target System has to be built one after another.
 
 ## Decision Outcome
 
-* The implementation plan MUST mark which parts are independent, so different agents can build them in parallel.
+* The plan comes before the technical design and MUST split the work into work packages, marking which are independent, so different agents can build them in parallel.
+* Each work package then goes through: precise requirements as scenarios (ADR-0036), an HLD, an LLD per work unit, and only then building.
 
 ### Consequences
 

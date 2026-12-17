@@ -7,7 +7,7 @@ decision-makers: architecture owner
 
 ## Context and Problem Statement
 
-Legacy code often differs from its functional spec; for IMF, about 503 differences were found.
+Legacy code often differs from its functional spec.
 
 ## Considered Options
 

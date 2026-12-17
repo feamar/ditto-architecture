@@ -5,6 +5,7 @@
 | ADR | What is open |
 |---|---|
 | [0046](../adr/0046-the-ssot-s-document-set.md) | The SSOT's document set (proposed) |
+| [0047](../adr/0047-experts-validate-every-delivered-item.md) | Experts validate every delivered item (proposed) |
 | [0017](../adr/0017-hardening-depth-versus-iteration-time.md) | Hardening depth versus iteration time |
 | [0018](../adr/0018-size-of-domains-and-functions.md) | Size of domains and functions |
 | [0021](../adr/0021-plan-agent-instructions-on-parallel-pitfalls.md) | Instructions for the plan agent |
@@ -22,3 +23,4 @@
 | Parallel agents' parts don't fit together | A person verifies the split; the tests cover the seams |
 | An agent misreads the SSOT when writing scenarios | An independent check of the scenarios against the SSOT; scenarios are readable by people |
 | A wiki generated earlier contradicts this architecture | The wiki is regenerated from this repository |
+| Canary and blue/green are the end state, while a project's own documentation decided on a one-time cutover for all offices at once | To be reconciled; see the upcoming decisions |

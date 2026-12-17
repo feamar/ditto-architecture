@@ -65,6 +65,9 @@ Sending a question an agent must not decide (unclear law, legal risk) to the com
 **Evaluation**  
 Judging a release against its business goal and quality goals. Feeds the change-or-phase-out gate. See ADR-0043.
 
+**Expert validation**  
+Users and domain experts validating every delivered item; their confirmations go into the ledger and back into the SSOT. See ADR-0047.
+
 **External I/O layer**  
 The layer between the Target System and the outside world: handles missing connections, offers a test API, and simulates external systems.
 
@@ -77,11 +80,14 @@ A phrase, rule or tool that looks like one thing and does another. Recorded with
 **Fresh session**  
 An agent session that did not make the change it checks. Checks run in a fresh session or as a script. See ADR-0038.
 
+**Functional design**  
+The design that walks every behaviour through the parts of the Target System. It ends at the functional design gate, before the plan. See ADR-0041.
+
 **Glossary**  
 This list. Every term has one meaning; where needed it also names the words not to use for it. Retired terms may not be used in new text.
 
 **Go/no-go gate**  
-One of four points where named, mandated people decide whether a project moves on: start, to acceptance and implementation, to production, and change or phase out. See ADR-0041.
+One of five points where named, mandated people decide whether a project moves on: start; functional design complete; to acceptance and implementation; to production; change or phase out. See ADR-0041.
 
 **Good enough**  
 Mandated domain experts can no longer tell the old and new system apart, and every deliberate difference is in the ledger. See ADR-0003.
@@ -90,13 +96,10 @@ Mandated domain experts can no longer tell the old and new system apart, and eve
 A new system with no legacy code to extract.
 
 **Grounded**  
-The rule that agents may not move forward unless every SSOT behaviour has tagged scenarios in a DSL. See ADR-0014.
+The check, on every pull request before merge, that every behaviour it adds or changes has tagged scenarios that trace to code. See ADR-0014.
 
 **Hardening**  
 Making tests trustworthy, for example with fuzzing and mutation testing.
-
-**Health checker**  
-The container that runs the SSOT health checks.
 
 **HLD / LLD**  
 High-level design (main areas and overall choices) and low-level design (literal implementation choices), from the Rational Unified Process.
@@ -129,7 +132,7 @@ Mean time to detect / mean time to restore a production problem.
 Anything not yet decided. Lives in the open wiki, never in the SSOT as settled. Has a level (large: could change the architecture; medium: changes behaviour; small: an implementation detail), a state, and who needs the answer.
 
 **Open wiki**  
-Where issues needing a decision are posted and trained experts comment in spare minutes.
+The project's wiki. Experts answer questions there online, as comments, and form mandates. The dashboard is part of the same wiki.
 
 **Open-source core**  
 The Ditto process and its Claude Code plugin, under the MIT licence.
@@ -174,7 +177,7 @@ A frozen copy of an all-green code base, the only thing CI/CD may release.
 Single source of truth: the one place where intended behaviour is described, and from which everything is generated.
 
 **SSOT health checks**  
-The checks every SSOT change must pass before it is committed, and so before any test is written from it: valid spec, no forbidden words, complete rules, nothing undecided written as settled, no hidden assumptions, foot guns anchored and dated, every rule names its source. See ADR-0037.
+The checks every pull request that changes the SSOT must pass in CI, together with a fresh-session review, before it is merged: valid spec, no forbidden words, complete rules, nothing undecided written as settled, no hidden assumptions, foot guns anchored and dated, every rule names its source. See ADR-0037.
 
 **Superseded**  
 A ledger entry replaced by a newer decision. Both stay visible.
@@ -189,17 +192,23 @@ The deterministic code behind a DSL that runs scenarios as tests: the same scena
 What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics.
 
 **Valid-spec check**  
-One of the SSOT health checks: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
+One of the SSOT health checks, on every pull request: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
 
 **Vision**  
 The SSOT document that describes the whole system: problem, users, features, constraints and quality levels. Derived from RUP's Vision. Proposed in ADR-0046.
+
+**Work package**  
+A part of the work in the plan. Each goes through scenarios, an HLD, an LLD per work unit and building. Independent work packages are built in parallel. See ADR-0019.
+
+**Work unit**  
+A part of a work package small enough for one LLD and for an LLM's context. See ADR-0019 and ADR-0046.
 
 ## Retired terms
 
 Not to be used in new text.
 
 **Spec checker**  
-Replaced by health checker.
+Replaced by the health checks in CI.
 
 **Hardening agent**  
 Replaced by the Grounded check and the SSOT health checks (ADR-0037).
@@ -221,3 +230,6 @@ Ambiguous. Use Target System, legacy system or Ditto.
 
 **Rebuilt system**  
 Use Target System.
+
+**Health checker**  
+Not a container. The health checks run in CI on every pull request.
