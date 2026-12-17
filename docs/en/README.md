@@ -2,9 +2,9 @@
 
 # Ditto architecture
 
-**[Open the architecture map →](https://feamar.github.io/ditto-architecture/map/)** Click any block to zoom in; tabs switch between structure, runtime and deployment.
+**[Open the architecture map →](https://feamar.github.io/ditto-architecture/map/?lang=en)** Click any block to zoom in; tabs switch between structure, runtime and deployment.
 
-[![Ditto system context: the people and systems around Ditto](../map/context.png)](https://feamar.github.io/ditto-architecture/map/)
+[![Ditto system context: the people and systems around Ditto](../map/context-en.png)](https://feamar.github.io/ditto-architecture/map/?lang=en)
 
 Ditto is an AI-driven development lifecycle framework for replacing legacy systems at large public organisations such as UWV, and for building new ones. This repository holds its architecture: the handoff from which UWV builds its wiki and from which project teams' AI defines the process they follow.
 
@@ -20,7 +20,7 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 
 | Section | |
 |---|---|
-| [Map](https://feamar.github.io/ditto-architecture/map/) ([source](../map/index.html)) | Clickable diagrams: structure (C4), runtime and deployment. Click a block to zoom in. |
+| [Map](https://feamar.github.io/ditto-architecture/map/?lang=en) ([source](../map/index.html)) | Clickable diagrams: structure (C4), runtime and deployment. Click a block to zoom in. |
 | [1. Introduction and goals](arc42/01-introduction-and-goals.md) | What Ditto is for, quality goals, stakeholders |
 | [2. Constraints](arc42/02-constraints.md) | What can't be changed |
 | [3. Context and scope](arc42/03-context-and-scope.md) | Who and what is around Ditto; three layers; out of scope |

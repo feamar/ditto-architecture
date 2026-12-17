@@ -2,9 +2,9 @@
 
 # Ditto-architectuur
 
-**[Open de architectuurkaart →](https://feamar.github.io/ditto-architecture/map/)** Klik op een blok om in te zoomen; tabbladen wisselen tussen structuur, werking en deployment.
+**[Open de architectuurkaart →](https://feamar.github.io/ditto-architecture/map/?lang=nl)** Klik op een blok om in te zoomen; tabbladen wisselen tussen structuur, werking en deployment.
 
-[![Systeemcontext van Ditto: de mensen en systemen rondom Ditto](docs/map/context.png)](https://feamar.github.io/ditto-architecture/map/)
+[![Systeemcontext van Ditto: de mensen en systemen rondom Ditto](docs/map/context.png)](https://feamar.github.io/ditto-architecture/map/?lang=nl)
 
 Ditto is een AI-gedreven raamwerk voor de ontwikkelcyclus, om legacysystemen bij grote publieke organisaties zoals UWV te vervangen en om nieuwe systemen te bouwen. Deze repository bevat de architectuur ervan: de overdracht waaruit UWV zijn wiki opbouwt en waarmee de AI van projectteams het proces bepaalt dat zij volgen.
 
@@ -20,7 +20,7 @@ De architectuur volgt de indeling van [arc42](https://arc42.org); de diagrammen 
 
 | Onderdeel | |
 |---|---|
-| [Kaart](https://feamar.github.io/ditto-architecture/map/) ([bron](docs/map/index.html)) | Klikbare diagrammen: structuur (C4), werking en deployment. Klik op een blok om in te zoomen. |
+| [Kaart](https://feamar.github.io/ditto-architecture/map/?lang=nl) ([bron](docs/map/index.html)) | Klikbare diagrammen: structuur (C4), werking en deployment. Klik op een blok om in te zoomen. |
 | [1. Inleiding en doelen](docs/nl/arc42/01-introduction-and-goals.md) | Waar Ditto voor is, kwaliteitsdoelen, belanghebbenden |
 | [2. Randvoorwaarden](docs/nl/arc42/02-constraints.md) | Wat niet te veranderen is |
 | [3. Context en scope](docs/nl/arc42/03-context-and-scope.md) | Wie en wat er rond Ditto is; drie lagen; buiten scope |
