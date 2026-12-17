@@ -11,7 +11,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0001](0001-ssot-is-the-hub.md) | SSOT is the hub | Accepted |
 | [ADR-0003](0003-accountability-instead-of-proof.md) | Accountability instead of proof | Accepted |
 | [ADR-0030](0030-ditto-is-descriptive-not-prescriptive.md) | Ditto is descriptive, not prescriptive | Accepted |
-| [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md) | UWV's AI department chooses the AI use within Ditto's contracts | Accepted |
+| [ADR-0040](0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md) | The organisation chooses the AI use within Ditto's contracts | Accepted |
 | [ADR-0044](0044-people-can-continue-without-ai.md) | People can continue without AI | Accepted |
 | [ADR-0048](0048-documentation-in-dutch-and-english.md) | Documentation in Dutch and English | Accepted |
 | [ADR-0032](0032-github-is-the-communication-layer.md) | GitHub is the communication layer | Accepted |

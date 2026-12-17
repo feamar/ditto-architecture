@@ -15,7 +15,7 @@ Reviewers will look for secure-coding standards.
 
 ## Decision Outcome
 
-* Technical design, plan and code MUST follow the secure-coding rules and coding guidelines in the Enterprise Repo, which lives in the UWV layer.
+* Technical design, plan and code MUST follow the secure-coding rules and coding guidelines in the Enterprise Repo, which the organisation provides.
 
 ### Consequences
 

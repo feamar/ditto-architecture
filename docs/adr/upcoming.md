@@ -10,7 +10,7 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 |---|---|
 | Who is named as decision-maker, consulted and informed on each ADR | session |
 | Who mandates the domain experts for the parallel run | session |
-| Which parts of expert training belong to the UWV layer, and which to the project | session |
+| Which parts of expert training belong to the organisation, and which to the project | session |
 
 ## SSOT and checks
 
@@ -55,8 +55,8 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
-| Where exactly the line runs between the open-source core and the UWV layer | session |
+| Where exactly the line runs between the open-source core and the organisation | session |
 | The full set of dashboard metrics | session |
 | Whether and how Ditto's AI use is registered in the public Algoritmeregister | proposed |
 | How UWV tells the public about Ditto | session |
-| How the AI department's law and norm checks plug in, if they become an extension | session |
+| How the organisation's law and norm checks plug in, if they become an extension | session |

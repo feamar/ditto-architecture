@@ -27,7 +27,7 @@ An agent writes every behaviour as scenarios in a DSL, tagged with the behaviour
 AI suggests; people verify designs and the parallel split. Their sign-off is recorded. [ADR-0020](../adr/0020-parallel-split-ai-suggests-a-person-verifies.md)
 
 ## Contracts, not methods, and not AI
-Each lifecycle step has a fixed contract; methods are pluggable. Each step says what AI may and may not do in it, and within that UWV's AI department chooses the AI use per project, given its goal and timelines. [ADR-0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md), [ADR-0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)
+Each lifecycle step has a fixed contract; methods are pluggable. Each step says what AI may and may not do in it, and within that the organisation chooses the AI use per project, given its goal and timelines. [ADR-0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md), [ADR-0040](../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)
 
 ## Transparency
 Everything measurable is published on the dashboard, which is part of the project's open wiki. [ADR-0034](../adr/0034-transparency-dashboard.md)

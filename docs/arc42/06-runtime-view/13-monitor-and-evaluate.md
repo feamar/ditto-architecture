@@ -27,7 +27,7 @@ Technical experts; the committee or, later, mandated technical experts; the peop
 
 ## AI use
 
-AI MAY help monitor. People evaluate and decide. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MAY help monitor. People evaluate and decide. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

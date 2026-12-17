@@ -36,4 +36,4 @@ Every gate has a ledger entry naming who decided and on what evidence.
 
 ## More Information
 
-Related: [ADR-0003](0003-accountability-instead-of-proof.md), [ADR-0022](0022-only-all-green-snapshots-reach-production.md), [ADR-0025](0025-parallel-run-gates-real-releases.md), [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md), [ADR-0042](0042-phasing-out-the-legacy-system.md), [ADR-0043](0043-monitoring-and-evaluation.md)
+Related: [ADR-0003](0003-accountability-instead-of-proof.md), [ADR-0022](0022-only-all-green-snapshots-reach-production.md), [ADR-0025](0025-parallel-run-gates-real-releases.md), [ADR-0040](0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md), [ADR-0042](0042-phasing-out-the-legacy-system.md), [ADR-0043](0043-monitoring-and-evaluation.md)

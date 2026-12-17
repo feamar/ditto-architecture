@@ -23,11 +23,11 @@ Settle anything that needs a decision quickly, on clear authority.
 
 ## Who
 
-Trained domain experts and policy people (the committee); mandated technical experts; a board member for legal risk; later, UWV impact assessors.
+Trained domain experts and policy people (the committee); mandated technical experts; a board member for legal risk; later, impact assessors of the organisation.
 
 ## AI use
 
-AI MUST NOT decide. AI MAY prepare questions and summarise comments; people decide. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MUST NOT decide. AI MAY prepare questions and summarise comments; people decide. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

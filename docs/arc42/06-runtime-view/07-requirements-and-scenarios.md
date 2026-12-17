@@ -27,7 +27,7 @@ An agent writes the scenarios; a deterministic implementation runs them; a scrip
 
 ## AI use
 
-AI MAY write the scenarios in the DSL. The implementation that runs them is deterministic. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MAY write the scenarios in the DSL. The implementation that runs them is deterministic. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

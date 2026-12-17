@@ -23,7 +23,7 @@ A plan agent; a person verifies.
 
 ## AI use
 
-AI MAY propose the work packages. A person verifies the parallel split. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MAY propose the work packages. A person verifies the parallel split. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

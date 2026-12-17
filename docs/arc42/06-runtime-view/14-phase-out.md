@@ -26,11 +26,11 @@ The people who take the go/no-go decision; technical experts.
 
 ## AI use
 
-AI MUST NOT decide to phase out. People do. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MUST NOT decide to phase out. People do. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 
-- Archiving and decommissioning according to UWV's own procedures.
+- Archiving and decommissioning according to the organisation's own procedures.
 
 ## Still open
 

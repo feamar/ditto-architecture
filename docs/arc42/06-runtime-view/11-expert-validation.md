@@ -25,7 +25,7 @@ Users and domain experts; agents bring their confirmations back into the SSOT.
 
 ## AI use
 
-AI MAY bring confirmations back into the SSOT. Users and experts validate. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MAY bring confirmations back into the SSOT. Users and experts validate. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

@@ -1,6 +1,6 @@
 # 6. Runtime view
 
-Ditto is descriptive, not prescriptive (ADR-0030). Each step is defined by a contract: what comes in, what goes out, and what must be true afterwards. Each step also says what AI may and may not do in it; within that, UWV’s AI department chooses the AI use (ADR-0040). The methods listed are current choices; any approach that meets the contract may replace them.
+Ditto is descriptive, not prescriptive (ADR-0030). Each step is defined by a contract: what comes in, what goes out, and what must be true afterwards. Each step also says what AI may and may not do in it; within that, the organisation chooses the AI use (ADR-0040). The methods listed are current choices; any approach that meets the contract may replace them.
 
 - [Intake](01-intake.md): Turn a legacy system or a greenfield idea into a first draft of the SSOT.
 - [Difference analysis](02-difference-analysis.md): Find where the legacy code behaves differently from what was intended.

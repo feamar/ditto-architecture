@@ -25,7 +25,7 @@ Agents write; developers verify.
 
 ## AI use
 
-AI MAY write the HLD and LLD. Developers verify them. Within this, UWV’s AI department chooses which AI, if any, is used ([ADR-0040](../../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md)).
+AI MAY write the HLD and LLD. Developers verify them. Within this, the organisation chooses which AI, if any, is used ([ADR-0040](../../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md)).
 
 ## Current methods (pluggable)
 

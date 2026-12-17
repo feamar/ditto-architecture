@@ -2,7 +2,7 @@
 
 | Idea | What it means | Decisions |
 |---|---|---|
-| Descriptive, not prescriptive | Each step is a contract; best-of-breed methods plug in, and UWV's AI department chooses the AI use within the contracts. | [0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md), [0040](../adr/0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md) |
+| Descriptive, not prescriptive | Each step is a contract; best-of-breed methods plug in, and the organisation chooses the AI use within the contracts. | [0030](../adr/0030-ditto-is-descriptive-not-prescriptive.md), [0040](../adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md) |
 | Accountability instead of proof | Every behaviour traces to an authority. Good enough = mandated experts can't tell old and new apart, and every deliberate difference is on record. | [0003](../adr/0003-accountability-instead-of-proof.md), [0004](../adr/0004-authority-order.md) |
 | The SSOT is the hub | Intended behaviour lives in one readable place; everything is generated from it; defects are fixed there. | [0001](../adr/0001-ssot-is-the-hub.md), [0033](../adr/0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) |
 | Three checks on every SSOT change | Authority (ledger), validity (SSOT health checks, before any test is written), traceability (Grounded). | [0002](../adr/0002-every-ssot-change-passes-a-valid-spec-check.md), [0009](../adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md), [0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [0037](../adr/0037-ssot-health-is-checked-before-tests-are-generated.md) |

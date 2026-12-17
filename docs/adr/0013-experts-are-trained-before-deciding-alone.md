@@ -20,7 +20,7 @@ Deciding in spare minutes only works when experts understand Ditto.
 
 ### Consequences
 
-* Which parts of the training belong to the UWV layer is still open.
+* Which parts of the training belong to the organisation is still open.
 
 ### Confirmation
 

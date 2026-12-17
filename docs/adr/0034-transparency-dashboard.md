@@ -12,14 +12,14 @@ Teams should want transparency themselves and show government how to handle it.
 ## Considered Options
 
 * Show infrastructure lead times on each project dashboard
-* Keep them on the UWV layer's dashboard
+* Keep them on the organisation's dashboard
 
 ## Decision Outcome
 
-Chosen option: "Keep them on the UWV layer's dashboard", because infrastructure is set up once and is not repeated per project.
+Chosen option: "Keep them on the organisation's dashboard", because infrastructure is set up once and is not repeated per project.
 
 * Each project MUST publish, on its open wiki: process metrics (DORA, lead time, MTTR, MTTD), a difference burn-down, ledger health (decided, defaulted, AI-filled, time to decide), AI credit use, rules without tests, and open legal risks.
-* Infrastructure and hardware lead times belong on the UWV layer's dashboard.
+* Infrastructure and hardware lead times belong on the organisation's dashboard.
 
 ### Consequences
 

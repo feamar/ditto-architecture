@@ -20,7 +20,7 @@ Chosen option: "The SSOT describes policy; law enters only through policy", beca
 
 * The SSOT describes policy. Law enters only through policy.
 * The committee translates law into policy; later, UWV's impact assessors take over that role.
-* In-depth checking of laws and norms is done by UWV's AI department and is out of Ditto's scope (ADR-0031).
+* In-depth checking of laws and norms is done by the organisation (at UWV, the AI department) and is out of Ditto's scope (ADR-0031).
 
 ### Consequences
 

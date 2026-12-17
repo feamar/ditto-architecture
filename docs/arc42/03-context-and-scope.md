@@ -11,21 +11,20 @@ Open the [map](../map/index.html#context) for the clickable version (C4 level 1)
 | Board member | Accepts or rejects legal risk |
 | Legacy system (e.g. IMF) | Source of extracted behaviour; the default authority |
 | Target System | What a project builds or rebuilds with Ditto, and releases |
-| UWV layer | Provides Enterprise Repo, CI/CD, OTAP environments and hardware |
-| UWV's AI department | Chooses the AI use within Ditto's contracts; checks laws and norms |
+| Organisation | The organisation that adopts Ditto, such as UWV. Provides board sponsorship, coding rules, CI/CD, OTAP environments and hardware; chooses the AI use within Ditto's contracts (at UWV, through its AI department); checks laws and norms |
 
 ## Three layers
 
 | Layer | Contains |
 |---|---|
 | Open-source core | The Ditto process and its Claude Code plugin (MIT licence) |
-| UWV layer | Board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics, a dashboard across projects |
+| Organisation | What the organisation that adopts Ditto sets up once: board sponsorship, coding rules (at UWV, the Enterprise Repo), CI/CD, OTAP, hardware, production metrics, a dashboard across projects, and who chooses the AI use |
 | Project | Intake, SSOT and ledger, build, release, the project dashboard |
 
 ## Out of scope
 
-- In-depth checking of laws and norms (UWV's AI department; possible extension).
-- Infrastructure lead times per project (UWV layer).
+- In-depth checking of laws and norms (by the organisation, at UWV its AI department; possible extension).
+- Infrastructure lead times per project (the organisation).
 - Deferred: data integrity after a rollback; how UWV tells the public about Ditto.
 
 ## Not described: the people who develop Ditto

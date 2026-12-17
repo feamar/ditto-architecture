@@ -12,19 +12,19 @@ Some things are set up once for the organisation, others for every project, and 
 ## Considered Options
 
 * Two layers: project and organisation
-* Three layers: open-source core, UWV layer, project
+* Three layers: open-source core, organisation, project
 
 ## Decision Outcome
 
-Chosen option: "Three layers: open-source core, UWV layer, project", because an open-source core lets anyone review how Ditto works.
+Chosen option: "Three layers: open-source core, organisation, project", because an open-source core lets anyone review how Ditto works.
 
 * Open-source core: the Ditto process and its Claude Code plugin (MIT licence).
-* UWV layer: board sponsorship, Enterprise Repo, CI/CD, OTAP environments, hardware, production metrics, a dashboard across projects.
+* Organisation: what the organisation that adopts Ditto sets up once for all its projects: board sponsorship, coding rules (at UWV, the Enterprise Repo), CI/CD, OTAP environments, hardware, production metrics, a dashboard across projects.
 * Project: intake, SSOT and ledger, build, release, and the project dashboard.
 
 ### Consequences
 
-* Where exactly the line runs between core and UWV layer is open.
+* Where exactly the line runs between the core and the organisation is open.
 
 ### Confirmation
 

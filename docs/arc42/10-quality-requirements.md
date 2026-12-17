@@ -11,7 +11,7 @@
 | Changeability | A better method for a step appears | It replaces the old one without changing the step's contract | Agreed |
 | Accountability | A new health check is introduced | It has caught a real bad spec before anyone relies on it | Agreed |
 | Traceability | A plan is made | It passes the structure check: every rule delivered by a work item | Agreed |
-| Accountability | A project starts | UWV's AI department has signed off the AI use, recorded in the ledger | Agreed |
+| Accountability | A project starts | Whoever the organisation mandated has signed off the AI use, recorded in the ledger | Agreed |
 | Accountability | Any go/no-go gate | Named people decided, recorded in the ledger with the evidence | Agreed; criteria open |
 | Accountability | A release has been live for a while | It is evaluated against its business goal | Agreed |
 | Continuity without AI | A reviewer asks whether people could carry on if AI became unavailable | Every artifact is plain, readable text in the documentation standard; agent instructions are in plain language; nothing exists only in an index or model | Agreed |

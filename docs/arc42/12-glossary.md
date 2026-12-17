@@ -6,7 +6,7 @@ One meaning per term. Agents and people use these terms only in these meanings. 
 Architecture decision record. A numbered file in docs/adr that records one decision, its context and its consequences.
 
 **AI department**  
-UWV's department that decides which AI use is acceptable. Within Ditto's contracts it chooses the AI use per project, and it checks laws and norms. See ADR-0040.
+At UWV, the department the organisation mandates to choose the AI use and to check laws and norms. Ditto itself speaks of the organisation.
 
 **AI-filled**  
 Ledger status for a greenfield gap filled by AI because no person decided. See ADR-0009 and ADR-0011.
@@ -57,7 +57,7 @@ The people who develop Ditto itself: its process, its open-source core and this 
 Domain-specific language in which agents write the SSOT's behaviours as scenarios. A deterministic implementation runs the scenarios as tests; people can read them. See ADR-0036.
 
 **Enterprise Repo**  
-UWV's repository of secure-coding rules and coding guidelines. Part of the UWV layer.
+UWV's repository of secure-coding rules and coding guidelines: how UWV, as the organisation, provides coding rules.
 
 **Escalation**  
 Sending a question an agent must not decide (unclear law, legal risk) to the committee or a board member.
@@ -137,6 +137,9 @@ The project's wiki. Experts answer questions there online, as comments, and form
 **Open-source core**  
 The Ditto process and its Claude Code plugin, under the MIT licence.
 
+**Organisation**  
+The organisation that adopts Ditto, such as UWV. It sets up once, for all its Ditto projects: board sponsorship, coding rules, CI/CD, environments and hardware. Within Ditto's contracts it chooses the AI use, through whoever it mandates for that (at UWV, the AI department). See ADR-0029 and ADR-0040.
+
 **OTAP**  
 Ontwikkeling, Test, Acceptatie, Productie: development, test, acceptance and production environments.
 
@@ -188,9 +191,6 @@ The system a project builds or rebuilds with Ditto, such as the new IMF. Written
 **Test implementation**  
 The deterministic code behind a DSL that runs scenarios as tests: the same scenarios always run as the same tests. See ADR-0036.
 
-**UWV layer**  
-What UWV sets up once for all projects: board sponsorship, Enterprise Repo, CI/CD, OTAP, hardware, production metrics.
-
 **Valid-spec check**  
 One of the SSOT health checks, on every pull request: no contradictions, no ambiguity, every term in the glossary, no unresolved foot guns. See ADR-0002.
 
@@ -233,3 +233,6 @@ Use Target System.
 
 **Health checker**  
 Not a container. The health checks run in CI on every pull request.
+
+**UWV layer**  
+Use organisation.

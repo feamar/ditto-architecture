@@ -25,7 +25,7 @@ Chosen option: "Every artifact readable and usable by people without AI", becaus
 
 ### Consequences
 
-* Ditto never locks UWV into AI. It also means AI can be used in as few steps as UWV's AI department chooses (ADR-0040).
+* Ditto never locks UWV into AI. It also means AI can be used in as few steps as the organisation chooses (ADR-0040).
 
 ### Confirmation
 
@@ -33,4 +33,4 @@ Reviewers can see that every artifact is plain, readable text in the documentati
 
 ## More Information
 
-Related: [ADR-0001](0001-ssot-is-the-hub.md), [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0040](0040-uwv-s-ai-department-chooses-the-ai-use-within-ditto-s-contra.md), [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md)
+Related: [ADR-0001](0001-ssot-is-the-hub.md), [ADR-0015](0015-design-and-code-follow-the-enterprise-repo.md), [ADR-0040](0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md), [ADR-0045](0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md)
