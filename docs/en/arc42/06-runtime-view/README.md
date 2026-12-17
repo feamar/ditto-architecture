@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/README.md) · **English**
+
 # 6. Runtime view
 
 Ditto is descriptive, not prescriptive (ADR-0030). Each step is defined by a contract: what comes in, what goes out, and what must be true afterwards. Each step also says what AI may and may not do in it; within that, the organisation chooses the AI use (ADR-0040). The methods listed are current choices; any approach that meets the contract may replace them.

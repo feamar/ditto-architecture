@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0048-documentation-in-dutch-and-english.md) · **English**
+
 # ADR-0048: Documentation in Dutch and English
 
 ## Context and Problem Statement

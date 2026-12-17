@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0029-three-layers.md) · **English**
+
 # ADR-0029: Three layers
 
 ## Context and Problem Statement

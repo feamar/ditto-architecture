@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0020-parallel-split-ai-suggests-a-person-verifies.md) · **English**
+
 # ADR-0020: Parallel split: AI suggests, a person verifies
 
 ## Context and Problem Statement

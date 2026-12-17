@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0027-canary-and-rollback-triggers.md) · **English**
+
 # ADR-0027: Canary and rollback triggers
 
 ## Context and Problem Statement

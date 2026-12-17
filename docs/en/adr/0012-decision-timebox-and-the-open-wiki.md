@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0012-decision-timebox-and-the-open-wiki.md) · **English**
+
 # ADR-0012: Decision timebox and the open wiki
 
 ## Context and Problem Statement

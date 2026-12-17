@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/02-constraints.md) · **English**
+
 # 2. Constraints
 
 | Constraint | Consequence |

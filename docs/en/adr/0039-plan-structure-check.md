@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0039-plan-structure-check.md) · **English**
+
 # ADR-0039: Plan structure check
 
 ## Context and Problem Statement

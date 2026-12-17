@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0045-the-ssot-follows-a-documentation-standard-derived-from-rup.md) · **English**
+
 # ADR-0045: The SSOT follows a documentation standard derived from RUP
 
 ## Context and Problem Statement

@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/06-plan.md) · **English**
+
 # Plan
 
 Split the work into work packages, before any technical design.

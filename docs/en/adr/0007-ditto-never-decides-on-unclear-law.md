@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0007-ditto-never-decides-on-unclear-law.md) · **English**
+
 # ADR-0007: Ditto never decides on unclear law
 
 ## Context and Problem Statement

@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/11-expert-validation.md) · **English**
+
 # Expert validation
 
 Have users and experts validate every delivered item, and bring what they confirm or correct back into the SSOT.

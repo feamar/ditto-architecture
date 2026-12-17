@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0047-experts-validate-every-delivered-item.md) · **English**
+
 # ADR-0047: Experts validate every delivered item
 
 ## Context and Problem Statement

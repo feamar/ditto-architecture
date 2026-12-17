@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0021-plan-agent-instructions-on-parallel-pitfalls.md) · **English**
+
 # ADR-0021: Plan-agent instructions on parallel pitfalls
 
 ## Context and Problem Statement

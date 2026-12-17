@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0019-the-plan-enables-parallel-building.md) · **English**
+
 # ADR-0019: The plan enables parallel building
 
 ## Context and Problem Statement

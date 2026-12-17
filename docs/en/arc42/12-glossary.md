@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/12-glossary.md) · **English**
+
 # 12. Glossary
 
 One meaning per term. Agents and people use these terms only in these meanings. A term not in this list must be added before it is used in the SSOT or in a decision.
@@ -75,7 +77,7 @@ The layer between the Target System and the outside world: handles missing conne
 What a rule does when its input is wrong or unavailable (failure), and at the limits of its input (edge). Every rule states both, next to its normal case.
 
 **Foot gun**  
-A phrase, rule or tool that looks like one thing and does another. Recorded with where it lives and when it was last verified. Must be resolved before an SSOT change is committed.
+A phrase, rule or tool that looks like one thing and does another. Recorded with where it lives and when it was last verified. Must be resolved before an SSOT change is merged.
 
 **Fresh session**  
 An agent session that did not make the change it checks. Checks run in a fresh session or as a script. See ADR-0038.
@@ -108,7 +110,7 @@ High-level design (main areas and overall choices) and low-level design (literal
 The guarantee that people can carry on without AI after any step, because every artifact is readable and usable by people. See ADR-0044.
 
 **Impact assessor**  
-A UWV person who weighs what a change in law or policy means for systems and procedures. Takes over the policy voice when the committee is gone.
+A person in the organisation who weighs what a change in law or policy means for systems and procedures. Takes over the policy voice when the committee is gone.
 
 **Increment plan**  
 The SSOT document for one increment: what it is for and which behaviours it adds or changes. Derived from RUP's iteration plan. Proposed in ADR-0046.
@@ -150,7 +152,7 @@ Running the legacy system and the Target System side by side on production data 
 Switching off a replaced legacy system after a gate decision, with users informed and data, code and extracted behaviour archived. See ADR-0042.
 
 **Plan structure check**  
-The check that the plan has no dependency cycles, no dependency on a missing item, and a work item for every SSOT rule. See ADR-0039.
+The check that the plan has no dependency cycles, no dependency on a missing item, and a work package for every SSOT behaviour. See ADR-0039.
 
 **Policy**  
 Law translated into what the Target System must do. The SSOT describes policy, not law.

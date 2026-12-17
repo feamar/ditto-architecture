@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0005-technical-experts-act-only-on-a-committee-mandate.md) · **English**
+
 # ADR-0005: Technical experts act only on a committee mandate
 
 ## Context and Problem Statement

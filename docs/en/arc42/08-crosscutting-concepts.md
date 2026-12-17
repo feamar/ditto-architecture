@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/08-crosscutting-concepts.md) · **English**
+
 # 8. Crosscutting concepts
 
 ## The ledger
@@ -43,3 +45,6 @@ After any number of steps done with AI, people can carry on without it. Every ar
 
 ## Expert validation
 Users and domain experts validate every delivered item. Their confirmations and corrections are recorded in the ledger and brought back into the SSOT. For now the extracted legacy code leads; expert judgement gets more weight over time. [ADR-0047](../adr/0047-experts-validate-every-delivered-item.md)
+
+## Dutch and English
+All documentation exists in Dutch and English, with a language switch at the top; Dutch is the default. [ADR-0048](../adr/0048-documentation-in-dutch-and-english.md)

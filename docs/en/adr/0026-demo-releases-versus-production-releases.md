@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0026-demo-releases-versus-production-releases.md) · **English**
+
 # ADR-0026: Demo releases versus production releases
 
 ## Context and Problem Statement

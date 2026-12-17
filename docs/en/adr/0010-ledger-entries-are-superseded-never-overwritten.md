@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0010-ledger-entries-are-superseded-never-overwritten.md) · **English**
+
 # ADR-0010: Ledger entries are superseded, never overwritten
 
 ## Context and Problem Statement

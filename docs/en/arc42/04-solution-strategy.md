@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/04-solution-strategy.md) · **English**
+
 # 4. Solution strategy
 
 | Idea | What it means | Decisions |

@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0002-every-ssot-change-passes-a-valid-spec-check.md) · **English**
+
 # ADR-0002: Every SSOT change passes a valid-spec check
 
 ## Context and Problem Statement

@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/01-introduction-and-goals.md) · **English**
+
 # 1. Introduction and goals
 
 Ditto is an AI-driven development lifecycle framework for replacing legacy systems at large public organisations such as UWV, and for building new ones. It adds enterprise capabilities to reverse engineering and rebuilding: a single source of truth that domain experts can read, a ledger of every decision, hard gates, safe releases and full transparency.

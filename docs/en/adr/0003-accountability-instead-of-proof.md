@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0003-accountability-instead-of-proof.md) · **English**
+
 # ADR-0003: Accountability instead of proof
 
 ## Context and Problem Statement

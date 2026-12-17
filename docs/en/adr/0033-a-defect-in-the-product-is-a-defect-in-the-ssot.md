@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0033-a-defect-in-the-product-is-a-defect-in-the-ssot.md) · **English**
+
 # ADR-0033: A defect in the product is a defect in the SSOT
 
 ## Context and Problem Statement

@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0035-difference-analysis.md) · **English**
+
 # ADR-0035: Difference analysis
 
 ## Context and Problem Statement

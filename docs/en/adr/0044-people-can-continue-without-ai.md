@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0044-people-can-continue-without-ai.md) · **English**
+
 # ADR-0044: People can continue without AI
 
 ## Context and Problem Statement

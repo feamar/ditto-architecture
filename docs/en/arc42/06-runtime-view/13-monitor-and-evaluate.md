@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/13-monitor-and-evaluate.md) · **English**
+
 # Monitor and evaluate
 
 Watch the Target System and the AI used around it in production, and judge the result against what it was for.

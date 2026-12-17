@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0030-ditto-is-descriptive-not-prescriptive.md) · **English**
+
 # ADR-0030: Ditto is descriptive, not prescriptive
 
 ## Context and Problem Statement

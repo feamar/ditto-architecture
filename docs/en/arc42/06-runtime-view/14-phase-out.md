@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/14-phase-out.md) · **English**
+
 # Phase out the legacy system
 
 Switch the replaced system off without losing what it did or why.

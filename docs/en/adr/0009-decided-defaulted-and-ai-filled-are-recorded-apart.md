@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0009-decided-defaulted-and-ai-filled-are-recorded-apart.md) · **English**
+
 # ADR-0009: Decided, defaulted and AI-filled are recorded apart
 
 ## Context and Problem Statement

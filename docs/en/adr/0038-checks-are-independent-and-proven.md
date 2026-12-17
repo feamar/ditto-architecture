@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0038-checks-are-independent-and-proven.md) · **English**
+
 # ADR-0038: Checks are independent and proven
 
 ## Context and Problem Statement

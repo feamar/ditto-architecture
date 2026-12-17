@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/05-functional-design.md) · **English**
+
 # Functional design
 
 Walk every behaviour through the parts of the Target System, and close the design with the most important gate.

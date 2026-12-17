@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/09-build.md) · **English**
+
 # Build
 
 Per work package, build until every test is green, and merge only after the checks pass.

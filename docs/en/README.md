@@ -1,3 +1,5 @@
+[Nederlands](../../README.md) · **English**
+
 # Ditto architecture
 
 **[Open the architecture map →](https://feamar.github.io/ditto-architecture/map/)** Click any block to zoom in; tabs switch between structure, runtime and deployment.
@@ -44,6 +46,7 @@ The architecture follows the [arc42](https://arc42.org) outline; diagrams follow
 - **People decide** at every go/no-go gate (ADR-0041).
 - **Transparency by default** (ADR-0034).
 - **Dogfooding**: this repository follows the same rules as an SSOT (ADR-0032).
+- **Dutch and English**: all documentation in both languages, with Dutch as the default (ADR-0048).
 
 ## Audiences
 

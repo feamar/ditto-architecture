@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0037-ssot-health-is-checked-before-tests-are-generated.md) · **English**
+
 # ADR-0037: SSOT health is checked before tests are generated
 
 ## Context and Problem Statement

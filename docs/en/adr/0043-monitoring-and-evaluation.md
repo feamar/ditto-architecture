@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0043-monitoring-and-evaluation.md) · **English**
+
 # ADR-0043: Monitoring and evaluation
 
 ## Context and Problem Statement

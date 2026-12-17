@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/07-requirements-and-scenarios.md) · **English**
+
 # Requirements and scenarios
 
 Per work package, write precise requirements as scenarios, and make them tests that can be trusted.

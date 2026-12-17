@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/07-deployment-view.md) · **English**
+
 # 7. Deployment view
 
 Open the [map](../../map/index.html#deployment) for the diagram.

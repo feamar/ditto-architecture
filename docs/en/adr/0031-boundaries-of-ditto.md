@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0031-boundaries-of-ditto.md) · **English**
+
 # ADR-0031: Boundaries of Ditto
 
 ## Context and Problem Statement

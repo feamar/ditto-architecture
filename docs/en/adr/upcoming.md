@@ -1,3 +1,5 @@
+[Nederlands](../../nl/adr/upcoming.md) · **English**
+
 # Upcoming decisions
 
 Decisions we know Ditto needs but have not written as ADRs yet. When one is written, it moves out of this list. Open ADRs (status proposed) are listed in the [index](README.md), not here.

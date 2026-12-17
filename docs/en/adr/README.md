@@ -1,3 +1,5 @@
+[Nederlands](../../nl/adr/README.md) · **English**
+
 # Architecture decision records
 
 Written in [MADR 4.0](https://adr.github.io/madr) format, with one Ditto addition: rules in the Decision Outcome use MUST, MUST NOT and MAY, so agents can follow them. Every decision has a stable number; agents cite decisions by number. Accepted decisions are binding; proposed ones are still open; superseded ones stay visible.

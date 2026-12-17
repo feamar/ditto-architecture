@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/12-dashboard.md) · **English**
+
 # Transparency dashboard
 
 Make everything that happens in a Ditto project visible.

@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0001-ssot-is-the-hub.md) · **English**
+
 # ADR-0001: SSOT is the hub
 
 ## Context and Problem Statement

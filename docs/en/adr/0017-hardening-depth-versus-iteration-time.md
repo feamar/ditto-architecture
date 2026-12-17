@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0017-hardening-depth-versus-iteration-time.md) · **English**
+
 # ADR-0017: Hardening depth versus iteration time
 
 ## Context and Problem Statement

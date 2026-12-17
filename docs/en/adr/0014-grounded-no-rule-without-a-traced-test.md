@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0014-grounded-no-rule-without-a-traced-test.md) · **English**
+
 # ADR-0014: Grounded: no rule without a traced test
 
 ## Context and Problem Statement

@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0015-design-and-code-follow-the-enterprise-repo.md) · **English**
+
 # ADR-0015: Design and code follow the Enterprise Repo
 
 ## Context and Problem Statement

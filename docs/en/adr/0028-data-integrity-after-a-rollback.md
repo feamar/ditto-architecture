@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0028-data-integrity-after-a-rollback.md) · **English**
+
 # ADR-0028: Data integrity after a rollback
 
 ## Context and Problem Statement

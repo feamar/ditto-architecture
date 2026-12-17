@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0025-parallel-run-gates-real-releases.md) · **English**
+
 # ADR-0025: Parallel run gates real releases
 
 ## Context and Problem Statement

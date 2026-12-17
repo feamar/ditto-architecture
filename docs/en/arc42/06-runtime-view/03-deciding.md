@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/03-deciding.md) · **English**
+
 # Deciding
 
 Settle anything that needs a decision quickly, on clear authority.

@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/03-context-and-scope.md) · **English**
+
 # 3. Context and scope
 
 Open the [map](../../map/index.html#context) for the clickable version (C4 level 1).

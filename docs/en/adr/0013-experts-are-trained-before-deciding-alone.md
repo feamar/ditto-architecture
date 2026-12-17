@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0013-experts-are-trained-before-deciding-alone.md) · **English**
+
 # ADR-0013: Experts are trained before deciding alone
 
 ## Context and Problem Statement

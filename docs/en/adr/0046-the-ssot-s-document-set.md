@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0046-the-ssot-s-document-set.md) · **English**
+
 # ADR-0046: The SSOT's document set
 
 ## Context and Problem Statement

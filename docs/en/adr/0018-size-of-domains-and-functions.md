@@ -3,6 +3,8 @@ status: proposed
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0018-size-of-domains-and-functions.md) · **English**
+
 # ADR-0018: Size of domains and functions
 
 ## Context and Problem Statement

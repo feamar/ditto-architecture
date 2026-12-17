@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/01-intake.md) · **English**
+
 # Intake
 
 Turn a legacy system or a greenfield idea into a first draft of the SSOT.

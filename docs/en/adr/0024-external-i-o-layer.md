@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0024-external-i-o-layer.md) · **English**
+
 # ADR-0024: External I/O layer
 
 ## Context and Problem Statement

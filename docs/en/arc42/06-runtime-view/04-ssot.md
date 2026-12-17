@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/04-ssot.md) · **English**
+
 # Single source of truth
 
 Hold the intended behaviour in a form domain experts can read and agents can build from.

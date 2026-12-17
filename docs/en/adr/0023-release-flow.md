@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0023-release-flow.md) · **English**
+
 # ADR-0023: Release flow
 
 ## Context and Problem Statement

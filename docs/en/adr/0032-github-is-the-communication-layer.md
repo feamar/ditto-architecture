@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0032-github-is-the-communication-layer.md) · **English**
+
 # ADR-0032: GitHub is the communication layer
 
 ## Context and Problem Statement

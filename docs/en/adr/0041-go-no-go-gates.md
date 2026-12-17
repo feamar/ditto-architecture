@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0041-go-no-go-gates.md) · **English**
+
 # ADR-0041: Go/no-go gates
 
 ## Context and Problem Statement

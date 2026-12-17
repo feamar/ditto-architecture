@@ -3,6 +3,8 @@ status: superseded by ADR-0037
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../../nl/adr/superseded/0016-what-makes-sense-means-for-the-hardening-agent.md) · **English**
+
 # ADR-0016: What 'makes sense' means for the hardening agent
 
 ## Context and Problem Statement

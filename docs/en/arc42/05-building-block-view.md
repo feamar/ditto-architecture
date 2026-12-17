@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/05-building-block-view.md) · **English**
+
 # 5. Building block view
 
 Open the [map](../../map/index.html#containers) for the clickable C4 diagrams.

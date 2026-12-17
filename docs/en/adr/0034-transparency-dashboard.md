@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0034-transparency-dashboard.md) · **English**
+
 # ADR-0034: Transparency dashboard
 
 ## Context and Problem Statement

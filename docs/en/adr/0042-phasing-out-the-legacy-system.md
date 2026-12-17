@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0042-phasing-out-the-legacy-system.md) · **English**
+
 # ADR-0042: Phasing out the legacy system
 
 ## Context and Problem Statement

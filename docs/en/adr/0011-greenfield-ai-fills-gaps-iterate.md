@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0011-greenfield-ai-fills-gaps-iterate.md) · **English**
+
 # ADR-0011: Greenfield: AI fills gaps, iterate
 
 ## Context and Problem Statement

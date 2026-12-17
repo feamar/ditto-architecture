@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/10-quality-requirements.md) · **English**
+
 # 10. Quality requirements
 
 | Quality goal | Scenario | Measure | Status |
@@ -10,7 +12,7 @@
 | Safe change | A canary misbehaves | One switch back to blue | Thresholds open |
 | Changeability | A better method for a step appears | It replaces the old one without changing the step's contract | Agreed |
 | Accountability | A new health check is introduced | It has caught a real bad spec before anyone relies on it | Agreed |
-| Traceability | A plan is made | It passes the structure check: every rule delivered by a work item | Agreed |
+| Traceability | A plan is made | It passes the structure check: every behaviour delivered by a work package | Agreed |
 | Accountability | A project starts | Whoever the organisation mandated has signed off the AI use, recorded in the ledger | Agreed |
 | Accountability | Any go/no-go gate | Named people decided, recorded in the ledger with the evidence | Agreed; criteria open |
 | Accountability | A release has been live for a while | It is evaluated against its business goal | Agreed |

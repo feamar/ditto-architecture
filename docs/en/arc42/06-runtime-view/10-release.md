@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/10-release.md) · **English**
+
 # Release
 
 Get an all-green code base into production with as little risk as possible, and an easy way back.

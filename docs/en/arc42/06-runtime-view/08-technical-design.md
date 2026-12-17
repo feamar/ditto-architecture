@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/08-technical-design.md) · **English**
+
 # Technical design
 
 Per work package, describe how it will be built: an HLD, then an LLD per work unit, in pieces an LLM can hold.

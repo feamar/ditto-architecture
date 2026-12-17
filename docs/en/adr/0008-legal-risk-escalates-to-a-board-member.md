@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0008-legal-risk-escalates-to-a-board-member.md) · **English**
+
 # ADR-0008: Legal risk escalates to a board member
 
 ## Context and Problem Statement

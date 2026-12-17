@@ -1,3 +1,5 @@
+[Nederlands](../../../nl/arc42/06-runtime-view/02-difference-analysis.md) · **English**
+
 # Difference analysis
 
 Find where the legacy code behaves differently from what was intended.

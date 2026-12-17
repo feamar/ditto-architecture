@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0022-only-all-green-snapshots-reach-production.md) · **English**
+
 # ADR-0022: Only all-green snapshots reach production
 
 ## Context and Problem Statement

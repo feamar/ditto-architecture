@@ -3,8 +3,8 @@
 You are reading the architecture of Ditto. It follows the arc42 outline; start at docs/en/README.md (English) or README.md (Dutch, the default). Project teams use agents like you to define the process they follow. Follow these rules.
 
 1. **Decisions are in docs/en/adr** (English) and **docs/nl/adr** (Dutch); both say the same. Cite them by number (ADR-0004). Accepted ADRs are binding. Proposed ADRs are open: do not treat them as decided, and flag where your work depends on one.
-2. **MUST, MUST NOT and MAY** in an ADR are instructions. Do not soften or reinterpret them.
-3. **Use terms only as defined in docs/en/arc42/12-glossary.md.** If you need a term that is not there, stop and propose a glossary entry first.
+2. **MUST, MUST NOT and MAY** in an ADR are instructions (in the Dutch ADRs: MOET, MAG NIET and MAG, or their plurals MOETEN, MOGEN NIET and MOGEN). Do not soften or reinterpret them.
+3. **Use terms only as defined in docs/en/arc42/12-glossary.md** (Dutch: docs/nl/arc42/12-glossary.md). If you need a term that is not there, stop and propose a glossary entry first.
 4. **Never decide what this repository leaves open.** Surface it as a question. In particular, never decide what unclear law means or whether to accept a legal risk (ADR-0007, ADR-0008).
 5. **Steps are contracts** (docs/en/arc42/06-runtime-view). You may propose any method that meets a step's contract; you may not weaken the contract.
 6. **Superseded decisions stay visible.** When proposing a change, add a new ADR that supersedes the old one; do not rewrite an accepted ADR.

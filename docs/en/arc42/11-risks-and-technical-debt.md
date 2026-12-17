@@ -1,3 +1,5 @@
+[Nederlands](../../nl/arc42/11-risks-and-technical-debt.md) · **English**
+
 # 11. Risks and technical debt
 
 ## Open decisions

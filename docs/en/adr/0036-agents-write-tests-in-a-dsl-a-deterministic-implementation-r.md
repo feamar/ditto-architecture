@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md) · **English**
+
 # ADR-0036: Agents write tests in a DSL; a deterministic implementation runs them
 
 ## Context and Problem Statement

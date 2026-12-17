@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0040-the-organisation-chooses-the-ai-use-within-ditto-s-contracts.md) · **English**
+
 # ADR-0040: The organisation chooses the AI use within Ditto's contracts
 
 ## Context and Problem Statement

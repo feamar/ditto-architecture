@@ -3,6 +3,8 @@ status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
+[Nederlands](../../nl/adr/0004-authority-order.md) · **English**
+
 # ADR-0004: Authority order
 
 ## Context and Problem Statement
