@@ -32,6 +32,10 @@ AI MAY build. Checks run in CI and in a fresh session that did not write the cha
 
 - Several build agents working on independent work packages at once, iterating until green.
 
+## Still open
+
+- A source report with every pull request from a build agent ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
+
 ## Decisions
 
-[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0019](../../adr/0019-the-plan-enables-parallel-building.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md)
+[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0019](../../adr/0019-the-plan-enables-parallel-building.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md), [ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)

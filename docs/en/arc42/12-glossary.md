@@ -178,6 +178,9 @@ The agent that writes the SSOT's behaviours as scenarios in a DSL. See ADR-0036.
 **Snapshot**  
 A frozen copy of an all-green code base, the only thing CI/CD may release.
 
+**Source report**  
+A report that comes with every pull request from a build agent: for each behaviour it adds or changes, the behaviour's number, its sources, its ledger status, and where the sources contradict each other. See ADR-0049.
+
 **SSOT**  
 Single source of truth: the one place where intended behaviour is described, and from which everything is generated.
 

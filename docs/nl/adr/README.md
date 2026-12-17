@@ -66,6 +66,7 @@ Besluiten waarvan we weten dat ze eraan komen, maar die nog niet zijn geschreven
 | [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md) | Parallelle opdeling: AI stelt voor, een mens controleert | Aanvaard |
 | [ADR-0021](0021-plan-agent-instructions-on-parallel-pitfalls.md) | Instructies voor de planagent over valkuilen bij parallel werk | Voorgesteld |
 | [ADR-0039](0039-plan-structure-check.md) | Structuurcheck van het plan | Aanvaard |
+| [ADR-0049](0049-every-build-pull-request-carries-a-source-report.md) | Elke build-pull request heeft een bronnenrapport | Voorgesteld |
 
 ## Release
 

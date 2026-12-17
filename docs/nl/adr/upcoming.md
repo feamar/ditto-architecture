@@ -29,7 +29,6 @@ Bron: **sessie** = genoemd in een architectuursessie; **wiki** = genoemd in de e
 
 | Vraag | Bron |
 |---|---|
-| Een bronnenrapport bij elke build-pull request: per wijziging waar het gedrag vandaan komt (legacycode, handleiding, functionele documentatie) en waar die bronnen elkaar tegenspreken. Nog te bevestigen | review |
 | De "vertrouwensstops": welke stappen op een mens wachten, en wanneer een stop uit mag | wiki |
 | Of Ditto fasen definieert. De review spreekt over het afronden van "fase 2", wat ADR-0041 nu dekt als de gate voor het functioneel ontwerp | review |
 | Hoe een SSOT-versie wordt gekoppeld aan de code en de release die eruit is gebouwd | voorstel |

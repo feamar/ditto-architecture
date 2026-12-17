@@ -32,6 +32,10 @@ AI MAG bouwen. Checks draaien in CI en in een verse sessie die de wijziging niet
 
 - Meerdere bouwagents die tegelijk aan onafhankelijke werkpakketten werken en itereren tot alles groen is.
 
+## Nog open
+
+- Een bronnenrapport bij elke pull request van een bouwagent ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
+
 ## Besluiten
 
-[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0019](../../adr/0019-the-plan-enables-parallel-building.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md)
+[ADR-0014](../../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0019](../../adr/0019-the-plan-enables-parallel-building.md), [ADR-0038](../../adr/0038-checks-are-independent-and-proven.md), [ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)

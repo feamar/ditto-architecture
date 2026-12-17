@@ -34,6 +34,9 @@ Twee productieomgevingen. Blue draait de huidige versie, green de nieuwe. De loa
 **Bouwagent** (Build agent)  
 Een AI-agent die code schrijft op basis van het plan en itereert tot elke test groen is.
 
+**Bronnenrapport** (Source report)  
+Een rapport bij elke pull request van een bouwagent: voor elk gedrag dat hij toevoegt of wijzigt, het nummer van het gedrag, de bronnen, de status in de ledger, en waar de bronnen elkaar tegenspreken. Zie ADR-0049.
+
 **Canary** (Canary)  
 Een nieuwe versie eerst aan een klein deel van productie uitleveren, scherp volgen, en terugschakelen als er iets mis is.
 

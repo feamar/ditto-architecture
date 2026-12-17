@@ -64,6 +64,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0020](0020-parallel-split-ai-suggests-a-person-verifies.md) | Parallel split: AI suggests, a person verifies | Accepted |
 | [ADR-0021](0021-plan-agent-instructions-on-parallel-pitfalls.md) | Plan-agent instructions on parallel pitfalls | Proposed |
 | [ADR-0039](0039-plan-structure-check.md) | Plan structure check | Accepted |
+| [ADR-0049](0049-every-build-pull-request-carries-a-source-report.md) | Every build pull request carries a source report | Proposed |
 
 ## Release
 

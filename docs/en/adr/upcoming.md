@@ -29,7 +29,6 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
-| A source report with every build pull request: per change, where the behaviour comes from (legacy code, manual, functional documentation) and where those sources contradict each other. Still to be confirmed | review |
 | The "trust stops": which steps wait for a person, and when a stop may be switched off | wiki |
 | Whether Ditto defines phases. The review speaks of finishing "phase 2", which ADR-0041 now covers as the functional design gate | review |
 | How an SSOT version is linked to the code and the release built from it | proposed |
