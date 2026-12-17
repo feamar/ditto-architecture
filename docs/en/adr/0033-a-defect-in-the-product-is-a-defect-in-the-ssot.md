@@ -20,7 +20,7 @@ Once tests, design and plan are generated from the SSOT and hardened, a wrong be
 
 Chosen option: "Fix defects in the SSOT and regenerate", because generated artifacts must never drift from the SSOT.
 
-* Defects and deviations from expected behaviour MUST be logged, linked from the wiki to the issue tracker, and fixed in the SSOT, not in the code.
+* Defects and deviations from expected behaviour MUST be logged, linked from the wiki to the task tracker (ADR-0050), and fixed in the SSOT, not in the code.
 
 ### Confirmation
 

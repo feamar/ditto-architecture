@@ -20,7 +20,7 @@ Zodra tests, ontwerp en plan uit de SSOT zijn afgeleid en gehard, betekent verke
 
 Gekozen optie: "Fouten in de SSOT oplossen en opnieuw afleiden", omdat afgeleide artefacten mogen nooit loskomen van de SSOT.
 
-* Fouten en afwijkingen van verwacht gedrag MOETEN worden vastgelegd, vanuit de wiki gekoppeld aan het issuesysteem, en opgelost in de SSOT, niet in de code.
+* Fouten en afwijkingen van verwacht gedrag MOETEN worden vastgelegd, vanuit de wiki gekoppeld aan de tasktracker (ADR-0050), en opgelost in de SSOT, niet in de code.
 
 ### Bevestiging
 
