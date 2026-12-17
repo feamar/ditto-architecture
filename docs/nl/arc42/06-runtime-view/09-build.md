@@ -18,6 +18,7 @@ Per werkpakket bouwen tot elke test groen is, en pas mergen als de checks geslaa
 **Moet daarna waar zijn**
 
 - Elke pull request doorstaat in CI de health checks, de scenariocheck en Grounded, en daarna een review in een verse sessie, voordat hij wordt gemerged.
+- Elke pull request van een bouwagent heeft een bronnenrapport: voor elk gedrag dat hij toevoegt of wijzigt, de bronnen, de status in de ledger, en waar de bronnen elkaar tegenspreken ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
 - Onafhankelijke werkpakketten worden parallel gebouwd.
 
 ## Wie
@@ -31,10 +32,6 @@ AI MAG bouwen. Checks draaien in CI en in een verse sessie die de wijziging niet
 ## Huidige methoden (inwisselbaar)
 
 - Meerdere bouwagents die tegelijk aan onafhankelijke werkpakketten werken en itereren tot alles groen is.
-
-## Nog open
-
-- Een bronnenrapport bij elke pull request van een bouwagent ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
 
 ## Besluiten
 

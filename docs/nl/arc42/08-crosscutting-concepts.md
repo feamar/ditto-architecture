@@ -25,6 +25,9 @@ Checks draaien in CI bij elke pull request, gevolgd door een review in een verse
 ## Grounded, en tests in een DSL
 Een agent schrijft elk gedrag als scenario's in een DSL, gelabeld met het nummer van het gedrag; een deterministische implementatie draait ze, en een script of verse sessie toetst ze aan de SSOT. Grounded blokkeert de merge van een pull request zolang een gedrag dat hij raakt geen scenario's heeft. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md)
 
+## Bronnenrapport
+Elke pull request van een bouwagent heeft een bronnenrapport: voor elk gedrag dat hij toevoegt of wijzigt, het nummer van het gedrag, de bronnen, de status in de ledger, en waar de bronnen elkaar tegenspreken, met de ledgerregel die dat beslechtte. CI controleert dat het rapport er is; de review in een verse sessie en de experts die het opgeleverde item valideren, lezen het. [ADR-0049](../adr/0049-every-build-pull-request-carries-a-source-report.md)
+
 ## De mens in de lus
 AI stelt voor; mensen controleren ontwerpen en de parallelle opdeling. Hun akkoord wordt vastgelegd. [ADR-0020](../adr/0020-parallel-split-ai-suggests-a-person-verifies.md)
 

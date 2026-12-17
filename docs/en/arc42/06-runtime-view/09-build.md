@@ -18,6 +18,7 @@ Per work package, build until every test is green, and merge only after the chec
 **Must be true afterwards**
 
 - Every pull request passes, in CI, the health checks, the scenario check and Grounded, and then a fresh-session review, before it is merged.
+- Every pull request from a build agent carries a source report: for each behaviour it adds or changes, its sources, its ledger status, and where the sources contradict each other ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
 - Independent work packages are built in parallel.
 
 ## Who
@@ -31,10 +32,6 @@ AI MAY build. Checks run in CI and in a fresh session that did not write the cha
 ## Current methods (pluggable)
 
 - Several build agents working on independent work packages at once, iterating until green.
-
-## Still open
-
-- A source report with every pull request from a build agent ([ADR-0049](../../adr/0049-every-build-pull-request-carries-a-source-report.md)).
 
 ## Decisions
 

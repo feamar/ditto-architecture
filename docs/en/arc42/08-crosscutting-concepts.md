@@ -25,6 +25,9 @@ Checks run in CI on every pull request, followed by a fresh-session review, neve
 ## Grounded, and tests in a DSL
 An agent writes every behaviour as scenarios in a DSL, tagged with the behaviour's number; a deterministic implementation runs them, and a script or fresh session checks them against the SSOT. Grounded blocks the merge of a pull request while a behaviour it touches has no scenarios. [ADR-0014](../adr/0014-grounded-no-rule-without-a-traced-test.md), [ADR-0036](../adr/0036-agents-write-tests-in-a-dsl-a-deterministic-implementation-r.md)
 
+## Source report
+Every pull request from a build agent carries a source report: for each behaviour it adds or changes, the behaviour's number, its sources, its ledger status, and where the sources contradict each other, with the ledger entry that settled it. CI checks that the report is there; the fresh-session review and the experts who validate the delivered item read it. [ADR-0049](../adr/0049-every-build-pull-request-carries-a-source-report.md)
+
 ## Human in the loop
 AI suggests; people verify designs and the parallel split. Their sign-off is recorded. [ADR-0020](../adr/0020-parallel-split-ai-suggests-a-person-verifies.md)
 
