@@ -18,7 +18,7 @@ Open de [kaart](../../map/index.html#containers) voor de klikbare C4-diagrammen.
 
 De checks (health checks, scenariocheck, Grounded) zijn geen containers: ze draaien in CI bij elke pull request, gevolgd door een review in een verse sessie. Zie de [werking](06-runtime-view/09-build.md).
 
-Buiten Ditto: Enterprise Repo, CI/CD, doelserver.
+Buiten Ditto: Enterprise Repo, CI/CD, doelserver, en de tasktracker, als de organisatie er een koppelt (ADR-0050).
 
 ## Niveau 3: SSOT
 

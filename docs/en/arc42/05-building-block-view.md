@@ -18,7 +18,7 @@ Open the [map](../../map/index.html#containers) for the clickable C4 diagrams.
 
 The checks (health checks, scenario check, Grounded) are not containers: they run in CI on every pull request, followed by a fresh-session review. See the [runtime view](06-runtime-view/09-build.md).
 
-Outside Ditto: Enterprise Repo, CI/CD, target server.
+Outside Ditto: Enterprise Repo, CI/CD, target server, and the task tracker, if the organisation connects one (ADR-0050).
 
 ## Level 3: SSOT
 

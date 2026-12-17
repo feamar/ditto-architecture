@@ -175,6 +175,9 @@ De check dat het plan geen kringafhankelijkheden heeft, niet afhangt van iets da
 **Target System** (Target System)  
 Het systeem dat een project met Ditto bouwt of herbouwt, zoals het nieuwe IMF. Met hoofdletters geschreven, als naam van een ding. Niet Ditto zelf, en niet het legacysysteem dat het vervangt.
 
+**Tasktracker** (Task tracker)  
+Het systeem waarmee een organisatie taken bijhoudt, zoals Jira of de issues van een GitHub-repository. Ditto schrijft er geen voor. ADR-0033 noemt hetzelfde systeem het issuesysteem. Zie ADR-0050.
+
 **Testimplementatie** (Test implementation)  
 De deterministische code achter een DSL die scenario's als tests draait: dezelfde scenario's draaien altijd als dezelfde tests. Zie ADR-0036.
 

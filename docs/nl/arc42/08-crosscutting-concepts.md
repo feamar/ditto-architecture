@@ -37,6 +37,9 @@ Elke stap in de levensloop heeft een vast contract; methoden zijn inwisselbaar. 
 ## Transparantie
 Alles wat meetbaar is, staat op het dashboard, dat deel is van de open wiki van het project. [ADR-0034](../adr/0034-transparency-dashboard.md)
 
+## Taken bijhouden
+Ditto raadt aan elk project automatisch te koppelen aan een tasktracker naar keuze van de organisatie, zoals Jira of de issues van een GitHub-repository; Ditto schrijft er geen voor. AI-agents maken de taken aan en werken ze bij; die volgen de functionele voortgang: gebruikersflows, achtergrondprocessen, en de interacties met domeinexperts en technische experts. De voortgang van elke taak wordt afgeleid uit de SSOT, de ledger en de open wiki, die de bron blijven. [ADR-0050](../adr/0050-ditto-recommends-automated-integration-with-a-task-tracker.md)
+
 ## Dogfooding
 Deze repository volgt dezelfde regels als een SSOT. [ADR-0032](../adr/0032-github-is-the-communication-layer.md)
 

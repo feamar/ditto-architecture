@@ -193,6 +193,9 @@ A ledger entry replaced by a newer decision. Both stay visible.
 **Target System**  
 The system a project builds or rebuilds with Ditto, such as the new IMF. Written with capitals, as the name of a thing. Not Ditto itself, and not the legacy system it replaces.
 
+**Task tracker**  
+The system an organisation uses to track tasks, such as Jira or the issues of a GitHub repository. Ditto does not prescribe one. ADR-0033 calls the same system the issue tracker. See ADR-0050.
+
 **Test implementation**  
 The deterministic code behind a DSL that runs scenarios as tests: the same scenarios always run as the same tests. See ADR-0036.
 

@@ -93,6 +93,7 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0029](0029-three-layers.md) | Three layers | Accepted |
 | [ADR-0031](0031-boundaries-of-ditto.md) | Boundaries of Ditto | Accepted |
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
+| [ADR-0050](0050-ditto-recommends-automated-integration-with-a-task-tracker.md) | Ditto recommends automated integration with a task tracker | Proposed |
 
 ## Superseded
 

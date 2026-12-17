@@ -58,6 +58,7 @@ Bron: **sessie** = genoemd in een architectuursessie; **wiki** = genoemd in de e
 |---|---|
 | Waar precies de grens ligt tussen de open-sourcekern en de organisatie | sessie |
 | De volledige set metingen op het dashboard | sessie |
+| Welke statussen een gekoppelde tasktracker toont, en wanneer een taak af is (ADR-0050) | voorstel |
 | Of en hoe de AI-inzet van Ditto wordt geregistreerd in het openbare Algoritmeregister | voorstel |
 | Hoe UWV het publiek over Ditto vertelt | sessie |
 | Hoe de wet- en normtoetsing van de organisatie aansluit, als die een uitbreiding wordt | sessie |

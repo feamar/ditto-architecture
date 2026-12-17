@@ -37,6 +37,9 @@ Each lifecycle step has a fixed contract; methods are pluggable. Each step says 
 ## Transparency
 Everything measurable is published on the dashboard, which is part of the project's open wiki. [ADR-0034](../adr/0034-transparency-dashboard.md)
 
+## Task tracking
+Ditto recommends connecting every project automatically to a task tracker of the organisation's choice, such as Jira or the issues of a GitHub repository; Ditto does not prescribe one. AI agents create and update the tasks, which track functional progress: user flows, background processes, and the interactions with domain experts and technical experts. Each task's progress is derived from the SSOT, the ledger and the open wiki, which stay the source. [ADR-0050](../adr/0050-ditto-recommends-automated-integration-with-a-task-tracker.md)
+
 ## Dogfooding
 This repository follows the same rules as an SSOT. [ADR-0032](../adr/0032-github-is-the-communication-layer.md)
 

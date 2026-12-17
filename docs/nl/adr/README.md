@@ -95,6 +95,7 @@ Besluiten waarvan we weten dat ze eraan komen, maar die nog niet zijn geschreven
 | [ADR-0029](0029-three-layers.md) | Drie lagen | Aanvaard |
 | [ADR-0031](0031-boundaries-of-ditto.md) | Grenzen van Ditto | Aanvaard |
 | [ADR-0034](0034-transparency-dashboard.md) | Transparantiedashboard | Aanvaard |
+| [ADR-0050](0050-ditto-recommends-automated-integration-with-a-task-tracker.md) | Ditto raadt een geautomatiseerde koppeling met een tasktracker aan | Voorgesteld |
 
 ## Vervangen
 

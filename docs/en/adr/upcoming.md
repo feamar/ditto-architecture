@@ -58,6 +58,7 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 |---|---|
 | Where exactly the line runs between the open-source core and the organisation | session |
 | The full set of dashboard metrics | session |
+| Which task states a connected task tracker shows, and when a task counts as done (ADR-0050) | proposed |
 | Whether and how Ditto's AI use is registered in the public Algoritmeregister | proposed |
 | How UWV tells the public about Ditto | session |
 | How the organisation's law and norm checks plug in, if they become an extension | session |
