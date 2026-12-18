@@ -101,8 +101,8 @@ Besluiten waarvan we weten dat ze eraan komen, maar die nog niet zijn geschreven
 
 | # | Besluit | Status |
 |---|---|---|
-| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | Een project kan worden opgezet vanuit de Ditto-architectuur | Voorgesteld |
-| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Voorbeelden laten zien wat het proces oplevert | Voorgesteld |
+| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | Een project kan worden opgezet vanuit de Ditto-architectuur | Aanvaard |
+| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Voorbeelden laten zien wat het proces oplevert | Aanvaard |
 
 ## Vervangen
 

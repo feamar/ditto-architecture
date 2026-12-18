@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-16
 decision-makers: architectuureigenaar
 ---
@@ -18,6 +18,8 @@ Elk project dat Ditto gebruikt, zet dezelfde dingen op: de documentenset van de 
 * Instructies die een agent volgt
 
 ## Besluit
+
+Gekozen optie: "Instructies die een agent volgt", omdat .
 
 * Ditto MOET een scaffold bieden: een manier waarop een project dat toegang heeft tot deze architectuur, zichzelf in één keer opzet.
 * De scaffold MOET opzetten wat elk project nodig heeft: de documentenset van de SSOT (ADR-0046), een lege ledger (ADR-0010), een begrippenlijst, de open wiki met het dashboard (ADR-0012, ADR-0034), de checks op elke pull request (ADR-0014, ADR-0037, ADR-0038, ADR-0049), en de instructies voor agents.

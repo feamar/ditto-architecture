@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-16
 decision-makers: architecture owner
 ---
@@ -18,6 +18,8 @@ Every project that uses Ditto sets up the same things: the SSOT's document set, 
 * Instructions an agent follows
 
 ## Decision Outcome
+
+Chosen option: "Instructions an agent follows", because .
 
 * Ditto MUST offer a scaffold: a way for a project that has access to this architecture to set itself up in one go.
 * The scaffold MUST set up what every project needs: the SSOT's document set (ADR-0046), an empty ledger (ADR-0010), a glossary, the open wiki with its dashboard (ADR-0012, ADR-0034), the checks on every pull request (ADR-0014, ADR-0037, ADR-0038, ADR-0049), and the instructions for agents.

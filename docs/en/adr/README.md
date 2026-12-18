@@ -99,8 +99,8 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 
 | # | Decision | Status |
 |---|---|---|
-| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | A project can be scaffolded from the Ditto architecture | Proposed |
-| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Examples show what the process produces | Proposed |
+| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | A project can be scaffolded from the Ditto architecture | Accepted |
+| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Examples show what the process produces | Accepted |
 
 ## Superseded
 
