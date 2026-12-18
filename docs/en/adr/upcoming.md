@@ -67,6 +67,6 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 
 | Question | Source |
 |---|---|
-| What form the scaffold takes: a template repository, a command in the Ditto plugin, instructions an agent follows, or a mix (ADR-0051) | session |
+| What form the scaffold takes: a template repository, a command in the Ditto plugin, instructions an agent follows, or a mix (ADR-0051). A proposed scaffold follows after the Christmas break, together with what it requires | session |
 | Which outputs get an example after the dashboard, and in what form (ADR-0052) | session |
 | Where the examples live, and whether the map links to them (ADR-0052) | proposed |

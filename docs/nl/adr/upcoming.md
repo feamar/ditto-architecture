@@ -67,6 +67,6 @@ Bron: **sessie** = genoemd in een architectuursessie; **wiki** = genoemd in de e
 
 | Vraag | Bron |
 |---|---|
-| Welke vorm de scaffold krijgt: een template-repository, een opdracht in de Ditto-plugin, instructies die een agent volgt, of een mix (ADR-0051) | sessie |
+| Welke vorm de scaffold krijgt: een template-repository, een opdracht in de Ditto-plugin, instructies die een agent volgt, of een mix (ADR-0051). Na de kerstvakantie volgt een voorgestelde scaffold, samen met wat die vraagt | sessie |
 | Welke opbrengsten na het dashboard een voorbeeld krijgen, en in welke vorm (ADR-0052) | sessie |
 | Waar de voorbeelden staan, en of de kaart ernaar verwijst (ADR-0052) | voorstel |
