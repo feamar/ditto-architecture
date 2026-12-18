@@ -151,6 +151,9 @@ De mensen die bijdragen aan een project dat Ditto gebruikt, zoals de herbouw van
 **RUP** (RUP)  
 Rational Unified Process. De documentatiestandaard van Ditto voor de SSOT en het technisch ontwerp is ervan afgeleid. Zie ADR-0045.
 
+**Scaffold** (Scaffold)  
+De manier waarop een project dat toegang heeft tot deze architectuur, zichzelf in één keer opzet: de documentenset van de SSOT, de ledger, de begrippenlijst, de open wiki, de checks en de instructies voor agents. Zie ADR-0051.
+
 **Scenario** (Scenario)  
 Gedrag dat een agent in een DSL schreef, gelabeld met het nummer van het gedrag. De testimplementatie draait het. Zie ADR-0036.
 
@@ -204,6 +207,9 @@ Een ledgerregel die door een nieuwer besluit is vervangen. Beide blijven zichtba
 
 **Visie** (Vision)  
 Het SSOT-document dat het hele systeem beschrijft: probleem, gebruikers, functies, randvoorwaarden en kwaliteitsniveaus. Afgeleid van de Vision uit RUP. Voorgesteld in ADR-0046.
+
+**Voorbeeld** (Example)  
+Een verzonnen opbrengst van een deel van het proces, zoals een dashboard, gelabeld als voorbeeld. Het laat één manier zien om aan het contract van een stap te voldoen, geen voorgeschreven formaat. Zie ADR-0052.
 
 **Werkeenheid** (Work unit)  
 Een deel van een werkpakket, klein genoeg voor één LLD en voor de context van een LLM. Zie ADR-0019 en ADR-0046.

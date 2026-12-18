@@ -95,6 +95,13 @@ Decisions we know are coming but have not written yet are in [upcoming.md](upcom
 | [ADR-0034](0034-transparency-dashboard.md) | Transparency dashboard | Accepted |
 | [ADR-0050](0050-ditto-recommends-automated-integration-with-a-task-tracker.md) | Ditto recommends automated integration with a task tracker | Accepted |
 
+## Getting started
+
+| # | Decision | Status |
+|---|---|---|
+| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | A project can be scaffolded from the Ditto architecture | Proposed |
+| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Examples show what the process produces | Proposed |
+
 ## Superseded
 
 Kept in [superseded/](superseded/) for traceability only. These decisions no longer drive this version.

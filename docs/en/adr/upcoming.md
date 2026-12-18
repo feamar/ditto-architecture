@@ -62,3 +62,11 @@ Source: **session** = raised in an architecture session; **wiki** = mentioned in
 | Whether and how Ditto's AI use is registered in the public Algoritmeregister | proposed |
 | How UWV tells the public about Ditto | session |
 | How the organisation's law and norm checks plug in, if they become an extension | session |
+
+## Getting started
+
+| Question | Source |
+|---|---|
+| What form the scaffold takes: a template repository, a command in the Ditto plugin, instructions an agent follows, or a mix (ADR-0051) | session |
+| Which outputs get an example after the dashboard, and in what form (ADR-0052) | session |
+| Where the examples live, and whether the map links to them (ADR-0052) | proposed |

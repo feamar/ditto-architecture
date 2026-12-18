@@ -62,3 +62,11 @@ Bron: **sessie** = genoemd in een architectuursessie; **wiki** = genoemd in de e
 | Of en hoe de AI-inzet van Ditto wordt geregistreerd in het openbare Algoritmeregister | voorstel |
 | Hoe UWV het publiek over Ditto vertelt | sessie |
 | Hoe de wet- en normtoetsing van de organisatie aansluit, als die een uitbreiding wordt | sessie |
+
+## Aan de slag
+
+| Vraag | Bron |
+|---|---|
+| Welke vorm de scaffold krijgt: een template-repository, een opdracht in de Ditto-plugin, instructies die een agent volgt, of een mix (ADR-0051) | sessie |
+| Welke opbrengsten na het dashboard een voorbeeld krijgen, en in welke vorm (ADR-0052) | sessie |
+| Waar de voorbeelden staan, en of de kaart ernaar verwijst (ADR-0052) | voorstel |

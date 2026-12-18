@@ -67,6 +67,9 @@ Sending a question an agent must not decide (unclear law, legal risk) to the com
 **Evaluation**  
 Judging a release against its business goal and quality goals. Feeds the change-or-phase-out gate. See ADR-0043.
 
+**Example**  
+A made-up output of part of the process, such as a dashboard, labelled as an example. It shows one way to meet a step's contract, not a required format. See ADR-0052.
+
 **Expert validation**  
 Users and domain experts validating every delivered item; their confirmations go into the ledger and back into the SSOT. See ADR-0047.
 
@@ -168,6 +171,9 @@ The people who contribute to a project that uses Ditto, such as the IMF rebuild.
 
 **RUP**  
 Rational Unified Process. Ditto's documentation standard for the SSOT and the technical design is derived from it. See ADR-0045.
+
+**Scaffold**  
+The way a project that has access to this architecture sets itself up in one go: the SSOT's document set, the ledger, the glossary, the open wiki, the checks and the instructions for agents. See ADR-0051.
 
 **Scenario**  
 A behaviour written by an agent in a DSL, tagged with the behaviour's number. The test implementation runs it. See ADR-0036.

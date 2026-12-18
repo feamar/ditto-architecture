@@ -97,6 +97,13 @@ Besluiten waarvan we weten dat ze eraan komen, maar die nog niet zijn geschreven
 | [ADR-0034](0034-transparency-dashboard.md) | Transparantiedashboard | Aanvaard |
 | [ADR-0050](0050-ditto-recommends-automated-integration-with-a-task-tracker.md) | Ditto raadt een geautomatiseerde koppeling met een tasktracker aan | Aanvaard |
 
+## Aan de slag
+
+| # | Besluit | Status |
+|---|---|---|
+| [ADR-0051](0051-a-project-can-be-scaffolded-from-the-ditto-architecture.md) | Een project kan worden opgezet vanuit de Ditto-architectuur | Voorgesteld |
+| [ADR-0052](0052-examples-show-what-the-process-produces.md) | Voorbeelden laten zien wat het proces oplevert | Voorgesteld |
+
 ## Vervangen
 
 Bewaard in [superseded/](superseded/), alleen voor de herleidbaarheid. Deze besluiten sturen deze versie niet meer.
